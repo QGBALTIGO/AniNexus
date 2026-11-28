@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:55:11.752Z",
+  "generatedAt": "2026-11-28T18:45:31.958Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,28 +55,566 @@
   ],
   "stats": {
     "collected": 45,
-    "grouped": 25,
-    "published": 25,
-    "newStories": 25,
-    "fullArticles": 25,
+    "grouped": 26,
+    "published": 26,
+    "newStories": 26,
+    "fullArticles": 26,
     "previewArticles": 0,
-    "avgWords": 285,
-    "withHeroImage": 25,
-    "withOrderedMedia": 25,
+    "avgWords": 318,
+    "withHeroImage": 26,
+    "withOrderedMedia": 26,
     "skippedTranslation": 0,
-    "skippedQuality": 18,
-    "durationMs": 6591
+    "skippedQuality": 17,
+    "durationMs": 5443
   },
   "items": [
     {
-      "id": "jbox-75198898",
-      "slug": "pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio-jbox-75198898",
+      "id": "jbox-a2860719",
+      "slug": "critica-ate-encontrar-meu-marido-editora-jbc-jbox-a2860719",
       "source": "JBox",
       "sourceType": "JBOX",
       "sourceLanguage": "pt-BR",
       "language": "pt-BR",
-      "title": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório",
-      "originalTitle": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório",
+      "title": "Crítica | Até Encontrar Meu Marido | Editora JBC",
+      "originalTitle": "Crítica | Até Encontrar Meu Marido | Editora JBC",
+      "summary": "O gênero autoficção tem se tornado cada vez mais popular e constante dentro da literatura, cinema e demais meios artísticos. Ele consiste num híbrido entre a autobiografia e a ficção, onde o autor resgata memórias, passagens de sua vida, e as dramatiza de maneira fiel ou não ao que aconteceu.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Mangá",
+        "Resenha",
+        "Até Encontrar Meu Marido",
+        "Até Encontrar Meu Marido é bom?",
+        "BL",
+        "Boku ga Otto ni Deau Made",
+        "crítica de Até Encontrar Meu Marido",
+        "resenha de Até Encontrar Meu Marido",
+        "review de Até Encontrar Meu Marido",
+        "Ryousuke Nanasaki"
+      ],
+      "url": "https://www.jbox.com.br/2026/11/28/critica-ate-encontrar-meu-marido-editora-jbc",
+      "sourceUrl": "https://www.jbox.com.br/2026/11/28/critica-ate-encontrar-meu-marido-editora-jbc",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/10/jbox-critica-destacada-ateencontrarmeumarido.jpg",
+      "mediaQuery": "Crítica | Até Encontrar Meu Marido | Editora JBC",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/ateencontrarmeumarido-foto06.jpg",
+          "alt": "imagem: foto de uma mão segurando o volume de 'Até Encontrar Meu Marido', destacando páginas da história",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/ateencontrarmeumarido-foto08.jpg",
+          "alt": "imagem: foto de uma mão segurando o volume de 'Até Encontrar Meu Marido', destacando páginas da história",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/10/ate-encontrar-meu-marido-capa.jpg",
+          "alt": "Imagem capa do mangá 'Até Encontrar Meu Marido' com um casal de rapazes abraçados em um fundo branco.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O gênero autoficção tem se tornado cada vez mais popular e constante dentro da literatura, cinema e demais meios artísticos. Ele consiste num híbrido entre a autobiografia e a ficção, onde o autor resgata memórias, passagens de sua vida, e as dramatiza de maneira fiel ou não ao que aconteceu.",
+          "runs": [
+            {
+              "text": "O gênero autoficção tem se tornado cada vez mais popular e constante dentro da literatura, cinema e demais meios artísticos. Ele consiste num híbrido entre a autobiografia e a ficção, onde o autor resgata memórias, passagens de sua vida, e as dramatiza de maneira fiel ou não ao que aconteceu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Um dos nomes atuais mais badalados desse estilo é o autor francês Édouard Louis, que já lançou diferentes livros com tramas baseadas em sua infância e na sua família. Aqui no Brasil, no ano passado, a autora Tati Bernardi chamou atenção com seu livro A Boba Da Corte, no qual ela narra acontecimentos de sua vida de classe média alta em São Paulo.",
+          "runs": [
+            {
+              "text": "Um dos nomes atuais mais badalados desse estilo é o autor francês "
+            },
+            {
+              "text": "Édouard Louis",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que já lançou diferentes livros com tramas baseadas em sua infância e na sua família. Aqui no Brasil, no ano passado, a autora "
+            },
+            {
+              "text": "Tati Bernardi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " chamou atenção com seu livro "
+            },
+            {
+              "text": "A Boba Da Corte",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", no qual ela narra acontecimentos de sua vida de classe média alta em São Paulo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No cinema, ao menos três filmes nessa toada se destacaram nessa década, coincidentemente todos de 2022: Os Fabelmans, sobre a infância do grande diretor Steven Spierlberg, Bardo, Falsa Crônica de Algumas Verdades, onde o diretor mexicano Alejandro González Iñárritu dá contornos biográficos seus ao documentarista que protagoniza a trama, e Aftersun, no qual a diretora escocesa Charlotte Wells parte das memórias de uma viagem que fez com o pai na infância para discutir como essa experiência a afeta na vida adulta.",
+          "runs": [
+            {
+              "text": "No cinema, ao menos três filmes nessa toada se destacaram nessa década, coincidentemente todos de 2022: "
+            },
+            {
+              "text": "Os Fabelmans",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", sobre a infância do grande diretor Steven Spierlberg, "
+            },
+            {
+              "text": "Bardo, Falsa Crônica de Algumas Verdades",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", onde o diretor mexicano Alejandro González Iñárritu dá contornos biográficos seus ao documentarista que protagoniza a trama, e "
+            },
+            {
+              "text": "Aftersun",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", no qual a diretora escocesa Charlotte Wells parte das memórias de uma viagem que fez com o pai na infância para discutir como essa experiência a afeta na vida adulta."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Particularmente, considero autoficções uma armadilha para críticos ou quaisquer pessoas que se prestem a analisar e discutir arte. Nem todo mundo tem uma história de vida interessante o suficiente para entreter, comover ou despertar o mínimo de curiosidade alheia. E aí, é como acompanhar a vida acontecendo sem nada de extraordinário que justifique esse esforço. Só que criticar esse tipo de obra também significa, de certa forma, criticar a vida dos próprios autores. Veja só que sinuca de bico.",
+          "runs": [
+            {
+              "text": "Particularmente, considero autoficções uma armadilha para críticos ou quaisquer pessoas que se prestem a analisar e discutir arte. Nem todo mundo tem uma história de vida interessante o suficiente para entreter, comover ou despertar o mínimo de curiosidade alheia. E aí, é como acompanhar a vida acontecendo sem nada de extraordinário que justifique esse esforço. Só que criticar esse tipo de obra também significa, de certa forma, "
+            },
+            {
+              "text": "criticar a vida dos próprios autores",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Veja só que sinuca de bico."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/ateencontrarmeumarido-foto06.jpg",
+          "alt": "imagem: foto de uma mão segurando o volume de 'Até Encontrar Meu Marido', destacando páginas da história"
+        },
+        {
+          "type": "paragraph",
+          "text": "Páginas da história. | Foto: Rafael Brito/JBox",
+          "runs": [
+            {
+              "text": "Páginas da história. | Foto: Rafael Brito/JBox"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "É o caso do mangá Até Encontrar Meu Marido, adaptação em quadrinhos da autobiografia do escritor japonês e ativista pelos direitos LGBTQIAPN+ Ryousuke Nanasaki, ilustrada pela mangaká de BL Yoshi Tsukuzuki. Em 2016, Nanasaki e seu namorado realizaram aquela que é apresentada como a primeira cerimônia religiosa de casamento entre pessoas do mesmo sexo oficialmente reconhecida no Japão.",
+          "runs": [
+            {
+              "text": "É o caso do mangá "
+            },
+            {
+              "text": "Até Encontrar Meu Marido",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", adaptação em quadrinhos da autobiografia do escritor japonês e ativista pelos direitos LGBTQIAPN+ "
+            },
+            {
+              "text": "Ryousuke Nanasaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ilustrada pela mangaká de BL "
+            },
+            {
+              "text": "Yoshi Tsukuzuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Em 2016, Nanasaki e seu namorado realizaram aquela que é apresentada como a primeira cerimônia religiosa de casamento entre pessoas do mesmo sexo oficialmente reconhecida no Japão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mas só no religioso mesmo, porque o Japão, um país tão moderno em outras questões, ainda não reconhece legalmente o casamento entre pessoas do mesmo sexo. Por isso, o casal formalizou sua união por meio de um Instrumento Público de Declaração de Parceria, documento que registra vontades mútuas e estabelece acordos relativos a deveres, direitos e patrimônio. Esse é um recurso que muitos casais do mesmo sexo têm utilizado no país nos últimos anos.",
+          "runs": [
+            {
+              "text": "Mas só no religioso mesmo, porque o Japão, um país tão moderno em outras questões, ainda não reconhece legalmente o casamento entre pessoas do mesmo sexo. Por isso, o casal formalizou sua união por meio de um Instrumento Público de Declaração de Parceria, documento que registra vontades mútuas e estabelece acordos relativos a deveres, direitos e patrimônio. Esse é um recurso que muitos casais do mesmo sexo têm utilizado no país nos últimos anos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama então acompanha diferentes momentos da vida de Ryousuke, pontuando sua autoaceitação como um homem gay e seus passos sociais, românticos e sexuais até, enfim, encontrar o rapaz com quem ele se casa. Vemos ele sofrendo bullying na escola quando criança por ser um menino feminino. Ele não sabendo lidar direito quando se apaixona por um amigo hétero na adolescência. Ele começando a se aventurar sexualmente quando vai morar sozinho em Tóquio e perde sua virgindade de um jeito horroroso com um homem mais velho. Seu primeiro amor correspondido que se transforma num relacionamento tóxico. Sua mãe o rejeitando, suas amigas o acolhendo, dentre outras passagens do tipo.",
+          "runs": [
+            {
+              "text": "A trama então acompanha diferentes momentos da vida de Ryousuke, pontuando sua autoaceitação como um homem gay e seus passos sociais, românticos e sexuais até, enfim, encontrar o rapaz com quem ele se casa. Vemos ele sofrendo "
+            },
+            {
+              "text": "bullying",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " na escola quando criança por ser um menino feminino. Ele não sabendo lidar direito quando se apaixona por um amigo hétero na adolescência. Ele começando a se aventurar sexualmente quando vai morar sozinho em Tóquio e perde sua virgindade de um jeito horroroso com um homem mais velho. Seu primeiro amor correspondido que se transforma num relacionamento tóxico. Sua mãe o rejeitando, suas amigas o acolhendo, dentre outras passagens do tipo."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/ateencontrarmeumarido-foto08.jpg",
+          "alt": "imagem: foto de uma mão segurando o volume de 'Até Encontrar Meu Marido', destacando páginas da história"
+        },
+        {
+          "type": "paragraph",
+          "text": "Posto isso, Até Encontrar Meu Marido é mais “importante” do que “bom”. Vamos lá, em relação a leis, direitos e a aceitação social mesmo de pessoas do vale, o Japão ainda é extremamente retrógrado. Por exemplo, só em 2023 a Suprema Corte de lá qualificou como inconstitucional a obrigatoriedade de esterilização para o reconhecimento de mudança do gênero no registro civil de pessoas trans. O casamento entre pessoas do mesmo sexo, como já mencionado, ainda não é reconhecido legalmente. Sendo que, conforme apresentado em texto de apoio no próprio gibi, de acordo com o um censo feito em 2019, cerca de 10% da população adulta japonesa se declara como LGBT ou pertencente a alguma minoria sexual.",
+          "runs": [
+            {
+              "text": "Posto isso, "
+            },
+            {
+              "text": "Até Encontrar Meu Marido",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "é mais “importante” do que “bom”",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Vamos lá, em relação a leis, direitos e a aceitação social mesmo de pessoas do vale, o Japão ainda é extremamente retrógrado. Por exemplo, só em 2023 a Suprema Corte de lá qualificou como inconstitucional a obrigatoriedade de esterilização para o reconhecimento de mudança do gênero no registro civil de pessoas trans. O casamento entre pessoas do mesmo sexo, como já mencionado, ainda não é reconhecido legalmente. Sendo que, conforme apresentado em texto de apoio no próprio gibi, de acordo com o um censo feito em 2019, cerca de "
+            },
+            {
+              "text": "10% da população adulta japonesa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " se declara como LGBT ou pertencente a alguma minoria sexual."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Então, ter uma obra como essa em circulação é algo relevante. Os relatos nela certamente ressoam com a experiência de diferentes pessoas de dentro da sigla que passaram por momentos semelhantes aos contados pelo autor, criando identificação pelas descobertas, pelos preconceitos e pelas aceitações que costumam ocorrer. Mesmo aqui no Brasil, consigo imaginar esse mangá inclusive como uma porta de conscientização para familiares e amigos de pessoas queer. Por meio da trajetória pessoal contada em quadrinhos, quem nunca viveu essas dores talvez consiga compreendê-las melhor.",
+          "runs": [
+            {
+              "text": "Então, ter uma obra como essa em circulação é algo relevante. Os relatos nela certamente ressoam com a experiência de diferentes pessoas de dentro da sigla que passaram por momentos semelhantes aos contados pelo autor, criando identificação pelas descobertas, pelos preconceitos e pelas aceitações que costumam ocorrer. Mesmo aqui no Brasil, consigo imaginar esse mangá inclusive como "
+            },
+            {
+              "text": "uma porta de conscientização para familiares e amigos de pessoas ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "queer",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". Por meio da trajetória pessoal contada em quadrinhos, quem nunca viveu essas dores talvez consiga compreendê-las melhor."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mas como uma obra, em questão de narrativa, de contar uma história que engaje, que prenda a atenção, impressione, fique na cabeça, como uma obra de arte mesmo, esse é um mangá bem qualquer coisa. E aí entra o problema da autoficção: é que a história de vida do Ryousuke Nanasaki, tal como apresentada aqui, é qualquer coisa.",
+          "runs": [
+            {
+              "text": "Mas como uma obra, em questão de narrativa, de contar uma história que engaje, que prenda a atenção, impressione, fique na cabeça, como uma obra de arte mesmo, esse é um mangá bem qualquer coisa. E aí entra o problema da autoficção: é que a história de vida do Ryousuke Nanasaki, tal como apresentada aqui, é qualquer coisa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ele é um cara gay que viveu experiências pelas quais muitos outros homens gays passam na infância, na adolescência e no início da vida adulta. Não há nada de extraordinário nesses relatos. São episódios biográficos quase que cotidianos quando comparados a um universo de produções com temática LGBTQ+. Nem toda vida rende um livro artisticamente interessante, e a desse rapaz, pelo menos nesta adaptação, passa longe disso.",
+          "runs": [
+            {
+              "text": "Ele é um cara gay que viveu experiências pelas quais muitos outros homens gays passam na infância, na adolescência e no início da vida adulta. Não há nada de extraordinário nesses relatos. São episódios biográficos quase que cotidianos quando comparados a um universo de produções com temática LGBTQ+. Nem toda vida rende um livro artisticamente interessante, e a desse rapaz, pelo menos nesta adaptação, passa longe disso."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Até Encontrar Meu Marido é publicado pela editora JBC em volume único, com 216 páginas e capa dura por valor inicial de R$ 89,90.",
+          "runs": [
+            {
+              "text": "Até Encontrar Meu Marido",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " é publicado pela editora JBC em volume único, com 216 páginas e capa dura por valor inicial de R$ 89,90."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Há pelo menos um erro de revisão textual: na página 121, se referem ao personagem Takuma como “Takumi”.",
+          "runs": [
+            {
+              "text": "Há pelo menos um erro de revisão textual: na página 121, se referem ao personagem Takuma como “Takumi”."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Galeria de fotos",
+          "runs": [
+            {
+              "text": "Galeria de fotos",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira no álbum abaixo alguns registros da edição nacional de Até Encontrar Meu Marido pela Editora JBC:",
+          "runs": [
+            {
+              "text": "Confira no álbum abaixo alguns registros da edição nacional de"
+            },
+            {
+              "text": " Até Encontrar Meu Marido",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " pela Editora JBC:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Se interessou? Compre pelos nossos links*:",
+          "runs": [
+            {
+              "text": "Se interessou? ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "Compre pelos nossos links*:",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/10/ate-encontrar-meu-marido-capa.jpg",
+          "alt": "Imagem capa do mangá 'Até Encontrar Meu Marido' com um casal de rapazes abraçados em um fundo branco."
+        },
+        {
+          "type": "paragraph",
+          "text": "Edição física | Edição digital",
+          "runs": [
+            {
+              "text": "Edição física ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://link.amazon/B0698gBWu"
+            },
+            {
+              "text": "| "
+            },
+            {
+              "text": "Edição digital",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://link.amazon/B01p3PqCm"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa resenha foi feita com base na edição cedida como material de divulgação para a imprensa pela editora JBC, que disponibilizou o mangá ao JBox.",
+          "runs": [
+            {
+              "text": "Essa resenha foi feita com base na edição cedida como material de divulgação para a imprensa pela editora JBC, que disponibilizou o mangá ao JBox.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+          "runs": [
+            {
+              "text": "O texto presente é de responsabilidade de seu autor e não reflete necessariamente a opinião do site JBox.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "*O JBox participa do programa de parceria da Amazon, podendo ganhar um valor em cima das compras realizadas a partir dos links do site. Contudo, o JBox não tem responsabilidade sobre possíveis erros presentes em recursos integrados ao site, mas produzidos por terceiros.",
+          "runs": [
+            {
+              "text": "*O JBox participa do programa de parceria da Amazon, podendo ganhar um valor em cima das compras realizadas a partir dos links do site. Contudo, o JBox não tem responsabilidade sobre possíveis erros presentes em recursos integrados ao site, mas produzidos por terceiros.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-11-28T14:38:11.000Z",
+      "updatedAt": "2026-11-28T14:42:18.000Z",
+      "expiresAt": "2026-12-05T14:38:11.000Z",
+      "category": "Em alta",
+      "eventType": "TRENDING",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/11/28/critica-ate-encontrar-meu-marido-editora-jbc",
+          "publishedAt": "2026-11-28T14:38:11.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 5,
+      "wordCount": 1023,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 26,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 3,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-75198898",
+      "slug": "pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio-at-jbox-75198898",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório (AT)",
+      "originalTitle": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório (AT)",
       "summary": "Desde o último dia 21 de novembro, o Sábado Animado do SBT passou a contar com o animê Pokémon Jornadas em sua grade de desenhos animados (enquanto Beyblade X saiu fora). O tradicional infantil da casa vai ao ar a partir de 7h30 até 11h — a 1ª parte do bloco, até 9h30, é horário local de SP (transmitido nacionalmente via streaming pelo aplicativo gratuito +SBT ou pelo YouTube da emissora).",
       "author": "Rafael Jiback",
       "tags": [
@@ -90,7 +628,7 @@
       "url": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio",
       "sourceUrl": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio",
       "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/01/POKEMONJORNADAS-DESTACADA.jpg",
-      "mediaQuery": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório",
+      "mediaQuery": "‘Pokémon’ volta à TV aberta pelo SBT, mas com episódio aleatório (AT)",
       "mediaType": "anime",
       "mediaGallery": [
         {
@@ -294,16 +832,31 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "Atualização (28/11): No sábado do dia 28, seguiu-se a continuidade dos episódios da semana anterior. Porém, houve uma ampliação: 4 episódios foram exibidos, dois no início do programa e mais dois na segunda parte.",
+          "runs": [
+            {
+              "text": "Atualização (28/11):",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " No sábado do dia 28, seguiu-se a continuidade dos episódios da semana anterior. Porém, houve uma ampliação: 4 episódios foram exibidos, dois no início do programa e mais dois na segunda parte."
+            }
+          ]
+        },
+        {
           "type": "image",
           "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/11/pokemon-epSBT-cena-e1795823638194.jpeg",
           "alt": "imagem: título do episódio de Pokémon exibido no SBT"
         },
         {
           "type": "paragraph",
-          "text": "Imagem: Reprodução/SBT/X",
+          "text": "Episódio de ‘Pokémon Jornadas Supremas’ exibido no dia 21 de novembro pelo Sábado Animado. | Imagem: Reprodução/SBT/X",
           "runs": [
             {
-              "text": "Imagem: Reprodução/SBT/X"
+              "text": "Episódio de ‘Pokémon Jornadas Supremas’ exibido no dia 21 de novembro pelo Sábado Animado. | Imagem: Reprodução/SBT/X"
             }
           ]
         },
@@ -486,6 +1039,33 @@
           ]
         },
         {
+          "type": "paragraph",
+          "text": "A relação de Pokémon com o SBT não é uma novidade. A emissora já transmitiu filmes da série, começando ainda na época que o animê ia ao ar na Record. Os 3 primeiros filmes e o especial O Retorno de Mewtwo fizeram parte da programação do canal nos anos 2000 graças ao contrato de exclusividade que havia na época com a Warner, distribuidora desses longas. Tempos depois, também foi ao ar o 7º filme, este por outro pacote de distribuição.",
+          "runs": [
+            {
+              "text": "A relação de"
+            },
+            {
+              "text": " Pokémon",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " com o SBT não é uma novidade. A emissora já transmitiu filmes da série, começando ainda na época que o animê ia ao ar na Record. Os 3 primeiros filmes e o especial "
+            },
+            {
+              "text": "O Retorno de Mewtwo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " fizeram parte da programação do canal nos anos 2000 graças ao contrato de exclusividade que havia na época com a Warner, distribuidora desses longas. Tempos depois, também foi ao ar o 7º filme, este por outro pacote de distribuição."
+            }
+          ]
+        },
+        {
           "type": "divider"
         },
         {
@@ -581,7 +1161,7 @@
       ],
       "contentMode": "full",
       "publishedAt": "2026-11-28T00:01:10.000Z",
-      "updatedAt": "2026-11-28T00:03:25.000Z",
+      "updatedAt": "2026-11-28T14:28:06.000Z",
       "expiresAt": "2026-12-05T00:01:10.000Z",
       "category": "Episódios",
       "eventType": "EPISODE",
@@ -596,14 +1176,14 @@
         }
       ],
       "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 551,
+      "readingMinutes": 4,
+      "wordCount": 680,
       "qualityScore": 1,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
         "sections": 0,
-        "blocks": 16,
+        "blocks": 18,
         "sourceCount": 1,
         "ingestMode": "wp-rest",
         "contentMode": "full",
