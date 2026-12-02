@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:39:03.336Z",
+  "generatedAt": "2026-12-02T18:32:28.164Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 37,
+      "count": 38,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,1031 @@
     }
   ],
   "stats": {
-    "collected": 47,
-    "grouped": 18,
-    "published": 18,
-    "newStories": 18,
-    "fullArticles": 18,
+    "collected": 48,
+    "grouped": 21,
+    "published": 21,
+    "newStories": 21,
+    "fullArticles": 21,
     "previewArticles": 0,
-    "avgWords": 385,
-    "withHeroImage": 18,
-    "withOrderedMedia": 18,
+    "avgWords": 371,
+    "withHeroImage": 21,
+    "withOrderedMedia": 21,
     "skippedTranslation": 0,
-    "skippedQuality": 28,
-    "durationMs": 5777
+    "skippedQuality": 26,
+    "durationMs": 5320
   },
   "items": [
+    {
+      "id": "jbox-123eb9ad",
+      "slug": "gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime-jbox-123eb9ad",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "originalTitle": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "summary": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "gegege no kitaro",
+        "gegege no kitaro 2027",
+        "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
+        "novo anime gegege n kitaro"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/gegege-no-kitaro-destacada-1.jpg",
+      "mediaQuery": "‘GeGeGe no Kitaro’ de 2007 ganha curta em comemoração aos 20 anos do animê",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A Toei Animation anunciou na segunda-feira (30) um novo curta-metragem de GeGeGe no Kitaro, que dará continuidade à história da quinta série de animê da franquia. Intitulado Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari (O Retorno de GeGeGe no Kitaro: A 101ª História, em livre tradução), o projeto será lançado na Temporada de Outono de 2027, como parte das comemorações pelos 20 anos do animê.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " anunciou na segunda-feira (30) um novo curta-metragem de "
+            },
+            {
+              "text": "GeGeGe no Kitaro",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", que dará continuidade à história da quinta série de animê da franquia. Intitulado "
+            },
+            {
+              "text": "Kaette Kita GeGeGe no Kitaro: Hyaku Ichi Monogatari",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "O Retorno de GeGeGe no Kitaro: A 101ª História",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", em livre tradução), o projeto será lançado na "
+            },
+            {
+              "text": "Temporada de Outono",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " de 2027, como parte das comemorações pelos 20 anos do animê."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira o teaser:",
+          "runs": [
+            {
+              "text": "Confira o "
+            },
+            {
+              "text": "teaser",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ":"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=N1x7CwwzdR0",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/N1x7CwwzdR0"
+        },
+        {
+          "type": "paragraph",
+          "text": "Como o título indica, o curta se passa após os acontecimentos do episódio 100, que encerrou a quinta série. Minami Takayama retorna para dar voz ao protagonista Kitaro.",
+          "runs": [
+            {
+              "text": "Como o título indica, o curta se passa após os acontecimentos do"
+            },
+            {
+              "text": " episódio 100",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que encerrou a quinta série. "
+            },
+            {
+              "text": "Minami Takayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retorna para dar voz ao protagonista Kitaro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo Yukio Kaizawa na direção, Riku Sanjo (Dragon Quest: The Adventure of Dai) nos roteiros, Ken Ueno no design de personagens e Yosuke Yabumoto no design de personagens secundários. A equipe terá ainda Shohei Hachiya na direção de arte, Narumi Konno na supervisão de cores, Kaori Kobayashi e Ryoko Mita nos efeitos especiais, Mei Ling Xuan na direção de fotografia e composição, e Kasumi Shibata na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio Musuhi.",
+          "runs": [
+            {
+              "text": "A produção também contará com o retorno de integrantes importantes da equipe original, incluindo "
+            },
+            {
+              "text": "Yukio Kaizawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção, "
+            },
+            {
+              "text": "Riku Sanjo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Dragon Quest: The Adventure of Dai",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") nos roteiros, "
+            },
+            {
+              "text": "Ken Ueno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no design de personagens e "
+            },
+            {
+              "text": "Yosuke Yabumoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no design de personagens secundários. A equipe terá ainda "
+            },
+            {
+              "text": "Shohei Hachiya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção de arte,"
+            },
+            {
+              "text": " Narumi Konno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na supervisão de cores,"
+            },
+            {
+              "text": " Kaori Kobayashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Ryoko Mita",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " nos efeitos especiais, "
+            },
+            {
+              "text": "Mei Ling Xuan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na direção de fotografia e composição, e "
+            },
+            {
+              "text": "Kasumi Shibata",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na edição. Embora a Toei Animation apresente o projeto, a produção da animação ficará a cargo do estúdio "
+            },
+            {
+              "text": "Musuhi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Criado por Shigeru Mizuki, o mangá original começou a ser publicado em 1959, inicialmente sob o título Hakaba Kitaro. Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela Crunchyroll. Em 2008, foi lançado também um spin-off com o mesmo nome original do mangá, Hakaba Kitaro, exibido no bloco noturno Noitamina, da Fuji TV, com uma pegada mais sombria.",
+          "runs": [
+            {
+              "text": "Criado por "
+            },
+            {
+              "text": "Shigeru Mizuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", o mangá original começou a ser publicado em "
+            },
+            {
+              "text": "1959",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", inicialmente sob o título "
+            },
+            {
+              "text": "Hakaba Kitaro",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". Ao todo, foram lançados seis animês seriados adaptando as histórias, cada um em uma década, sempre atualizando uma nova geração de espectadores: em 1968, 1971, 1985, 1996, o de 2007 (que comemorará 20 anos) e o mais recente de 2018, disponível por aqui pela "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Em 2008, foi lançado também um"
+            },
+            {
+              "text": " spin-off",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " com o mesmo nome original do mangá, "
+            },
+            {
+              "text": "Hakaba Kitaro",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", exibido no bloco noturno"
+            },
+            {
+              "text": " Noitamina",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da Fuji TV, com uma pegada mais sombria."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural.",
+          "runs": [
+            {
+              "text": "A trama acompanha Kitaro, último representante da Tribo Fantasma, que tem a missão nada tranquila de manter a convivência pacífica entre humanos e yokais. Para isso, ele conta com a ajuda de uma turma pra lá de peculiar: seu pai, Medama-Oyaji, um fantasma que acabou reencarnando em um globo ocular, o inconveniente Nezumi-Otoko, e a poderosa Neko-Musume. Juntos, eles encaram todo tipo de confusão e ameaça sobrenatural."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Canal oficial da Toei Animation no YouTube",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Canal oficial da Toei Animation no YouTube",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.youtube.com/watch?v=N1x7CwwzdR0"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-02T15:57:11.000Z",
+      "updatedAt": "2026-12-02T15:57:58.000Z",
+      "expiresAt": "2026-12-09T15:57:11.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/02/gegege-no-kitaro-de-2007-ganha-curta-em-comemoracao-aos-20-anos-do-anime",
+          "publishedAt": "2026-12-02T15:57:11.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 379,
+      "qualityScore": 0.985,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-12ac2cbc",
+      "slug": "rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro-jbox-12ac2cbc",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "originalTitle": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "summary": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cinema",
+        "Streaming",
+        "Evangelion",
+        "filmes de Evangelion",
+        "netflix",
+        "rebuild of evangelion"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-destacada.jpg",
+      "mediaQuery": "‘Rebuild of Evangelion’ chega completo à Netflix em dezembro",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
+          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado pela Netflix que a tetralogia Rebuild of Evangelion estreia na plataforma no próximo dia 18 de dezembro. A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo.",
+          "runs": [
+            {
+              "text": "Foi anunciado pela "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que a tetralogia "
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia na plataforma no próximo dia "
+            },
+            {
+              "text": "18 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A Netflix já disponibilizava todas as outras produções principais da franquia, mas nunca chegou a ter os filmes de releitura em seu catálogo."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/rebuild-of-evangelion-poster.jpg",
+          "alt": "imagem: pôster da tetralogia 'Rebuild of Evangelion' apresentand cenas de cada um dos filmes."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Netflix.",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Netflix."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rebuild of Evangelion estava anteriormente disponível no Prime Video, da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de Evangelion:3.0+1.01: A Esperança, que encerrou a tetralogia.",
+          "runs": [
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estava "
+            },
+            {
+              "text": "anteriormente disponível no Prime Video",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/08/13/rebuild-of-evangelion-estreia-na-amazon-prime-video/"
+            },
+            {
+              "text": ", da Amazon, mas foi removido no último mês de agosto da plataforma. Os filmes estrearam por lá em 2021, ação que marcou o lançamento mundial de "
+            },
+            {
+              "text": "Evangelion:3.0+1.01: A Esperança",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", que encerrou a tetralogia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto Rebuild of Evangelion foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem",
+          "runs": [
+            {
+              "text": "O projeto "
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi iniciado em 2007 com o lançamento do primeiro filme. Os seguintes vieram em 2009, 2012 e 2021. Os filmes fazem uma releitura da história original do animê, com o começo bem similar à série original, mas com mudanças substanciais acontecendo a partir do segundo longa-metragem"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela Paris Filmes, com apenas as duas primeiras produções de Rebuild tendo sido lançadas.",
+          "runs": [
+            {
+              "text": "Além do lançamento no Prime Video, os longas chegaram a ter lançamento em homevídeo no Brasil pela "
+            },
+            {
+              "text": "Paris Filmes",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com apenas as duas primeiras produções de "
+            },
+            {
+              "text": "Rebuild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " tendo sido lançadas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No início deste ano, Evangelion teve um novo animê anunciado para a franquia, conhecido por enquanto apenas pelo título do projeto, Next Genesis.",
+          "runs": [
+            {
+              "text": "No início deste ano, "
+            },
+            {
+              "text": "Evangelion",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
+            },
+            {
+              "text": " teve um novo animê anunciado para a franquia",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/02/23/evangelion-ganha-anime-escrito-por-yoko-taro-criador-de-nier/"
+            },
+            {
+              "text": ", conhecido por enquanto apenas pelo título do projeto, "
+            },
+            {
+              "text": "Next Genesis",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Netflix (X/Twitter)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Netflix (X/Twitter)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://x.com/NetflixBrasil/status/2127356968155152494"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-02T13:50:48.000Z",
+      "updatedAt": "2026-12-02T13:51:49.000Z",
+      "expiresAt": "2026-12-09T13:50:48.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro",
+          "publishedAt": "2026-12-02T13:50:48.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 210,
+      "qualityScore": 0.966,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-232b1926",
+      "slug": "the-sorcery-emperor-s-aide-ganhara-manga-animenew-232b1926",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Sorcery Emperor’s Aide ganhará mangá",
+      "originalTitle": "The Sorcery Emperor’s Aide ganhará mangá",
+      "summary": "A light novel The Sorcery Emperor’s Aide Breaks the Second Catastrophe (Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku), escrita por Sty, receberá uma adaptação em mangá ilustrada por Raku Okuda, iniciada na revista Comp Ace.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Light Novel",
+        "Mangás",
+        "Notícias",
+        "Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku",
+        "The Sorcery Emperor's Aide Breaks the Second Catastrophe"
+      ],
+      "url": "https://animenew.com.br/the-sorcery-emperors-aide-manga",
+      "sourceUrl": "https://animenew.com.br/the-sorcery-emperors-aide-manga",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Sorcery-Emperors-Aide-ganhara-manga.webp",
+      "mediaQuery": "The Sorcery Emperor’s Aide ganhará mangá",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Sorcery-Emperors-Aide.webp",
+          "alt": "The Sorcery Emperor's Aide",
+          "caption": "© Sty, Shikiso, Kadokawa"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A light novel The Sorcery Emperor’s Aide Breaks the Second Catastrophe (Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku), escrita por Sty, receberá uma adaptação em mangá ilustrada por Raku Okuda, iniciada na revista Comp Ace.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "light novel",
+              "href": "https://animenew.com.br/light-novel"
+            },
+            {
+              "text": " The Sorcery Emperor’s Aide Breaks the Second Catastrophe ("
+            },
+            {
+              "text": "Majutsutei no Sanbō wa Nidome no Hametsu wo Uchikudaku",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), escrita por Sty, receberá uma adaptação em "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " ilustrada por Raku Okuda, iniciada na revista "
+            },
+            {
+              "text": "Comp Ace",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Mangá Märchen Crown será encerrado em novembro",
+              "runs": [
+                {
+                  "text": "Mangá Märchen Crown será encerrado em novembro",
+                  "href": "https://animenew.com.br/marchen-crown-manga-chega-ao-fim"
+                }
+              ]
+            },
+            {
+              "text": "Naruto: Shadow Rising é destaque na Weekly Shonen Jump",
+              "runs": [
+                {
+                  "text": "Naruto: Shadow Rising é destaque na Weekly Shonen Jump",
+                  "href": "https://animenew.com.br/naruto-shadow-rising-novo-manga-kishimoto-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A publicação estreou na edição de janeiro de 2027 da revista da Kadokawa, lançada na quinta-feira, 26 de novembro. A adaptação ganhou anúncio anteriormente na edição de dezembro da Comp Ace.",
+          "runs": [
+            {
+              "text": "A publicação estreou na edição de janeiro de 2027 da revista da Kadokawa, lançada na quinta-feira, 26 de novembro. A adaptação ganhou anúncio anteriormente na edição de dezembro da Comp Ace."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Sorcery-Emperors-Aide.webp",
+          "alt": "The Sorcery Emperor's Aide",
+          "caption": "© Sty, Shikiso, Kadokawa"
+        },
+        {
+          "type": "heading",
+          "text": "História acompanha mago que volta ao passado",
+          "runs": [
+            {
+              "text": "História acompanha mago que volta ao passado",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Balam, um mago que atua como estrategista de Anim, o Imperador da Magia e seu amigo de infância. Quando a ameaça de Seraph coloca o mundo em perigo, Balam utiliza uma joia mágica deixada por sua falecida namorada.",
+          "runs": [
+            {
+              "text": "A trama acompanha Balam, um mago que atua como estrategista de Anim, o Imperador da Magia e seu amigo de infância. Quando a ameaça de Seraph coloca o mundo em perigo, Balam utiliza uma joia mágica deixada por sua falecida namorada.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Com ela, o personagem libera todo o potencial de sua habilidade Transformação Mágica, capaz de transformar sua própria morte e vida. Assim, ele retorna à infância, antes de Anim se tornar o Imperador da Magia, com o objetivo de salvar o amigo e impedir a catástrofe.",
+          "runs": [
+            {
+              "text": "Com ela, o personagem libera todo o potencial de sua habilidade Transformação Mágica, capaz de transformar sua própria morte e vida. Assim, ele retorna à infância, antes de Anim se tornar o Imperador da Magia, com o objetivo de salvar o amigo e impedir a catástrofe.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Publicação da light novel",
+          "runs": [
+            {
+              "text": "Publicação da light novel",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Sty começou a publicar a história no site Kakuyomu em janeiro de 2024. A Kadokawa lançou o primeiro volume da light novel em 17 de julho, com ilustrações de Shikiso. Contudo o segundo volume chegou às lojas em 17 de novembro.",
+          "runs": [
+            {
+              "text": "Sty começou a publicar a história no site "
+            },
+            {
+              "text": "Kakuyomu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " em janeiro de 2024. A Kadokawa lançou o primeiro volume da light novel em 17 de julho, com ilustrações de Shikiso. Contudo o segundo volume chegou às lojas em 17 de novembro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim a adaptação em mangá tem arte de Raku Okuda, responsável por levar a história para as páginas da Comp Ace.",
+          "runs": [
+            {
+              "text": "Por fim a adaptação em mangá tem arte de Raku Okuda, responsável por levar a história para as páginas da Comp Ace."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "ANN",
+              "href": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Sorcery Emperor’s Aide ganhará mangá.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Sorcery Emperor’s Aide ganhará mangá",
+              "href": "https://animenew.com.br/the-sorcery-emperors-aide-manga/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-01T23:58:35.000Z",
+      "updatedAt": "2026-12-01T23:58:35.000Z",
+      "expiresAt": "2026-12-08T23:58:35.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/the-sorcery-emperors-aide-manga",
+          "publishedAt": "2026-12-01T23:58:35.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 269,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-037dae71",
       "slug": "metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes-jbox-037dae71",
