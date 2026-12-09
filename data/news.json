@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T15:50:34.872Z",
+  "generatedAt": "2026-12-09T01:28:53.977Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 35,
+      "count": 34,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,571 @@
     }
   ],
   "stats": {
-    "collected": 45,
-    "grouped": 23,
-    "published": 23,
-    "newStories": 23,
-    "fullArticles": 23,
+    "collected": 44,
+    "grouped": 22,
+    "published": 22,
+    "newStories": 22,
+    "fullArticles": 22,
     "previewArticles": 0,
-    "avgWords": 292,
-    "withHeroImage": 23,
-    "withOrderedMedia": 23,
+    "avgWords": 289,
+    "withHeroImage": 22,
+    "withOrderedMedia": 22,
     "skippedTranslation": 0,
     "skippedQuality": 22,
-    "durationMs": 5982
+    "durationMs": 6100
   },
   "items": [
+    {
+      "id": "jbox-9e707e39",
+      "slug": "morre-jun-maeda-escritor-e-compositor-da-key-jbox-9e707e39",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Morre Jun Maeda, escritor e compositor da Key",
+      "originalTitle": "Morre Jun Maeda, escritor e compositor da Key",
+      "summary": "No último mês de outubro, foi divulgado pela Visual Arts que o escritor e compositor Jun Maeda tinha descoberto um câncer na faringe. Hoje, dia 8, foi informado que o artista faleceu no último dia 28 de novembro. Ele tinha 51 anos de idade.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cotidiano",
+        "Games",
+        "Música",
+        "AIR",
+        "Angel Beats",
+        "Clannad",
+        "Heaven Burns Red",
+        "Jun Maeda",
+        "key",
+        "Little Busters!",
+        "Visual Arts"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/08/morre-jun-maeda-escritor-e-compositor-da-key",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/08/morre-jun-maeda-escritor-e-compositor-da-key",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/10/jun-maeda-destacada.jpg",
+      "mediaQuery": "Morre Jun Maeda, escritor e compositor da Key",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-ryukishi07-mensagem.jpg",
+          "alt": "imagem: print de post da 07th Expansion no X/Twitter sobre a morte de Jun Maeda.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-hikaru-midorikawa-mensagem.jpg",
+          "alt": "imagem: mensagem de Hikaru Midorikawa sobre a morte de Jun Maeda.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-junichi-sato-mensagem.jpg",
+          "alt": "imagem: mensagem de Junichi Sato sobre a morte de Jun Maeda.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-comiket-mensagem.jpg",
+          "alt": "imagem: mensagem da Comiket sobre a morte de Jun Maeda.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/rnA4kPAgqHY"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "No último mês de outubro, foi divulgado pela Visual Arts que o escritor e compositor Jun Maeda tinha descoberto um câncer na faringe. Hoje, dia 8, foi informado que o artista faleceu no último dia 28 de novembro. Ele tinha 51 anos de idade.",
+          "runs": [
+            {
+              "text": "No último mês de outubro, foi divulgado pela "
+            },
+            {
+              "text": "Visual Arts",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que o escritor e compositor "
+            },
+            {
+              "text": "Jun Maeda tinha descoberto um câncer na faringe",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/10/19/jun-maeda-escritor-e-compositor-descobre-cancer-na-faringe/"
+            },
+            {
+              "text": ". Hoje, dia 8, foi informado que o artista"
+            },
+            {
+              "text": " faleceu no último dia 28 de novembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ele tinha 51 anos de idade."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maeda vinha sofrendo com a doença desde o primeiro semestre deste ano, descobrindo por volta do meio do ano que se tratava de um câncer. Depois de levar em consideração seu estado de saúde, ele preferiu um tratamento paliativo contra a doença para que conseguisse focar seus esforços na produção criativa até quando conseguisse.",
+          "runs": [
+            {
+              "text": "Maeda vinha sofrendo com a doença desde o primeiro semestre deste ano, descobrindo por volta do meio do ano que se tratava de um câncer. Depois de levar em consideração seu estado de saúde, ele preferiu um tratamento paliativo contra a doença para que conseguisse focar seus esforços na produção criativa até quando conseguisse."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foi divulgado que um funeral já foi feito com familiares próximos, mas um memorial acontecerá posteriormente, sendo aberto ao público.",
+          "runs": [
+            {
+              "text": "Foi divulgado que um funeral já foi feito com familiares próximos, mas um memorial acontecerá posteriormente, sendo aberto ao público."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=rnA4kPAgqHY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/rnA4kPAgqHY"
+        },
+        {
+          "type": "paragraph",
+          "text": "O autor começou sua carreira nos anos 1990 trabalhando em visual novels da Nexton, saindo da desenvolvedora junto de outros criadores para fundar a Key, onde ele atuou como escritor e compositor de grande parte dos jogos e produções derivadas do estúdio. Ele é conhecido pelo trabalho para títulos como Kanon, Clannad, Air, Angel Beats, Little Busters!, entre outros.",
+          "runs": [
+            {
+              "text": "O autor começou sua carreira nos anos 1990 trabalhando em"
+            },
+            {
+              "text": " visual novels",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " da Nexton, saindo da desenvolvedora junto de outros criadores para fundar a "
+            },
+            {
+              "text": "Key",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", onde ele atuou como escritor e compositor de grande parte dos jogos e produções derivadas do estúdio. Ele é conhecido pelo trabalho para títulos como "
+            },
+            {
+              "text": "Kanon",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Clannad",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Air",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Angel Beats",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Little Busters!",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", entre outros."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nos últimos anos, Maeda trabalhava no jogo Heaven Burns Red, onde completou seu trabalho até o capítulo 6, incluindo trechos da história e composição de músicas. Ele também tinha um novo projeto musical que pretendia lançar quando tivesse com várias composições criadas, mas decidiu focar em terminar as músicas em que já estava trabalhando devido às complicações do câncer. Futuramente, a Visual Arts deve lançar as composições no YouTube.",
+          "runs": [
+            {
+              "text": "Nos últimos anos, Maeda trabalhava no jogo "
+            },
+            {
+              "text": "Heaven Burns Red",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", onde completou seu trabalho até o capítulo 6, incluindo trechos da história e composição de músicas. Ele também tinha um novo projeto musical que pretendia lançar quando tivesse com várias composições criadas, mas decidiu focar em terminar as músicas em que já estava trabalhando devido às complicações do câncer. Futuramente, a Visual Arts deve lançar as composições no YouTube."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Artistas e instituições se manifestaram sobre a morte de Maeda. Confira algumas das mensagens abaixo:",
+          "runs": [
+            {
+              "text": "Artistas e instituições se manifestaram sobre a morte de Maeda. Confira algumas das mensagens abaixo:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ryukishi07 (criador de Higurashi e Umineko):",
+          "runs": [
+            {
+              "text": "Ryukishi07",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (criador de "
+            },
+            {
+              "text": "Higurashi",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Umineko",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "):"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-ryukishi07-mensagem.jpg",
+          "alt": "imagem: print de post da 07th Expansion no X/Twitter sobre a morte de Jun Maeda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/X",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/X"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Quero oferecer minhas sinceras condolências pela morte de Maeda-san. Sem ele, não haveria Ryukishi07, nem “Higurashi”. É impossível falar sobre minha juventude — ou sobre minha vida — sem falar de seus trabalhos.",
+          "runs": [
+            {
+              "text": "Quero oferecer minhas sinceras condolências pela morte de Maeda-san. Sem ele, não haveria Ryukishi07, nem “Higurashi”. É impossível falar sobre minha juventude — ou sobre minha vida — sem falar de seus trabalhos.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Meus mais sinceros pêsames.",
+          "runs": [
+            {
+              "text": "Meus mais sinceros pêsames.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Hikaru Midorikawa (voz de Kyousuke em Little Busters! e Kunisaki em Air):",
+          "runs": [
+            {
+              "text": "Hikaru Midorikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (voz de Kyousuke em "
+            },
+            {
+              "text": "Little Busters!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e Kunisaki em "
+            },
+            {
+              "text": "Air",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "):"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-hikaru-midorikawa-mensagem.jpg",
+          "alt": "imagem: mensagem de Hikaru Midorikawa sobre a morte de Jun Maeda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nunca tive a chance de sentar para conversar frente a frente com Maeda-san. Queria realmente ter tido essa oportunidade. Muito obrigado por me deixar fazer parte de trabalhos tão maravilhosos. Espero que você descanse em paz. Meus mais sinceros pêsames.",
+          "runs": [
+            {
+              "text": "Nunca tive a chance de sentar para conversar frente a frente com Maeda-san. Queria realmente ter tido essa oportunidade. Muito obrigado por me deixar fazer parte de trabalhos tão maravilhosos. Espero que você descanse em paz. Meus mais sinceros pêsames.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Junichi Sato (compositor da banda fhána):",
+          "runs": [
+            {
+              "text": "Junichi Sato",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (compositor da banda fhána):"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-junichi-sato-mensagem.jpg",
+          "alt": "imagem: mensagem de Junichi Sato sobre a morte de Jun Maeda."
+        },
+        {
+          "type": "paragraph",
+          "text": "A história da fhána começou quando nós três — todos grandes fãs de “Clannad” — nos juntamos em um maid café, tocamos uma versão de “Dango Daikazoku” e assim decidimos formar uma banda.",
+          "runs": [
+            {
+              "text": "A história da fhána começou quando nós três — todos grandes fãs de “Clannad” — nos juntamos em um maid café, tocamos uma versão de “Dango Daikazoku” e assim decidimos formar uma banda.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "As histórias e as músicas criadas por Jun Maeda — que nos uniram aquele dia — continuam, até hoje, como uma das grandes inspirações para minhas composições. Muito obrigado, Jun Maeda. Eu ofereço os meus mais sinceros pêsames.",
+          "runs": [
+            {
+              "text": "As histórias e as músicas criadas por Jun Maeda — que nos uniram aquele dia — continuam, até hoje, como uma das grandes inspirações para minhas composições. Muito obrigado, Jun Maeda. Eu ofereço os meus mais sinceros pêsames.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Comiket (evento de publicação de obras independentes, incluindo quadrinhos e visual novels):",
+          "runs": [
+            {
+              "text": "Comiket",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (evento de publicação de obras independentes, incluindo quadrinhos e "
+            },
+            {
+              "text": "visual novels",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "):"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/jun-maeda-comiket-mensagem.jpg",
+          "alt": "imagem: mensagem da Comiket sobre a morte de Jun Maeda."
+        },
+        {
+          "type": "paragraph",
+          "text": "É impossível não falar sobre a influência dos jogos bishoujo para o crescimento da Comiket e para o estabelecimento de estandes corporativos. No passado, existia um gênero chamado “Leaf & Key”. E não é preciso dizer que vários dos jogos criados por Jun Maeda são amados pelo público do nosso evento. Lamentamos sua morte prematura e oramos para que sua alma descanse em paz.",
+          "runs": [
+            {
+              "text": "É impossível não falar sobre a influência dos jogos bishoujo para o crescimento da Comiket e para o estabelecimento de estandes corporativos. No passado, existia um gênero chamado “Leaf & Key”. E não é preciso dizer que vários dos jogos criados por Jun Maeda são amados pelo público do nosso evento. Lamentamos sua morte prematura e oramos para que sua alma descanse em paz.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Deixamos nossos sentimentos aos familiares, amigos e fãs de Jun Maeda, que nos proporcionou tantas obras que tocaram nosso coração.",
+          "runs": [
+            {
+              "text": "Deixamos nossos sentimentos aos familiares, amigos e fãs de Jun Maeda, que nos proporcionou tantas obras que tocaram nosso coração."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Visual Arts",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Visual Arts",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://nhp.visual-arts.jp/wp/wp-content/uploads/2026/12/VA20261208_EN.pdf"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-08T17:55:29.000Z",
+      "updatedAt": "2026-12-08T23:00:02.000Z",
+      "expiresAt": "2026-12-15T17:55:29.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/08/morre-jun-maeda-escritor-e-compositor-da-key",
+          "publishedAt": "2026-12-08T17:55:29.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 3,
+      "wordCount": 551,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 26,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 4,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-2ae20b43",
       "slug": "shangri-la-frontier-3-revela-musicas-de-abertura-e-encerramento-animenew-2ae20b43",
@@ -7099,1043 +7650,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-037dae71",
-      "slug": "metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes-jbox-037dae71",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Metal Hero: Quadrinho nacional inspirado em tokusatsu será lançado este mês",
-      "originalTitle": "Metal Hero: Quadrinho nacional inspirado em tokusatsu será lançado este mês",
-      "summary": "A Editora Taverna do Rei anunciou o lançamento de Metal Hero, novo quadrinho nacional que bebe diretamente da fonte dos clássicos tokusatsu para contar uma história dramática sobre os bastidores da fama e o peso do tempo. A obra tem lançamento previsto para o dia 21 de dezembro de 2026.",
-      "author": "Matheus Mossmann",
-      "tags": [
-        "HQs",
-        "Tokusatsu",
-        "metal hero",
-        "quadrinho de tokusatsu",
-        "taverna do rei",
-        "tokusatsu mangá"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/01/metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/01/metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/metalherodestaque.jpg",
-      "mediaQuery": "Metal Hero: Quadrinho nacional inspirado em tokusatsu será lançado este mês",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/steelion.jpg",
-          "alt": "Capa e contracapa do quadrinho nacional Metal Hero",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/metalhero-interna.jpg",
-          "alt": "",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A Editora Taverna do Rei anunciou o lançamento de Metal Hero, novo quadrinho nacional que bebe diretamente da fonte dos clássicos tokusatsu para contar uma história dramática sobre os bastidores da fama e o peso do tempo. A obra tem lançamento previsto para o dia 21 de dezembro de 2026.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Editora Taverna do Rei",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " anunciou o lançamento de "
-            },
-            {
-              "text": "Metal Hero",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", novo quadrinho nacional que bebe diretamente da fonte dos clássicos tokusatsu para contar uma história dramática sobre os bastidores da fama e o peso do tempo. A obra tem lançamento previsto para o dia "
-            },
-            {
-              "text": "21 de dezembro de 2026",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Com roteiro de Felipe Pan, arte de Akíla Gabriel e participações especiais de Theuz e Liriel, a trama mistura ação, ficção científica e a estética característica dos heróis metálicos japoneses a uma abordagem mais madura e introspectiva.",
-          "runs": [
-            {
-              "text": "Com roteiro de "
-            },
-            {
-              "text": "Felipe Pan",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", arte de "
-            },
-            {
-              "text": "Akíla Gabriel",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e participações especiais de "
-            },
-            {
-              "text": "Theuz",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Liriel",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", a trama mistura ação, ficção científica e a estética característica dos heróis metálicos japoneses a uma abordagem mais madura e introspectiva."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/steelion.jpg",
-          "alt": "Capa e contracapa do quadrinho nacional Metal Hero"
-        },
-        {
-          "type": "paragraph",
-          "text": "Capa e contracapa do quadrinho nacional Metal Hero | Imagem: Divulgação/Taverna do Rei Editora",
-          "runs": [
-            {
-              "text": "Capa e contracapa do quadrinho nacional Metal Hero | Imagem: Divulgação/Taverna do Rei Editora"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na história, acompanhamos Yoshinori Sato, ator que no passado alcançou o estrelato como o protagonista de Steelion, uma das maiores séries de Metal Hero de sua geração. Vinte anos após o auge, sua rotina se resume ao circuito de convenções, à nostalgia dos fãs e à tentativa de lidar com uma carreira que nunca mais atingiu o mesmo patamar.",
-          "runs": [
-            {
-              "text": "Na história, acompanhamos "
-            },
-            {
-              "text": "Yoshinori Sato",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", ator que no passado alcançou o estrelato como o protagonista de "
-            },
-            {
-              "text": "Steelion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", uma das maiores séries de "
-            },
-            {
-              "text": "Metal Hero",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " de sua geração. Vinte anos após o auge, sua rotina se resume ao circuito de convenções, à nostalgia dos fãs e à tentativa de lidar com uma carreira que nunca mais atingiu o mesmo patamar."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O cenário muda quando surge uma proposta inesperada para reunir o antigo elenco e colocá-lo novamente sob os holofotes. Em meio a discussões sobre adaptações estadunidenses, reencontros delicados e fantasmas do passado, Sato descobre que os maiores desafios não estão nos monstros de borracha, mas em questões como depressão, saúde mental, amizade e a busca por um novo propósito quando as câmeras se apagam.",
-          "runs": [
-            {
-              "text": "O cenário muda quando surge uma proposta inesperada para reunir o antigo elenco e colocá-lo novamente sob os holofotes. Em meio a discussões sobre adaptações estadunidenses, reencontros delicados e fantasmas do passado, Sato descobre que os maiores desafios não estão nos monstros de borracha, mas em questões como depressão, saúde mental, amizade e a busca por um novo propósito quando as câmeras se apagam."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/metalhero-interna.jpg"
-        },
-        {
-          "type": "paragraph",
-          "text": "Páginas internas de Metal Hero | Imagem: Divulgação/Taverna do Rei",
-          "runs": [
-            {
-              "text": "Páginas internas de Metal Hero | Imagem: Divulgação/Taverna do Rei"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ficha Técnica",
-          "runs": [
-            {
-              "text": "Ficha Técnica",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Título: Metal Hero",
-              "runs": [
-                {
-                  "text": "Título:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " "
-                },
-                {
-                  "text": "Metal Hero",
-                  "marks": [
-                    "em"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Roteiro: Felipe Pan",
-              "runs": [
-                {
-                  "text": "Roteiro:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " Felipe Pan"
-                }
-              ]
-            },
-            {
-              "text": "Arte: Akíla Gabriel (com participações de Theuz e Liriel)",
-              "runs": [
-                {
-                  "text": "Arte:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " Akíla Gabriel (com participações de Theuz e Liriel)"
-                }
-              ]
-            },
-            {
-              "text": "Editora: Taverna do Rei",
-              "runs": [
-                {
-                  "text": "Editora:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " Taverna do Rei"
-                }
-              ]
-            },
-            {
-              "text": "Data de lançamento: 21 de dezembro de 2026",
-              "runs": [
-                {
-                  "text": "Data de lançamento:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " 21 de dezembro de 2026"
-                }
-              ]
-            },
-            {
-              "text": "Formato: 13,7 × 20 cm",
-              "runs": [
-                {
-                  "text": "Formato:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " 13,7 × 20 cm"
-                }
-              ]
-            },
-            {
-              "text": "Páginas: 160",
-              "runs": [
-                {
-                  "text": "Páginas:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " 160"
-                }
-              ]
-            },
-            {
-              "text": "Acabamento: Capa cartão com orelhas",
-              "runs": [
-                {
-                  "text": "Acabamento:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " Capa cartão com orelhas"
-                }
-              ]
-            },
-            {
-              "text": "Classificação indicativa: 14 anos",
-              "runs": [
-                {
-                  "text": "Classificação indicativa:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " 14 anos"
-                }
-              ]
-            },
-            {
-              "text": "Preço de capa: R$ 59,90",
-              "runs": [
-                {
-                  "text": "Preço de capa:",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " R$ 59,90"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Comunicado de imprensa",
-          "runs": [
-            {
-              "text": "Fonte:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Comunicado de imprensa",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-01T18:13:19.000Z",
-      "updatedAt": "2026-12-01T18:14:54.000Z",
-      "expiresAt": "2026-12-08T18:13:19.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/01/metal-hero-quadrinho-nacional-inspirado-em-tokusatsu-sera-lancado-este-mes",
-          "publishedAt": "2026-12-01T18:13:19.000Z",
-          "author": "Matheus Mossmann"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 305,
-      "qualityScore": 0.92,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 13,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-e4d842f4",
-      "slug": "voltron-prime-video-apresenta-trailer-e-primeiras-imagens-do-filme-live-action-jbox-e4d842f4",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Voltron: Prime Video apresenta trailer e primeiras imagens do filme live-action",
-      "originalTitle": "Voltron: Prime Video apresenta trailer e primeiras imagens do filme live-action",
-      "summary": "A Amazon MGM Studios divulgou um trailer e as primeiras imagens oficiais da adaptação em live-action de Voltron. Dirigido por Rawson Marshall Thurber (Alerta Vermelho), o longa tem estreia confirmada diretamente no catálogo do Prime Video em 2027.",
-      "author": "Matheus Mossmann",
-      "tags": [
-        "Anime",
-        "Cinema",
-        "Live Action",
-        "Streaming",
-        "filme de voltron",
-        "Voltron",
-        "voltron live action",
-        "voltron prime video"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/01/voltron-prime-video-apresenta-trailer-e-primeiras-imagens-do-filme-live-action",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/01/voltron-prime-video-apresenta-trailer-e-primeiras-imagens-do-filme-live-action",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/voltron2.jpg",
-      "mediaQuery": "Voltron: Prime Video apresenta trailer e primeiras imagens do filme live-action",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/BaRFGlaVsR8"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/6OSIsc2NN3s"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/UmrPN7-K_9g"
-        },
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/NXW1waqRCb0"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A Amazon MGM Studios divulgou um trailer e as primeiras imagens oficiais da adaptação em live-action de Voltron. Dirigido por Rawson Marshall Thurber (Alerta Vermelho), o longa tem estreia confirmada diretamente no catálogo do Prime Video em 2027.",
-          "runs": [
-            {
-              "text": "A Amazon MGM Studios divulgou um trailer e as primeiras imagens oficiais da adaptação em live-action de "
-            },
-            {
-              "text": "Voltron",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Dirigido por Rawson Marshall Thurber ("
-            },
-            {
-              "text": "Alerta Vermelho",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), o longa tem estreia confirmada diretamente no catálogo do Prime Video em 2027."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=BaRFGlaVsR8",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/BaRFGlaVsR8"
-        },
-        {
-          "type": "paragraph",
-          "text": "Segundo Thurber, a produção não adapta a recente série animada da Dreamworks (exibida pela Netflix), mas sim busca referências diretas na animação clássica dos anos 1980. A trama acompanha uma nova equipe de jovens pilotos ambientada duas gerações após os defensores originais. O elenco reúne veteranos de peso nos papéis da realeza e dos vilões intergalácticos, ao lado de novos nomes no comando dos robôs:",
-          "runs": [
-            {
-              "text": "Segundo Thurber, a produção não adapta a recente série animada da Dreamworks (exibida pela Netflix), mas sim busca referências diretas na animação clássica dos anos 1980. A trama acompanha uma nova equipe de jovens pilotos ambientada duas gerações após os defensores originais. O elenco reúne veteranos de peso nos papéis da realeza e dos vilões intergalácticos, ao lado de novos nomes no comando dos robôs:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Henry Cavill como o Rei Alrin de Altea",
-              "runs": [
-                {
-                  "text": "Henry Cavill ",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": "como o"
-                },
-                {
-                  "text": " Rei Alrin de Altea",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Sterling K. Brown como o vilão Rei Zarkon III",
-              "runs": [
-                {
-                  "text": "Sterling K. Brown ",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": "como o vilão"
-                },
-                {
-                  "text": " Rei Zarkon III",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Rita Ora como a bruxa Haggar",
-              "runs": [
-                {
-                  "text": "Rita Ora ",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": "como a bruxa"
-                },
-                {
-                  "text": " Haggar",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Os novos pilotos: Alba Baptista (Ava, Leão Negro), John Kim (Nox, Leão Vermelho), Daniel Quinn-Toye (Macallan Bryce, Leão Verde), Tharanya Tharan (Tiki, Leão Azul) e Samson Kayo (Dako, Leão Amarelo)",
-              "runs": [
-                {
-                  "text": "Os novos pilotos: Alba Baptista (Ava, Leão Negro), John Kim (Nox, Leão Vermelho), Daniel Quinn-Toye (Macallan Bryce, Leão Verde), Tharanya Tharan (Tiki, Leão Azul) ",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": "e"
-                },
-                {
-                  "text": " Samson Kayo (Dako, Leão Amarelo)",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Lançado nos Estados Unidos em 1984 pela produtora World Events Productions (WEP), Voltron: Defender of the Universe é um caso de “frankenstein” da década de 1980, uma prática comum na época em que produtoras norte-americanas compravam animês distintos, reeditavam as cenas, alteravam nomes e criavam novas dublagens para vender a obra como um produto inédit. Para montar o universo de Voltron, a WEP uniu dois animês mecha completamente independentes da Toei Animation:",
-          "runs": [
-            {
-              "text": "Lançado nos Estados Unidos em 1984 pela produtora World Events Productions (WEP), "
-            },
-            {
-              "text": "Voltron: Defender of the Universe",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é um caso de “frankenstein” da década de 1980, uma prática comum na época em que produtoras norte-americanas compravam animês distintos, reeditavam as cenas, alteravam nomes e criavam novas dublagens para vender a obra como um produto inédit. Para montar o universo de "
-            },
-            {
-              "text": "Voltron",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", a WEP uniu "
-            },
-            {
-              "text": "dois animês ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "mecha",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " completamente independentes",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " da Toei Animation:"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Hyakujuu Ou GoLion (Beast King GoLion, 1981): É a base da versão mais famosa da franquia (o “Voltron dos Leões”). Na história original japonesa, cinco pilotos espaciais escapam da escravidão no Império Galra e chegam ao planeta Altea, onde assumem o controle de cinco leões robóticos lendários que se unem para formar o gigante GoLion. A adaptação americana suavizou bastante a violência e as mortes do roteiro original para adequar o desenho ao público infantil.",
-          "runs": [
-            {
-              "text": "Hyakujuu Ou GoLion",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " (",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Beast King GoLion",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", 1981):",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " É a base da versão mais famosa da franquia (o “Voltron dos Leões”). Na história original japonesa, cinco pilotos espaciais escapam da escravidão no Império Galra e chegam ao planeta Altea, onde assumem o controle de cinco leões robóticos lendários que se unem para formar o gigante GoLion. A adaptação americana suavizou bastante a violência e as mortes do roteiro original para adequar o desenho ao público infantil."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=6OSIsc2NN3s",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/6OSIsc2NN3s"
-        },
-        {
-          "type": "paragraph",
-          "text": "Kikou Kantai Dairugger XV (Armored Fleet Dairugger XV, 1982): Como GoLion tinha apenas 52 episódios e o sucesso nos EUA exigia mais capítulos para exibição diária, os produtores pegaram Dairugger XV e o transformaram no “Voltron dos Veículos”. Em vez de cinco leões, o robô gigante aqui era formado pela fusão de 15 veículos (divididos em equipes aérea, terrestre e marítima). Na cronologia adaptada nos EUA, esse grupo atuava em outra região da galáxia para expandir a influência da Aliança Galáctica.",
-          "runs": [
-            {
-              "text": "Kikou Kantai Dairugger XV",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " (",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Armored Fleet Dairugger XV",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", 1982):",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Como "
-            },
-            {
-              "text": "GoLion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " tinha apenas 52 episódios e o sucesso nos EUA exigia mais capítulos para exibição diária, os produtores pegaram "
-            },
-            {
-              "text": "Dairugger XV",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " e o transformaram no “Voltron dos Veículos”. Em vez de cinco leões, o robô gigante aqui era formado pela fusão de "
-            },
-            {
-              "text": "15 veículos",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (divididos em equipes aérea, terrestre e marítima). Na cronologia adaptada nos EUA, esse grupo atuava em outra região da galáxia para expandir a influência da Aliança Galáctica."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=UmrPN7-K_9g",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/UmrPN7-K_9g"
-        },
-        {
-          "type": "paragraph",
-          "text": "Posteriormente, devido à preferência massiva do público pelos leões em detrimento dos veículos, a produtora americana chegou a encomendar 20 episódios inéditos animados diretamente para o mercado americano continuando a saga de GoLion.",
-          "runs": [
-            {
-              "text": "Posteriormente, devido à preferência massiva do público pelos leões em detrimento dos veículos, a produtora americana chegou a encomendar 20 episódios inéditos animados diretamente para o mercado americano continuando a saga de "
-            },
-            {
-              "text": "GoLion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No Brasil, Voltron foi lançado apenas em VHS, com 26 episódios da primeira fase, dublado em momentos diferentes entre 1987 e 1989. Os brinquedos chegaram primeiro, ainda em 1986, pela Glasslite, o que motivou o lançamento das fitas. Mesmo cheio de bonecos e robôs disponíveis nas lojas, nunca foi exibido na televisão brasileira.",
-          "runs": [
-            {
-              "text": "No Brasil, "
-            },
-            {
-              "text": "Voltron",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi lançado apenas em VHS, com 26 episódios da primeira fase, dublado em momentos diferentes entre 1987 e 1989. Os brinquedos chegaram primeiro, ainda em 1986, pela Glasslite, o que motivou o lançamento das fitas. Mesmo cheio de bonecos e robôs disponíveis nas lojas, nunca foi exibido na televisão brasileira."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Na Netflix: Voltron: O Defensor Lendário",
-          "runs": [
-            {
-              "text": "Na Netflix: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Voltron: O Defensor Lendário",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Antes da aposta em live-action da Amazon, a franquia passou por um renascimento entre 2016 e 2018 com Voltron: O Defensor Lendário (Voltron: Legendary Defender), uma coprodução entre a DreamWorks Animation, a World Events Productions e o renomado estúdio sul-coreano Studio Mir (o mesmo de A Lenda de Korra).",
-          "runs": [
-            {
-              "text": "Antes da aposta em live-action da Amazon, a franquia passou por um renascimento entre 2016 e 2018 com "
-            },
-            {
-              "text": "Voltron: O Defensor Lendário",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Voltron: Legendary Defender",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), uma coprodução entre a DreamWorks Animation, a World Events Productions e o renomado estúdio sul-coreano Studio Mir (o mesmo de "
-            },
-            {
-              "text": "A Lenda de Korra",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ")."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=NXW1waqRCb0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/NXW1waqRCb0"
-        },
-        {
-          "type": "paragraph",
-          "text": "Exibida exclusivamente na Netflix ao longo de 8 temporadas (totalizando 75 episódios), a série reimaginou a premissa clássica de GoLion. Na trama, cinco cadetes e pilotos da Terra — Shiro, Keith, Lance, Pidge e Hunk — encontram o Leão Azul e são arrastados para uma guerra intergaláctica. Ao lado da Princesa Allura e de Coran, eles lutam para libertar o universo da tirania do Imperador Zarkon e do Império Galra.",
-          "runs": [
-            {
-              "text": "Exibida exclusivamente na "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ao longo de "
-            },
-            {
-              "text": "8 temporadas",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (totalizando 75 episódios), a série reimaginou a premissa clássica de "
-            },
-            {
-              "text": "GoLion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Na trama, cinco cadetes e pilotos da Terra — Shiro, Keith, Lance, Pidge e Hunk — encontram o Leão Azul e são arrastados para uma guerra intergaláctica. Ao lado da Princesa Allura e de Coran, eles lutam para libertar o universo da tirania do Imperador Zarkon e do Império Galra."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: IGN",
-          "runs": [
-            {
-              "text": "Fonte:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "IGN",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.ign.com/articles/voltron-first-look-at-the-live-action-movie-with-henry-cavill-and-sterling-k-brown"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-01T16:23:39.000Z",
-      "updatedAt": "2026-12-01T16:26:01.000Z",
-      "expiresAt": "2026-12-08T16:23:39.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/01/voltron-prime-video-apresenta-trailer-e-primeiras-imagens-do-filme-live-action",
-          "publishedAt": "2026-12-01T16:23:39.000Z",
-          "author": "Matheus Mossmann"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 614,
-      "qualityScore": 0.961,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 18,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 4,
         "sourcePagesRead": 0
       }
     }
