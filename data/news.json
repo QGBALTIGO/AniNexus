@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:02:36.540Z",
+  "generatedAt": "2026-12-11T10:04:15.225Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 36,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,422 @@
     }
   ],
   "stats": {
-    "collected": 46,
-    "grouped": 24,
-    "published": 24,
-    "newStories": 24,
-    "fullArticles": 24,
+    "collected": 45,
+    "grouped": 22,
+    "published": 22,
+    "newStories": 22,
+    "fullArticles": 22,
     "previewArticles": 0,
     "avgWords": 344,
-    "withHeroImage": 24,
-    "withOrderedMedia": 22,
+    "withHeroImage": 22,
+    "withOrderedMedia": 20,
     "skippedTranslation": 0,
-    "skippedQuality": 21,
-    "durationMs": 14625
+    "skippedQuality": 22,
+    "durationMs": 7106
   },
   "items": [
+    {
+      "id": "jbox-4ca50786",
+      "slug": "pokemon-jornadas-de-mestre-estreia-no-sbt-jbox-4ca50786",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
+      "originalTitle": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
+      "summary": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Anime",
+        "Streaming",
+        "animes no sbt",
+        "pokémon em streaming",
+        "POKEMON JORNADAS",
+        "Pokémon Jornadas de Mestre",
+        "Pokémon no SBT"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/pokemonjornadasdemestre-destacada.jpg",
+      "mediaQuery": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
+          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "+SBT",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " adicionou hoje (10) a 2ª temporada da série"
+            },
+            {
+              "text": " Pokémon Jornadas",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", chamada de "
+            },
+            {
+              "text": "Jornadas de Mestre",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por enquanto, a 3ª temporada, chamada de Jornadas Supremas, vai ao ar somente no SBT (o canal de TV), dentro do Sábado Animado. A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase ‘Jornadas’ ainda em janeiro deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda.",
+          "runs": [
+            {
+              "text": "Por enquanto, a 3ª temporada, chamada de "
+            },
+            {
+              "text": "Jornadas Supremas",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", vai ao ar somente no SBT (o canal de TV), "
+            },
+            {
+              "text": "dentro do ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
+            },
+            {
+              "text": "Sábado Animado",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
+            },
+            {
+              "text": ". A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase "
+            },
+            {
+              "text": "‘Jornadas’",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ainda em "
+            },
+            {
+              "text": "janeiro",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/01/05/sbt-kids-tera-pokemon-jornadas-em-sua-programacao/"
+            },
+            {
+              "text": " deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
+          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/SBT",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/SBT"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "▶️ Clique aqui para acessar a página da série no +SBT",
+          "runs": [
+            {
+              "text": "▶️ Clique aqui para acessar a página da série no +SBT",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Pokémon Jornadas foi exibido no Japão com o título simples de Pocket Monsters (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar.",
+          "runs": [
+            {
+              "text": "Pokémon Jornadas",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi exibido no Japão com o título simples de "
+            },
+            {
+              "text": "Pocket Monsters",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "24ª temporada de todo o animê de Pokémon, a fase Jornadas de Mestre é marcada pelo retorno de vários personagens que marcaram a série, como Mewtwo, Iris, Dawn, Cynthia e o clássico rival Gary. A estreia no Brasil aconteceu em janeiro de 2022, pela Netflix, que foi a plataforma de streaming exclusiva de toda a saga ‘Jornadas’. Na época, foi chamada de Grandes Jornadas, título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo Prime Video, já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação).",
+          "runs": [
+            {
+              "text": "24ª temporada de todo o animê de Pokémon, a fase "
+            },
+            {
+              "text": "Jornadas de Mestre",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é marcada pelo retorno de vários personagens que marcaram a série, como"
+            },
+            {
+              "text": " Mewtwo",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2020/11/15/pokemon-jornadas-video-promocional-de-episodio-com-mewtwo-e-postado/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Iris",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/04/06/pokemon-iris-faz-aparicao-em-jornadas-em-maio/"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Dawn, Cynthia",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/11/05/jornadas-pokemon-episodio-especial-com-dawn-e-cynthia-ganha-trailer/"
+            },
+            {
+              "text": " e o "
+            },
+            {
+              "text": "clássico rival Gary",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/01/09/pokemon-conta-oficial-da-indicio-de-retorno-de-gary-e-iris-em-jornadas/"
+            },
+            {
+              "text": ". A estreia no Brasil aconteceu em "
+            },
+            {
+              "text": "janeiro de 2022",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2022/01/28/grandes-jornadas-pokemon-estreia-dublado-na-netflix/"
+            },
+            {
+              "text": ", pela "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que foi a plataforma de streaming exclusiva de toda a saga"
+            },
+            {
+              "text": " ‘Jornadas’",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Na época, foi chamada de "
+            },
+            {
+              "text": "Grandes Jornadas",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo "
+            },
+            {
+              "text": "Prime Video",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação)."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=dihcy9kIdkQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fontes: +SBT",
+          "runs": [
+            {
+              "text": "Fontes",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "+SBT",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-10T23:16:56.000Z",
+      "updatedAt": "2026-12-10T23:18:03.000Z",
+      "expiresAt": "2026-12-17T23:16:56.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
+          "publishedAt": "2026-12-10T23:16:56.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 320,
+      "qualityScore": 0.979,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-8a58f8cc",
       "slug": "detective-conan-ganha-especial-interativo-no-japao-jbox-8a58f8cc",
@@ -7415,1220 +7817,6 @@
         "ingestMode": "wp-rest",
         "contentMode": "full",
         "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-00791e17",
-      "slug": "pokemon-kinder-ovo-traz-brindes-da-franquia-para-a-pascoa-de-2027-jbox-00791e17",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Pokémon: Kinder Ovo traz brindes da franquia para a Páscoa de 2027",
-      "originalTitle": "Pokémon: Kinder Ovo traz brindes da franquia para a Páscoa de 2027",
-      "summary": "Segundo o portal Geek Publicitário, a Kinder trará pro Brasil, em 2027, brindes de Pokémon no Kinder Ovo de Páscoa. Os brindes não foram confirmados oficialmente, mas, se não houver mudanças de acordo com a imagem de divulgação em circulação, devem incluir Pikachu, Snorlax e Jigglypuff, todos monstrinhos da primeira geração.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Games",
-        "Produtos",
-        "Kinder Ovo",
-        "Ovo de Páscoa Pokémon",
-        "Páscoa 2027",
-        "Pokemon"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/03/pokemon-kinder-ovo-traz-brindes-da-franquia-para-a-pascoa-de-2027",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/03/pokemon-kinder-ovo-traz-brindes-da-franquia-para-a-pascoa-de-2027",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/kinder-ovo-de-pascoa-pokemon-2027-destacada.jpg",
-      "mediaQuery": "Pokémon: Kinder Ovo traz brindes da franquia para a Páscoa de 2027",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/kinder-ovo-de-pascoa-pokemon-2027.jpg",
-          "alt": "imagem: caixa do Kinder Ovo de 'Pokémon' para a Páscoa de 2027. Pikachu, Snorlax e Jigglypuff aparecem como possíveis brindes da caixa.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Segundo o portal Geek Publicitário, a Kinder trará pro Brasil, em 2027, brindes de Pokémon no Kinder Ovo de Páscoa. Os brindes não foram confirmados oficialmente, mas, se não houver mudanças de acordo com a imagem de divulgação em circulação, devem incluir Pikachu, Snorlax e Jigglypuff, todos monstrinhos da primeira geração.",
-          "runs": [
-            {
-              "text": "Segundo o portal "
-            },
-            {
-              "text": "Geek Publicitário",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", a "
-            },
-            {
-              "text": "Kinder",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " trará pro Brasil, em 2027, brindes de "
-            },
-            {
-              "text": "Pokémon ",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": "no"
-            },
-            {
-              "text": " Kinder Ovo de Páscoa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Os brindes não foram confirmados oficialmente, mas, se não houver mudanças de acordo com a imagem de divulgação em circulação, devem incluir "
-            },
-            {
-              "text": "Pikachu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Snorlax",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Jigglypuff",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", todos monstrinhos da primeira geração."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/kinder-ovo-de-pascoa-pokemon-2027.jpg",
-          "alt": "imagem: caixa do Kinder Ovo de 'Pokémon' para a Páscoa de 2027. Pikachu, Snorlax e Jigglypuff aparecem como possíveis brindes da caixa."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/Kinder",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/Kinder"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O ovo de Páscoa conta com 160 gramas e vem em uma caixa especial temática de Pokémon. Essa é a primeira vez que a Kinder Ovo traz brindes da franquia para o Brasil, sendo que a última vez que a marca teve um produto tipo foi no início dos anos 2000, época das exibições das temporadas de Johto (mas por outra fabricante). Na Europa, nos últimos anos, a empresa atua ativamente com colaborações com a franquia para seus produtos.",
-          "runs": [
-            {
-              "text": "O ovo de Páscoa conta com 160 gramas e vem em uma caixa especial temática de "
-            },
-            {
-              "text": "Pokémon",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Essa é a primeira vez que a Kinder Ovo traz brindes da franquia para o Brasil, sendo que a última vez que a marca teve um produto tipo foi no início dos anos 2000, época das exibições das temporadas de Johto (mas por outra fabricante). Na Europa, nos últimos anos, a empresa atua ativamente com colaborações com a franquia para seus produtos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A Páscoa em 2027 é no dia 28 de março, um pouco mais cedo do que costume, no início do mês de abril.",
-          "runs": [
-            {
-              "text": "A Páscoa em 2027 é no dia 28 de março, um pouco mais cedo do que costume, no início do mês de abril."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Geek Publicitário",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Geek Publicitário",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://gkpb.com.br/201787/kinder-ovo-pokemon/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-03T23:29:01.000Z",
-      "updatedAt": "2026-12-03T23:29:32.000Z",
-      "expiresAt": "2026-12-10T23:29:01.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/03/pokemon-kinder-ovo-traz-brindes-da-franquia-para-a-pascoa-de-2027",
-          "publishedAt": "2026-12-03T23:29:01.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 175,
-      "qualityScore": 0.899,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 8,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-ce2d76a8",
-      "slug": "esper-mami-manga-de-fujiko-f-fujio-ganha-novo-anime-em-2027-jbox-ce2d76a8",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "ESPer Mami: Mangá de Fujiko F Fujio, ganha novo animê em 2027",
-      "originalTitle": "ESPer Mami: Mangá de Fujiko F Fujio, ganha novo animê em 2027",
-      "summary": "A NHK anunciou nesta quinta-feira (3) um novo animê para ESPer Mami, mangá de Fujiko F. Fujio, com estreia prevista para o outono japonês de 2027 (por volta de setembro). Produzida pelo estúdio Madhouse, a série celebrará os 50 anos da estreia da obra.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Anime",
-        "animê de esper mami",
-        "ESPer Mami",
-        "Fujiko F. Fujio"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/03/esper-mami-manga-de-fujiko-f-fujio-ganha-novo-anime-em-2027",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/03/esper-mami-manga-de-fujiko-f-fujio-ganha-novo-anime-em-2027",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/esper-mami-destacada.jpg",
-      "mediaQuery": "ESPer Mami: Mangá de Fujiko F Fujio, ganha novo animê em 2027",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ESPerMami-imagem1.avif",
-          "alt": "magem: Personagem do animê 'ESPer Mami'",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ESPerMami-imagem2.avif",
-          "alt": "imagem: Personagem do animê 'ESPer Mami'",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A NHK anunciou nesta quinta-feira (3) um novo animê para ESPer Mami, mangá de Fujiko F. Fujio, com estreia prevista para o outono japonês de 2027 (por volta de setembro). Produzida pelo estúdio Madhouse, a série celebrará os 50 anos da estreia da obra.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "NHK",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " anunciou nesta quinta-feira (3) um novo animê para "
-            },
-            {
-              "text": "ESPer Mami",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", mangá de "
-            },
-            {
-              "text": "Fujiko F. Fujio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com estreia prevista para o outono japonês de 2027 (por volta de setembro). Produzida pelo estúdio "
-            },
-            {
-              "text": "Madhouse",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", a série celebrará os 50 anos da estreia da obra."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "De acordo com informações divulgadas pela Variety, o projeto foi apresentado durante o Asia TV Forum & Market (ATF), em Singapura. A nova produção terá 24 episódios, cada um com duração de 25 minutos.",
-          "runs": [
-            {
-              "text": "De acordo com informações divulgadas pela "
-            },
-            {
-              "text": "Variety",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", o projeto foi apresentado durante o "
-            },
-            {
-              "text": "Asia TV Forum & Market (ATF)",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", em Singapura. A nova produção terá 24 episódios, cada um com duração de 25 minutos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história acompanha Mami Sakura, uma estudante do ensino fundamental que possui poderes psíquicos e usa suas habilidades para ajudar outras pessoas.",
-          "runs": [
-            {
-              "text": "A história acompanha Mami Sakura, uma estudante do ensino fundamental que possui poderes psíquicos e usa suas habilidades para ajudar outras pessoas."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ESPerMami-imagem1.avif",
-          "alt": "magem: Personagem do animê 'ESPer Mami'"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/© Fujiko Productions · NHK · NEP",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/© Fujiko Productions · NHK · NEP"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/ESPerMami-imagem2.avif",
-          "alt": "imagem: Personagem do animê 'ESPer Mami'"
-        },
-        {
-          "type": "paragraph",
-          "text": "Publicado entre 1977 e 1983 na revista Shonen Big Comic, da editora Shogakukan, o mangá já teve uma adaptação para animação em 1987. Produzida pela Shin-Ei Animation, a série teve duas temporadas, totalizando 119 episódios, exibidos até 1989. A franquia também recebeu o filme ESPer Mami: Hoshizora no Dancing Doll, lançado em 1988, e uma adaptação em live-action exibida pela NHK em 2002.",
-          "runs": [
-            {
-              "text": "Publicado entre 1977 e 1983 na revista "
-            },
-            {
-              "text": "Shonen Big Comic",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", da editora "
-            },
-            {
-              "text": "Shogakukan",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", o mangá já teve uma adaptação para animação em 1987. Produzida pela "
-            },
-            {
-              "text": "Shin-Ei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", a série teve duas temporadas, totalizando 119 episódios, exibidos até 1989. A franquia também recebeu o filme "
-            },
-            {
-              "text": "ESPer Mami: Hoshizora no Dancing Doll",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", lançado em 1988, e uma adaptação em live-action exibida pela NHK em 2002."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Como curiosidade adicional, vale dizer que Fujiko F. Fujio é pseudônimo de Hiroshi Fujimoto, um dos integrantes da dupla de mangakás responsável pela criação do Doraemon.",
-          "runs": [
-            {
-              "text": "Como curiosidade adicional, vale dizer que Fujiko F. Fujio é pseudônimo de Hiroshi Fujimoto, um dos integrantes da dupla de mangakás responsável pela criação do "
-            },
-            {
-              "text": "Doraemon",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: NHK, Comic Natalie e Anime News Network",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "NHK",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.nhk.jp/g/blog/mjlpfn6bcr/"
-            },
-            {
-              "text": ", ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Comic Natalie",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://natalie.mu/comic/news/700958"
-            },
-            {
-              "text": " e ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Anime News Network",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.animenewsnetwork.com/news/2026-12-03/fujiko-f-fujio-esper-mami-manga-gets-new-tv-anime-in-fall-2027/.244436"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-03T22:50:42.000Z",
-      "updatedAt": "2026-12-03T22:57:14.000Z",
-      "expiresAt": "2026-12-10T22:50:42.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/03/esper-mami-manga-de-fujiko-f-fujio-ganha-novo-anime-em-2027",
-          "publishedAt": "2026-12-03T22:50:42.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 222,
-      "qualityScore": 0.908,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-d6520fc1",
-      "slug": "transformers-o-filme-de-1986-ganha-exibicao-especial-na-ccxp26-jbox-d6520fc1",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘Transformers: O Filme’, de 1986, ganha exibição especial na CCXP26",
-      "originalTitle": "‘Transformers: O Filme’, de 1986, ganha exibição especial na CCXP26",
-      "summary": "2026 marca o aniversário de 40 anos de estreia de Transformers: O Filme, de 1986 (e cuja equipe de animação é japonesa, caso não saiba). Em comemoração, a Hasbro Brasil fará uma exibição especial do longa sábado (5), na CCXP26.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Anime",
-        "Cinema",
-        "Eventos",
-        "CCXP",
-        "CCXP 2026",
-        "Hasbro",
-        "transformers",
-        "transformers anime",
-        "transformers g1",
-        "Transformers: O Filme"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/03/transformers-o-filme-de-1986-ganha-exibicao-especial-na-ccxp26",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/03/transformers-o-filme-de-1986-ganha-exibicao-especial-na-ccxp26",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/transformers-o-filme-destacada.jpg",
-      "mediaQuery": "‘Transformers: O Filme’, de 1986, ganha exibição especial na CCXP26",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/transformersofilme-cartazjornal.jpeg",
-          "alt": "imagem: recorte de jornal com o pôster nacional de Transformers o Filme",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/OtgnqWLYqHo"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "2026 marca o aniversário de 40 anos de estreia de Transformers: O Filme, de 1986 (e cuja equipe de animação é japonesa, caso não saiba). Em comemoração, a Hasbro Brasil fará uma exibição especial do longa sábado (5), na CCXP26.",
-          "runs": [
-            {
-              "text": "2026 marca o aniversário de 40 anos de estreia de "
-            },
-            {
-              "text": "Transformers: O Filme",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", de 1986 (e cuja equipe de animação é japonesa, caso não saiba). Em comemoração, a "
-            },
-            {
-              "text": "Hasbro Brasil",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " fará uma exibição especial do longa sábado (5), na "
-            },
-            {
-              "text": "CCXP26",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A transmissão rolará no Palco Blast!, a partir das 12h15, dentro do painel Transformers 40 anos: Uma celebração Hasbro, que conta com a presença de Marcelo Matere, ilustrador e designer integrante do Hall da Fama dos Transformers, e Wagner Araújo, gerente de marca da Hasbro.",
-          "runs": [
-            {
-              "text": "A transmissão rolará no "
-            },
-            {
-              "text": "Palco Blast!",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", a partir das "
-            },
-            {
-              "text": "12h15",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", dentro do painel "
-            },
-            {
-              "text": "Transformers 40 anos: Uma celebração Hasbro",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", que conta com a presença de "
-            },
-            {
-              "text": "Marcelo Matere",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", ilustrador e designer integrante do Hall da Fama dos Transformers, e "
-            },
-            {
-              "text": "Wagner Araújo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", gerente de marca da Hasbro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Para quem estiver por lá, será distribuído um pôster exclusivo numerado. E também ocorrerá um show da banda CINNER.",
-          "runs": [
-            {
-              "text": "Para quem estiver por lá, será distribuído um pôster exclusivo numerado. E também ocorrerá um show da banda "
-            },
-            {
-              "text": "CINNER",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.youtube.com/watch?v=vQNDn-qRPY0"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "View this post on Instagram",
-          "runs": [
-            {
-              "text": " View this post on Instagram ",
-              "href": "https://www.instagram.com/p/Dgad08gERfO/?utm_source=ig_embed&utm_campaign=loading"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=OtgnqWLYqHo",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/OtgnqWLYqHo"
-        },
-        {
-          "type": "paragraph",
-          "text": "Em setembro desse ano, em comemoração aos 40 anos de seu lançamento original, a Hasbro e a Fathom Entertainment levaram de volta aos cinemas uma versão restaurada em 4K de Transformers: O Filme, exibido em circuito reduzido nos Estados Unidos e no Reino Unido junto de um curta-metragem inédito intitulado Optimus Prime: Awakening. Nessa terça-feira (1), essa versão restaurada foi lançada em Blu-ray e DVD pela distribuidora Shout! Factory.",
-          "runs": [
-            {
-              "text": "Em setembro desse ano, em comemoração aos 40 anos de seu lançamento original, a Hasbro e a "
-            },
-            {
-              "text": "Fathom Entertainment",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " levaram de volta aos cinemas uma versão restaurada em 4K de "
-            },
-            {
-              "text": "Transformers: O Filme",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", exibido em circuito reduzido nos Estados Unidos e no Reino Unido junto de um curta-metragem inédito intitulado "
-            },
-            {
-              "text": "Optimus Prime: Awakening",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". Nessa terça-feira (1), essa versão restaurada foi lançada em Blu-ray e DVD pela distribuidora "
-            },
-            {
-              "text": "Shout! Factory",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na trama, no futurístico ano de 2005, 25 anos após os eventos do final da série animada, Unicron, um planeta transformer colossal capaz de devorar tudo o que encontra pelo caminho, está indo em direção a Cybertron, planeta natal dos Autobots. A única esperança para o grupo de heróis liderados por Optimus Prime é encontrar a Matriz de Liderança dos Autobots.",
-          "runs": [
-            {
-              "text": "Na trama, no futurístico ano de 2005, 25 anos após os eventos do final da série animada, Unicron, um planeta transformer colossal capaz de devorar tudo o que encontra pelo caminho, está indo em direção a Cybertron, planeta natal dos Autobots. A única esperança para o grupo de heróis liderados por Optimus Prime é encontrar a Matriz de Liderança dos Autobots."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O filme é dirigido por Nelson Shin, com roteiro de Ron Friedman e Flint Dille, seguindo a parceria feita na série original entre as produtoras americanas Sunbow Productions e Marvel Productions, junto ao estúdio de animação japonês Toei Animation. A equipe original conta com Kozo Morishita, “conhecido” do público brasileiro por ser o diretor de boa parte da série Os Cavaleiros do Zodíaco e produtor de Dragon Ball Z. Morishita dirigiu a animação da primeira série dos Transformers pela Toei e supervisionou a do filme.",
-          "runs": [
-            {
-              "text": "O filme é dirigido por "
-            },
-            {
-              "text": "Nelson Shin",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com roteiro de "
-            },
-            {
-              "text": "Ron Friedman",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Flint Dille",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", seguindo a parceria feita na série original entre as produtoras americanas "
-            },
-            {
-              "text": "Sunbow Productions ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "e "
-            },
-            {
-              "text": "Marvel Productions",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", junto ao estúdio de animação japonês "
-            },
-            {
-              "text": "Toei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A equipe original conta com "
-            },
-            {
-              "text": "Kozo Morishita",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", “conhecido” do público brasileiro por ser o diretor de boa parte da série "
-            },
-            {
-              "text": "Os Cavaleiros do Zodíaco",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " e produtor de "
-            },
-            {
-              "text": "Dragon Ball Z",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Morishita dirigiu a animação da primeira série dos "
-            },
-            {
-              "text": "Transformers",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " pela Toei e supervisionou a do filme."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A CCXP26 ocorre de 3 a 6 de dezembro, no São Paulo Expo, que fica na Rod. dos Imigrantes, KM 1,5, São Paulo/SP.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "CCXP26",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ocorre de 3 a 6 de dezembro, no São Paulo Expo, que fica na Rod. dos Imigrantes, KM 1,5, São Paulo/SP."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Leia mais:",
-          "runs": [
-            {
-              "text": "Leia mais:",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            }
-          ],
-          "level": 4
-        },
-        {
-          "type": "heading",
-          "text": "⇒ Transformers: O “DNA japonês” da franquia americana",
-          "runs": [
-            {
-              "text": "⇒ Transformers: O “DNA japonês” da franquia americana",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/01/19/transformers-o-dna-japones-da-franquia-americana/"
-            }
-          ],
-          "level": 4
-        },
-        {
-          "type": "heading",
-          "text": "Um pouco da história no Brasil",
-          "runs": [
-            {
-              "text": "Um pouco da história no Brasil",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A série original de Transformers fez bastante sucesso por aqui quando chegou em julho de 1986, nos domingos da Rede Globo, fazendo dobradinha com Comandos em Ação. O objetivo claro era vender cacarecos da Hasbro, empresa americana que fez um bem-bolado com coleções de brinquedos adquiridos da Takara, uma das maiores empresas do ramo no Japão, criando a partir daí o universo dos robôs. Por aqui, os primeiros produtos chegaram pela Estrela, lotando as lojas de departamento da época.",
-          "runs": [
-            {
-              "text": "A série original de "
-            },
-            {
-              "text": "Transformers",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " fez bastante sucesso por aqui quando chegou em julho de 1986, nos domingos da "
-            },
-            {
-              "text": "Rede Globo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", fazendo dobradinha com "
-            },
-            {
-              "text": "Comandos em Ação",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". O objetivo claro era vender cacarecos da Hasbro, empresa americana que fez um bem-bolado com coleções de brinquedos adquiridos da Takara, uma das maiores empresas do ramo no Japão, criando a partir daí o universo dos robôs. Por aqui, os primeiros produtos chegaram pela "
-            },
-            {
-              "text": "Estrela",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", lotando as lojas de departamento da época."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Essa onda de desenhos nipo-americanos foi uma febre nos anos 1980. Geralmente com roteiros e produções dos Estados Unidos e uma animação acima da média realizada no Japão, outras séries também foram exibidas por aqui, como Thundercats, Galaxy Rangers, Os Seis Biônicos, Silverhawks, entre outros, algumas com brinquedos lançados e outras apenas por puro entretenimento infantil na TV.",
-          "runs": [
-            {
-              "text": "Essa onda de desenhos nipo-americanos foi uma febre nos anos 1980. Geralmente com roteiros e produções dos Estados Unidos e uma animação acima da média realizada no Japão, outras séries também foram exibidas por aqui, como "
-            },
-            {
-              "text": "Thundercats",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ","
-            },
-            {
-              "text": " Galaxy Rangers",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Os Seis Biônicos",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ","
-            },
-            {
-              "text": " Silverhawks",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", entre outros, algumas com brinquedos lançados e outras apenas por puro entretenimento infantil na TV."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/transformersofilme-cartazjornal.jpeg",
-          "alt": "imagem: recorte de jornal com o pôster nacional de Transformers o Filme"
-        },
-        {
-          "type": "paragraph",
-          "text": "Pôster de Transformers: O Filme em 1987. | Imagem: Reprodução",
-          "runs": [
-            {
-              "text": "Pôster de Transformers: O Filme em 1987. | Imagem: Reprodução"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No Brasil, Transformers: O Filme foi exibido inicialmente nos cinemas, em 1987, e depois foi lançado em VHS, com dublagem da Herbert Richers. Já em 1989, quando foi exibido pela Globo dentro da semana especial da criança da Sessão da Tarde daquele ano, ganhou uma redublagem pelo mesmo estúdio. No final dos anos 1990, quando foi exibido pelo canal a cabo Fox Kids, ganhou mais uma redublagem, dessa vez em SP.",
-          "runs": [
-            {
-              "text": "No Brasil, "
-            },
-            {
-              "text": "Transformers: O Filme",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi exibido inicialmente nos cinemas, em 1987, e depois foi lançado em VHS, com dublagem da Herbert Richers. Já em 1989, quando foi exibido pela Globo dentro da semana especial da criança da "
-            },
-            {
-              "text": "Sessão da Tarde",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " daquele ano, ganhou uma redublagem pelo mesmo estúdio. No final dos anos 1990, quando foi exibido pelo canal a cabo Fox Kids, ganhou mais uma redublagem, dessa vez em SP."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: @ccxpoficial no Instagram",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "@ccxpoficial no Instagram",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.instagram.com/p/Dgad08gERfO/?img_index=1"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-03T20:11:57.000Z",
-      "updatedAt": "2026-12-03T20:12:40.000Z",
-      "expiresAt": "2026-12-10T20:11:57.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/03/transformers-o-filme-de-1986-ganha-exibicao-especial-na-ccxp26",
-          "publishedAt": "2026-12-03T20:11:57.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 602,
-      "qualityScore": 0.962,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 20,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
         "embedCount": 1,
         "sourcePagesRead": 0
       }
