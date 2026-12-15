@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:38:00.461Z",
+  "generatedAt": "2026-12-15T07:59:49.573Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 36,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,677 @@
     }
   ],
   "stats": {
-    "collected": 46,
+    "collected": 45,
     "grouped": 22,
     "published": 22,
     "newStories": 22,
     "fullArticles": 22,
     "previewArticles": 0,
-    "avgWords": 335,
+    "avgWords": 340,
     "withHeroImage": 22,
-    "withOrderedMedia": 20,
+    "withOrderedMedia": 19,
     "skippedTranslation": 0,
-    "skippedQuality": 23,
-    "durationMs": 9326
+    "skippedQuality": 22,
+    "durationMs": 7532
   },
   "items": [
+    {
+      "id": "jbox-db262532",
+      "slug": "girl-meets-rock-anime-e-anunciado-para-julho-de-2027-jbox-db262532",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "originalTitle": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "summary": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "animê de Girl Meets Rock!",
+        "Girl Meets Rock!"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-destacada.jpg",
+      "mediaQuery": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
+          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
+          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
+          "runs": [
+            {
+              "text": "O mangá "
+            },
+            {
+              "text": "Girl Meets Rock!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Futsu no Keion-bu",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), escrito por "
+            },
+            {
+              "text": "Kuwahali",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ilustrado por "
+            },
+            {
+              "text": "Tetsuo Ideuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará uma adaptação para animê com estreia prevista para "
+            },
+            {
+              "text": "julho de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", quando ocorre a "
+            },
+            {
+              "text": "Temporada de Verão",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:",
+          "runs": [
+            {
+              "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
+          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Aniplex/Divulgação",
+          "runs": [
+            {
+              "text": "Imagem: Aniplex/Divulgação"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:",
+          "runs": [
+            {
+              "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
+          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo."
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção do animê ficará a cargo de Takayuki Kikuchi, com produção dos estúdios A-1 Pictures e Psyde Kick Studio. Tsuyoshi Tobita será o diretor assistente, enquanto Yu Saito e Akane Takeda farão o design de personagens. A trilha sonora será composta por Makoto Miyazaki.",
+          "runs": [
+            {
+              "text": "A direção do animê ficará a cargo de "
+            },
+            {
+              "text": "Takayuki Kikuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com produção dos estúdios "
+            },
+            {
+              "text": "A-1 Pictures",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Psyde Kick Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". "
+            },
+            {
+              "text": "Tsuyoshi Tobita",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será o diretor assistente, enquanto "
+            },
+            {
+              "text": "Yu Saito",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Akane Takeda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " farão o design de personagens. A trilha sonora será composta por "
+            },
+            {
+              "text": "Makoto Miyazaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Novas informações e um vídeo promocional serão apresentados durante a Jump Festa deste ano, no próximo sábado, dia 19 de dezembro.",
+          "runs": [
+            {
+              "text": "Novas informações e um vídeo promocional serão apresentados durante a "
+            },
+            {
+              "text": "Jump Festa",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " deste ano, no próximo sábado, dia "
+            },
+            {
+              "text": "19 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda.",
+          "runs": [
+            {
+              "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma Shonen Jump+, da editora Shueisha. Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do MANGA Plus, em inglês ou espanhol.",
+          "runs": [
+            {
+              "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma "
+            },
+            {
+              "text": "Shonen Jump+",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", da editora "
+            },
+            {
+              "text": "Shueisha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do "
+            },
+            {
+              "text": "MANGA Plus",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", em inglês ou espanhol."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Anime News Network",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Anime News Network",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-14T23:28:55.000Z",
+      "updatedAt": "2026-12-14T23:31:41.000Z",
+      "expiresAt": "2026-12-21T23:28:55.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+          "publishedAt": "2026-12-14T23:28:55.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 275,
+      "qualityScore": 0.977,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-e3b137c3",
+      "slug": "evangelion-ganha-perfil-oficial-em-portugues-no-instagram-jbox-e3b137c3",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Evangelion’ ganha perfil oficial em português no Instagram",
+      "originalTitle": "‘Evangelion’ ganha perfil oficial em português no Instagram",
+      "summary": "Depois de Gundam, agora foi a vez de Evangelion ganhar um perfil oficial em português no Instagram. Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a chegada de Rebuild of Evangelion à Netflix foram divulgadas.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Evangelion",
+        "Evangelion Next Genesis",
+        "Neon Genesis Evangelion",
+        "rebuild of evangelion"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/evangelion-destacada.jpg",
+      "mediaQuery": "‘Evangelion’ ganha perfil oficial em português no Instagram",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Depois de Gundam, agora foi a vez de Evangelion ganhar um perfil oficial em português no Instagram. Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a chegada de Rebuild of Evangelion à Netflix foram divulgadas.",
+          "runs": [
+            {
+              "text": "Depois de "
+            },
+            {
+              "text": "Gundam",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/10/21/gundam-franquia-ganha-perfil-oficial-brasileiro-no-instagram/"
+            },
+            {
+              "text": ", agora foi a vez de "
+            },
+            {
+              "text": "Evangelion",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "ganhar um "
+            },
+            {
+              "text": "perfil oficial em português no Instagram",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.instagram.com/evangelion.pt.official"
+            },
+            {
+              "text": ". Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a "
+            },
+            {
+              "text": "chegada de ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
+            },
+            {
+              "text": " à Netflix",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
+            },
+            {
+              "text": " foram divulgadas."
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "View this post on Instagram",
+          "runs": [
+            {
+              "text": " View this post on Instagram ",
+              "href": "https://www.instagram.com/p/DgyR3H0M8Ku/?utm_source=ig_embed&utm_campaign=loading"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A presença oficial da franquia no Brasil por enquanto parece ter direcionamento apenas nas redes sociais. O perfil divulgou que tem foco em divulgar notícias sobre a série, além de informações sobre produtos, eventos e mais novidades. Além da página em português, também foram criados perfis oficiais em inglês, espanhol e coreano.",
+          "runs": [
+            {
+              "text": "A presença oficial da franquia no Brasil por enquanto parece ter direcionamento apenas nas redes sociais. O perfil divulgou que tem foco em divulgar notícias sobre a série, além de informações sobre produtos, eventos e mais novidades. Além da página em português, também foram criados perfis oficiais em inglês, espanhol e coreano."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os quatro filmes de Rebuild of Evangelion estreiam na Netflix no próximo dia 18 de dezembro. Eles retornam para os streamings depois de terem sido retirados do Prime Video, onde estavam disponíveis até o último mês de agosto.",
+          "runs": [
+            {
+              "text": "Os quatro filmes de "
+            },
+            {
+              "text": "Rebuild of Evangelion",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estreiam na Netflix no próximo dia 18 de dezembro. Eles retornam para os streamings depois de terem sido retirados do Prime Video, onde estavam disponíveis até o último mês de agosto."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Espera-se que, além da chegada de Rebuild na Netflix, o perfil futuramente conte com notícias sobre o projeto Next Genesis, novo animê com produção dos estúdios Khara e CloverWorks. A série foi anunciada em comemoração aos 30 anos da franquia.",
+          "runs": [
+            {
+              "text": "Espera-se que, além da chegada de "
+            },
+            {
+              "text": "Rebuild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " na Netflix, o perfil futuramente conte com notícias sobre o projeto "
+            },
+            {
+              "text": "Next Genesis",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", novo animê com produção dos estúdios Khara e CloverWorks. A série foi anunciada em comemoração aos 30 anos da franquia."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Perfil oficial de Evangelion no Instagram",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Perfil oficial de Evangelion no Instagram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.instagram.com/evangelion.pt.official"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-14T19:13:57.000Z",
+      "updatedAt": "2026-12-14T19:16:44.000Z",
+      "expiresAt": "2026-12-21T19:13:57.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
+          "publishedAt": "2026-12-14T19:13:57.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 200,
+      "qualityScore": 0.962,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 8,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-72968616",
       "slug": "witch-on-the-holy-night-ganha-trailer-dublado-jbox-72968616",
@@ -435,7 +1092,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 286,
-      "qualityScore": 0.978,
+      "qualityScore": 0.918,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -875,7 +1532,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 301,
-      "qualityScore": 0.977,
+      "qualityScore": 0.917,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -7333,531 +7990,6 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-f26ff730",
-      "slug": "the-cynical-knight-and-gentle-princess-ganhara-anime-animenew-f26ff730",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "The Cynical Knight and Gentle Princess ganhará anime",
-      "originalTitle": "The Cynical Knight and Gentle Princess ganhará anime",
-      "summary": "O mangá de fantasia e romance The Cynical Knight and Gentle Princess (Hinekure Kishi to Fuwafuwa Hime-sama: Kojō-gurashi to Chiisana Ouchi) ganhará uma adaptação para anime. O anúncio aconteceu através da Kadokawa em 7 de dezembro de 2026.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Hinekure Kishi to Fuwafuwa",
-        "The Cynical Knight and Gentle Princess"
-      ],
-      "url": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime",
-      "sourceUrl": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Cynical-Knight-and-Gentle-Princess-ganhara-anime.webp",
-      "mediaQuery": "The Cynical Knight and Gentle Princess ganhará anime",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Cynical-Knight-and-Gentle-Princess.webp",
-          "alt": "The Cynical Knight and Gentle Princess",
-          "caption": "©Umetaro Aoi/SQUARE ENIX"
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O mangá de fantasia e romance The Cynical Knight and Gentle Princess (Hinekure Kishi to Fuwafuwa Hime-sama: Kojō-gurashi to Chiisana Ouchi) ganhará uma adaptação para anime. O anúncio aconteceu através da Kadokawa em 7 de dezembro de 2026.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " de fantasia e romance "
-            },
-            {
-              "text": "The Cynical Knight and Gentle Princess",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Hinekure Kishi to Fuwafuwa Hime-sama: Kojō-gurashi to Chiisana Ouchi",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") ganhará uma adaptação para "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": ". O anúncio aconteceu através da "
-            },
-            {
-              "text": "Kadokawa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " em 7 de dezembro de 2026."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Doom Breaker ganhará anime previsto para 2027",
-              "runs": [
-                {
-                  "text": "Doom Breaker ganhará anime previsto para 2027",
-                  "href": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027"
-                }
-              ]
-            },
-            {
-              "text": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
-              "runs": [
-                {
-                  "text": "Tsugumi Project revela elenco e estreia para janeiro de 2027",
-                  "href": "https://animenew.com.br/tsugumi-project-anime-estreia-janeiro-2027"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A confirmação veio acompanhada de uma ilustração especial do autor Umetarō Aoi, mas ainda não foram divulgadas informações sobre equipe de produção, elenco ou previsão de estreia.",
-          "runs": [
-            {
-              "text": "A confirmação veio acompanhada de uma ilustração especial do autor "
-            },
-            {
-              "text": "Umetarō Aoi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", mas ainda não foram divulgadas informações sobre equipe de produção, elenco ou previsão de estreia."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Cynical-Knight-and-Gentle-Princess.webp",
-          "alt": "The Cynical Knight and Gentle Princess",
-          "caption": "©Umetaro Aoi/SQUARE ENIX"
-        },
-        {
-          "type": "heading",
-          "text": "História de cavaleiro e princesa",
-          "runs": [
-            {
-              "text": "História de cavaleiro e princesa",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama apresenta Lux, um cavaleiro que pretende recusar um casamento arranjado com a princesa Cronya, mesmo após receber o pedido diretamente do rei. Entretanto, ao conhecer sua futura noiva, ele descobre que ela vive de maneira bastante incomum em um castelo antigo e deteriorado.",
-          "runs": [
-            {
-              "text": "A trama apresenta Lux, um cavaleiro que pretende recusar um casamento arranjado com a princesa Cronya, mesmo após receber o pedido diretamente do rei. Entretanto, ao conhecer sua futura noiva, ele descobre que ela vive de maneira bastante incomum em um castelo antigo e deteriorado.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Com o passar do tempo, os dois descobrem que compartilham um segredo e começam uma nova vida juntos. A dupla passa a construir pequenas casas para fadas, dando início a uma convivência inesperada.",
-          "runs": [
-            {
-              "text": "Com o passar do tempo, os dois descobrem que compartilham um segredo e começam uma nova vida juntos. A dupla passa a construir pequenas casas para fadas, dando início a uma convivência inesperada.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Mangá começou em 2023",
-          "runs": [
-            {
-              "text": "Mangá começou em 2023",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Umetarō Aoi iniciou a publicação da obra na revista Shonen Gangan, da Square Enix, em novembro de 2023.",
-          "runs": [
-            {
-              "text": "Umetarō Aoi iniciou a publicação da obra na revista "
-            },
-            {
-              "text": "Shonen Gangan",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", da "
-            },
-            {
-              "text": "Square Enix",
-              "href": "https://animenew.com.br/tag/square-enix/"
-            },
-            {
-              "text": ", em novembro de 2023."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Contudo o quarto volume compilado chegou às lojas japonesas em 12 de março de 2026, enquanto o quinto está previsto para 11 de dezembro de 2026. Por fim a plataforma Manga UP! Global também publica a série em inglês.",
-          "runs": [
-            {
-              "text": "Contudo o quarto volume compilado chegou às lojas japonesas em 12 de março de 2026, enquanto o quinto está previsto para 11 de dezembro de 2026. Por fim a plataforma "
-            },
-            {
-              "text": "Manga UP!",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Global também publica a série em inglês."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Cynical Knight and Gentle Princess ganhará anime.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "The Cynical Knight and Gentle Princess ganhará anime",
-              "href": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-07T19:40:12.000Z",
-      "updatedAt": "2026-12-07T19:40:12.000Z",
-      "expiresAt": "2026-12-14T19:40:12.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/the-cynical-knight-and-gentle-princess-anime",
-          "publishedAt": "2026-12-07T19:40:12.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 249,
-      "qualityScore": 0.911,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-aa6cdad7",
-      "slug": "undead-unluck-2-temporada-estreia-apenas-em-2028-jbox-aa6cdad7",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Undead Unluck: 2ª temporada estreia apenas em 2028",
-      "originalTitle": "Undead Unluck: 2ª temporada estreia apenas em 2028",
-      "summary": "Foi anunciado no site oficial de Undead Unluck que a segunda temporada do animê estreia apenas em 2028. Um pôster para a nova fase foi divulgado junto com a informação. Confira abaixo:",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "2ª temporada de Undead Unluck",
-        "Undead Unluck",
-        "Undead Unluck 2028"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/07/undead-unluck-2a-temporada-estreia-apenas-em-2028",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/07/undead-unluck-2a-temporada-estreia-apenas-em-2028",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/undead-unluck-andy-destacada.jpg",
-      "mediaQuery": "Undead Unluck: 2ª temporada estreia apenas em 2028",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/undead-unluck-2a-temporada-poster.jpg",
-          "alt": "imagem: Fuuko, Andy, Shen e Mui juntos em pôster da 2ª temporada de 'Undead Unluck'.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi anunciado no site oficial de Undead Unluck que a segunda temporada do animê estreia apenas em 2028. Um pôster para a nova fase foi divulgado junto com a informação. Confira abaixo:",
-          "runs": [
-            {
-              "text": "Foi anunciado no site oficial de "
-            },
-            {
-              "text": "Undead Unluck",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " que a "
-            },
-            {
-              "text": "segunda temporada do animê ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "estreia apenas em"
-            },
-            {
-              "text": " 2028",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Um pôster para a nova fase foi divulgado junto com a informação. Confira abaixo:"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/undead-unluck-2a-temporada-poster.jpg",
-          "alt": "imagem: Fuuko, Andy, Shen e Mui juntos em pôster da 2ª temporada de 'Undead Unluck'."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/TMS Entertainment",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/TMS Entertainment"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A segunda temporada foi anunciada após a exibição de um especial no ano passado, que serviu como ponte entre a primeira e a próxima fase. O especial adaptou os acontecimentos do Arco do Inverno.",
-          "runs": [
-            {
-              "text": "A segunda temporada foi anunciada "
-            },
-            {
-              "text": "após a exibição de um especial no ano passado",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2025/12/26/undead-unluck-tem-2a-temporada-confirmada/"
-            },
-            {
-              "text": ", que serviu como ponte entre a primeira e a próxima fase. O especial adaptou os acontecimentos do "
-            },
-            {
-              "text": "Arco do Inverno",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Exibida entre outubro de 2023 e março de 2024, a primeira temporada de Undead Unluck contou ao todo com 24 episódios. A série está disponível no Brasil no Disney+ com legendas e dublagem em português.",
-          "runs": [
-            {
-              "text": "Exibida entre outubro de 2023 e março de 2024, a primeira temporada de "
-            },
-            {
-              "text": "Undead Unluck",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " contou ao todo com 24 episódios. A série está disponível no Brasil no "
-            },
-            {
-              "text": "Disney+",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " com legendas e dublagem em português."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Undead Unluck (site oficial)",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Undead Unluck (site oficial)",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://undead-unluck.net/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-07T17:59:29.000Z",
-      "updatedAt": "2026-12-07T18:00:06.000Z",
-      "expiresAt": "2026-12-14T17:59:29.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/07/undead-unluck-2a-temporada-estreia-apenas-em-2028",
-          "publishedAt": "2026-12-07T17:59:29.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 126,
-      "qualityScore": 0.894,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 8,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     }
