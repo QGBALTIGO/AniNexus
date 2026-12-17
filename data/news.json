@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T22:24:06.698Z",
+  "generatedAt": "2026-12-17T02:43:11.888Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 33,
+      "count": 34,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,363 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 11,
-    "published": 11,
-    "newStories": 11,
-    "fullArticles": 11,
+    "collected": 44,
+    "grouped": 8,
+    "published": 12,
+    "newStories": 8,
+    "fullArticles": 12,
     "previewArticles": 0,
-    "avgWords": 288,
-    "withHeroImage": 11,
-    "withOrderedMedia": 9,
+    "avgWords": 285,
+    "withHeroImage": 12,
+    "withOrderedMedia": 10,
     "skippedTranslation": 0,
-    "skippedQuality": 29,
-    "durationMs": 16310
+    "skippedQuality": 33,
+    "durationMs": 8781
   },
   "items": [
+    {
+      "id": "jbox-97c01302",
+      "slug": "one-piece-arco-de-wano-estreia-dublado-na-netflix-jbox-97c01302",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "One Piece: Arco de Wano estreia dublado na Netflix",
+      "originalTitle": "One Piece: Arco de Wano estreia dublado na Netflix",
+      "summary": "Ontem, dia 15, estrearam na Netflix novos episódios dublados de One Piece, iniciando a versão brasileira do arco de Wano. Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Dublagem",
+        "Streaming",
+        "arco de Wano",
+        "netflix",
+        "One Piece",
+        "One Piece dublado",
+        "One Piece Wano"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/one-piece-luffy-wano-destacada.jpg",
+      "mediaQuery": "One Piece: Arco de Wano estreia dublado na Netflix",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/netflix-onepiece-wano.jpg",
+          "alt": "imagem: página da Netflix com One Piece, destacando o arco de Wano",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Ontem, dia 15, estrearam na Netflix novos episódios dublados de One Piece, iniciando a versão brasileira do arco de Wano. Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916.",
+          "runs": [
+            {
+              "text": "Ontem, dia 15, estrearam na"
+            },
+            {
+              "text": " Netflix ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "novos "
+            },
+            {
+              "text": "episódios dublados de ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", iniciando a versão brasileira do "
+            },
+            {
+              "text": "arco de",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " Wano",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ". Foram 25 episódios adicionados ao catálogo com vozes em português, do 892 ao 916."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lembrando que esse arco no animê vai até o episódio 1.085, então ainda há 169 dublados a serem adicionados, o que deve criar uma divisão em várias partes, assim como foi na saga anterior, Whole Cake. Poréml a plataforma incluiu o novo pacote dentro de uma aba que diz “Wano Country (Ep.892 – Ep. 1000)”, podendo os demais entrarem na mesma aba.",
+          "runs": [
+            {
+              "text": "Lembrando que esse arco no animê vai até o episódio 1.085, então ainda há 169 dublados a serem adicionados, o que deve criar uma divisão em várias partes, assim como foi na saga anterior, "
+            },
+            {
+              "text": "Whole Cake",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Poréml a plataforma incluiu o novo pacote dentro de uma aba que diz “Wano Country (Ep.892 – Ep. 1000)”, podendo os demais entrarem na mesma aba."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/netflix-onepiece-wano.jpg",
+          "alt": "imagem: página da Netflix com One Piece, destacando o arco de Wano"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/Netflix",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/Netflix"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A dublagem de One Piece é um trabalho do estúdio Iyuno Brasil, o antigo UniDub, com direção de Glauco Marques (voz também do Zoro).",
+          "runs": [
+            {
+              "text": "A dublagem de "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é um trabalho do estúdio "
+            },
+            {
+              "text": "Iyuno Brasil",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", o antigo UniDub, com direção de Glauco Marques (voz também do Zoro)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O arco de Wano trouxe uma mudança substancial para o animê de One Piece, trazendo Tatsuya Nagamine, diretor do filme Dragon Ball Super: Broly, para a direção do animê. O arco contou notavelmente com um estilo de animação diferente em relação àa fases anteriores. O diretor assumiu no episódio 892 e seguiu no projeto até o 1.122.",
+          "runs": [
+            {
+              "text": "O arco de "
+            },
+            {
+              "text": "Wano",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " trouxe uma mudança substancial para o animê de "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", trazendo "
+            },
+            {
+              "text": "Tatsuya Nagamine",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", diretor do filme "
+            },
+            {
+              "text": "Dragon Ball Super: Broly",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", para a direção do animê. O arco contou notavelmente com um estilo de animação diferente em relação àa fases anteriores. O diretor assumiu no episódio 892 e seguiu no projeto até o 1.122."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lembrando que além dos 916 episódios disponíveis com dublagem, a Netflix transmite semanalmente o animê desde o arco de Egghead, iniciado no episódio 1.089. One Piece atualmente segue um novo esquema de produção de um máximo de 26 episódios por ano. Este ano, o animê começou a adaptar o arco de Elbaph, sendo iniciado em abril e encerrado em setembro.",
+          "runs": [
+            {
+              "text": "Lembrando que além dos 916 episódios disponíveis com dublagem, a Netflix transmite semanalmente o animê desde o arco de "
+            },
+            {
+              "text": "Egghead",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", iniciado no episódio 1.089. "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " atualmente segue um novo esquema de produção de "
+            },
+            {
+              "text": "um máximo de 26 episódios por ano",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2025/10/28/one-piece-serie-animada-assume-novo-esquema-de-producao-a-partir-de-2026-e-live-action-ganha-data/"
+            },
+            {
+              "text": ". Este ano, o animê começou a adaptar o arco de "
+            },
+            {
+              "text": "Elbaph",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", sendo iniciado em abril e encerrado em setembro."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Netflix",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.netflix.com/br/title/80107103"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-17T01:04:58.000Z",
+      "updatedAt": "2026-12-17T01:05:50.000Z",
+      "expiresAt": "2026-12-24T01:04:58.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/16/one-piece-arco-de-wano-estreia-dublado-na-netflix",
+          "publishedAt": "2026-12-17T01:04:58.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 258,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-2059062a",
       "slug": "kenshi-yonezu-lanca-clipe-de-harugatomori-musica-tema-do-filme-de-diarios-de-uma-apotecaria-jbox-2059062a",
