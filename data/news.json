@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:29:11.275Z",
+  "generatedAt": "2026-12-18T02:38:23.288Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 33,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,18 +56,18 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 9,
-    "published": 15,
-    "newStories": 9,
-    "fullArticles": 15,
+    "collected": 10,
+    "grouped": 2,
+    "published": 16,
+    "newStories": 2,
+    "fullArticles": 16,
     "previewArticles": 0,
-    "avgWords": 283,
-    "withHeroImage": 15,
-    "withOrderedMedia": 12,
+    "avgWords": 281,
+    "withHeroImage": 16,
+    "withOrderedMedia": 13,
     "skippedTranslation": 0,
-    "skippedQuality": 29,
-    "durationMs": 12185
+    "skippedQuality": 8,
+    "durationMs": 18026
   },
   "items": [
     {
@@ -1143,6 +1145,302 @@
         "facts": 0,
         "sections": 0,
         "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-56f99b62",
+      "slug": "digimon-crest-azul-revela-trailer-e-estreia-em-abril-animenew-56f99b62",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Digimon Crest Azul revela trailer e estreia em abril",
+      "originalTitle": "Digimon Crest Azul revela trailer e estreia em abril",
+      "summary": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Digimon",
+        "Digimon Crest Azul",
+        "Toei Animation"
+      ],
+      "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "sourceUrl": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp",
+      "mediaQuery": "Digimon Crest Azul revela trailer e estreia em abril",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+          "runs": [
+            {
+              "text": "O novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " da franquia "
+            },
+            {
+              "text": "Digimon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+              "runs": [
+                {
+                  "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+                  "href": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+              "runs": [
+                {
+                  "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+                  "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local).",
+          "runs": [
+            {
+              "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local)."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre os integrantes do elenco estão Reiji Kawashima como Aochika Utsugi e Marina Inoue como Doppelmon, seu parceiro Digimon. Shion Wakayama interpreta Kasumi Shidare, enquanto Saori Hayami dá voz a Tobinemon.",
+          "runs": [
+            {
+              "text": "Entre os integrantes do elenco estão "
+            },
+            {
+              "text": "Reiji Kawashima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Aochika Utsugi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e Marina Inoue como Doppelmon, seu parceiro Digimon. "
+            },
+            {
+              "text": "Shion Wakayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta "
+            },
+            {
+              "text": "Kasumi Shidare",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", enquanto "
+            },
+            {
+              "text": "Saori Hayami",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dá voz a "
+            },
+            {
+              "text": "Tobinemon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        },
+        {
+          "type": "heading",
+          "text": "História se passa em uma academia",
+          "runs": [
+            {
+              "text": "História se passa em uma academia",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+          "runs": [
+            {
+              "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+          "runs": [
+            {
+              "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e Toei Animation.",
+          "runs": [
+            {
+              "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/news/index.php"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Digimon Crest Azul revela trailer e estreia em abril.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Digimon Crest Azul revela trailer e estreia em abril",
+              "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-17T21:09:54.000Z",
+      "updatedAt": "2026-12-17T21:09:54.000Z",
+      "expiresAt": "2026-12-24T21:09:54.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+          "publishedAt": "2026-12-17T21:09:54.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 240,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
         "sourceCount": 1,
         "ingestMode": "rss-full",
         "contentMode": "full",
