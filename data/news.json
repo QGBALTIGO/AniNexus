@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:51:23.056Z",
+  "generatedAt": "2026-12-18T15:25:10.700Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,1364 @@
   ],
   "stats": {
     "collected": 43,
-    "grouped": 13,
-    "published": 13,
-    "newStories": 13,
-    "fullArticles": 13,
+    "grouped": 19,
+    "published": 19,
+    "newStories": 19,
+    "fullArticles": 19,
     "previewArticles": 0,
-    "avgWords": 268,
-    "withHeroImage": 13,
-    "withOrderedMedia": 11,
+    "avgWords": 287,
+    "withHeroImage": 19,
+    "withOrderedMedia": 17,
     "skippedTranslation": 0,
-    "skippedQuality": 25,
-    "durationMs": 15128
+    "skippedQuality": 21,
+    "durationMs": 17203
   },
   "items": [
+    {
+      "id": "jbox-d1f9f700",
+      "slug": "lisa-e-confirmada-para-o-anime-friends-de-2027-jbox-d1f9f700",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "LiSA é confirmada para o Anime Friends de 2027",
+      "originalTitle": "LiSA é confirmada para o Anime Friends de 2027",
+      "summary": "Foram anos do público brasileiro clamando, e a viagem finalmente está marcada. A cantora LiSA é a 1ª artista japonesa anunciada para a próxima edição do Anime Friends, que acontece de 1º a 4 de julho em São Paulo. A data exata da apresentação ainda não foi divulgada.",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Eventos",
+        "Música",
+        "cantora de demon slayer",
+        "lisa no anime friends",
+        "LiSA no Brasil",
+        "show da lisa",
+        "showes do anime friends 2027"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/18/lisa-e-confirmada-para-o-anime-friends-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/18/lisa-e-confirmada-para-o-anime-friends-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/lisa2026-destacada.jpg",
+      "mediaQuery": "LiSA é confirmada para o Anime Friends de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/CwkzK-F0Y00"
+        },
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/16nJXcz2ps4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foram anos do público brasileiro clamando, e a viagem finalmente está marcada. A cantora LiSA é a 1ª artista japonesa anunciada para a próxima edição do Anime Friends, que acontece de 1º a 4 de julho em São Paulo. A data exata da apresentação ainda não foi divulgada.",
+          "runs": [
+            {
+              "text": "Foram anos do público brasileiro clamando, e a viagem finalmente está marcada. A cantora "
+            },
+            {
+              "text": "LiSA",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " é a 1ª artista japonesa anunciada para a próxima edição do Anime Friends, que acontece de "
+            },
+            {
+              "text": "1º a 4 de julho",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " em"
+            },
+            {
+              "text": " São Paulo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A data exata da apresentação ainda não foi divulgada."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mais conhecida pelos temas que interpretou para Demon Slayer e Sword Art Online, quebrando vários recordes do mercado fonográfico, LiSA atingiu neste ano de 2026 duas marcas importantes: seus 15 anos de uma super bem-sucedida carreira solo e uma inédita indicação ao Grammy, na nova categoria Melhor Performance de Pop Asiático – obtida com a música “YES”, tema do filme recente de The Irregular at Magic High School.",
+          "runs": [
+            {
+              "text": "Mais conhecida pelos temas que interpretou para "
+            },
+            {
+              "text": "Demon Slayer",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Sword Art Online",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", quebrando vários recordes do mercado fonográfico, LiSA atingiu neste ano de 2026 duas marcas importantes: seus 15 anos de uma super bem-sucedida carreira solo e uma "
+            },
+            {
+              "text": "inédita indicação ao Grammy",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/11/17/babymetal-e-lisa-sao-indicados-ao-grammy-na-nova-categoria-melhor-performance-de-pop-asiatico/"
+            },
+            {
+              "text": ", na nova categoria Melhor Performance de Pop Asiático – obtida com a música "
+            },
+            {
+              "text": "“YES”",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", tema do filme recente de "
+            },
+            {
+              "text": "The Irregular at Magic High School",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Os 15 anos renderam neste mês de dezembro o lançamento de uma coletânea nas plataformas digitais, que já podem ser o ponto de partida pra você se preparar para a apresentação do ano que vem.",
+          "runs": [
+            {
+              "text": "Os 15 anos renderam neste mês de dezembro o lançamento de uma coletânea nas plataformas digitais, que já podem ser o ponto de partida pra você se preparar para a apresentação do ano que vem."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=CwkzK-F0Y00",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/CwkzK-F0Y00"
+        },
+        {
+          "type": "paragraph",
+          "text": "LiSA é o nome artístico de Risa Oribe, sendo um acrônimo da frase em inglês “Live is Smile Always” (viver é sempre sorrir, em tradução livre). A artista começou sua história na música em 2005, quando era a voz de uma banda chamada Chucky. Depois de alguns anos o grupo se dissolveu, fazendo com que LiSA fosse tentar a sorte sozinha em Tóquio.",
+          "runs": [
+            {
+              "text": "LiSA é o nome artístico de Risa Oribe, sendo um acrônimo da frase em inglês"
+            },
+            {
+              "text": " “",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "L",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "ive ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "i",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "s ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "S",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "mile ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "A",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "lways”",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " (viver é sempre sorrir, em tradução livre). A artista começou sua história na música em 2005, quando era a voz de uma banda chamada Chucky. Depois de alguns anos o grupo se dissolveu, fazendo com que LiSA fosse tentar a sorte sozinha em Tóquio."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Em 2010 ela integra o elenco do icônico animê Angel Beats!, como intérprete da Yui, personagem que é vocalista da banda da série. A participação deu o impulso necessário para o início oficial da carreira solo da cantora em 2011, com o lançamento do EP Letters to U.",
+          "runs": [
+            {
+              "text": "Em 2010 ela integra o elenco do icônico animê "
+            },
+            {
+              "text": "Angel Beats!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", como intérprete da Yui, personagem que é vocalista da banda da série. A participação deu o impulso necessário para o início oficial da carreira solo da cantora em 2011, com o lançamento do EP "
+            },
+            {
+              "text": "Letters to U",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Outros sucessos cada vez maiores junto às animações japoneses foram sendo angariados com o passar dos anos. Entre eles, podemos destacar “crossing field”, tema de abertura de Sword Art Online; “Rising Hope”, tema de The Irregular at Magic High School; e, claro, “Gurenge”, 1º tema de Demon Slayer: Kimetsu no Yaiba que praticamente se tornou um hino das animesongs na última geração e a 1ª música de uma artista feminina a superar os 300 mil downloads, número que depois passou de 1 milhão.",
+          "runs": [
+            {
+              "text": "Outros sucessos cada vez maiores junto às animações japoneses foram sendo angariados com o passar dos anos. Entre eles, podemos destacar"
+            },
+            {
+              "text": " “crossing field”",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", tema de abertura de "
+            },
+            {
+              "text": "Sword Art Online",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "; "
+            },
+            {
+              "text": "“Rising Hope”",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", tema de"
+            },
+            {
+              "text": " The Irregular at Magic High School",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "; e, claro, "
+            },
+            {
+              "text": "“Gurenge”",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", 1º tema de "
+            },
+            {
+              "text": "Demon Slayer: Kimetsu no Yaiba",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " que praticamente se tornou um hino das animesongs na última geração e a 1ª música de uma artista feminina a superar os 300 mil downloads, número que depois passou de 1 milhão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Antes do álbum de coletânea, em abril de 2026 foi lançado LACE UP, o 7º álbum de estúdio de LiSA, com 15 faixas.",
+          "runs": [
+            {
+              "text": "Antes do álbum de coletânea, em abril de 2026 foi lançado "
+            },
+            {
+              "text": "LACE UP",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", o 7º álbum de estúdio de LiSA, com 15 faixas."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=16nJXcz2ps4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/16nJXcz2ps4"
+        },
+        {
+          "type": "heading",
+          "text": "Anime Friends cada vez mais robusto",
+          "runs": [
+            {
+              "text": "Anime Friends cada vez mais robusto",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A vinda de LiSA é esperada com mais anseio pelo público desde 2023, quando a SACRA Music, gravadora da artista, passou a integrar o circuito de shows do evento. Juliano Aaniteli, CEO do Anime Friends, reconhece o passo grande dado com o anúncio:",
+          "runs": [
+            {
+              "text": "A vinda de LiSA é esperada com mais anseio pelo público desde 2023, quando a "
+            },
+            {
+              "text": "SACRA Music",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", gravadora da artista, passou a integrar o circuito de shows do evento. "
+            },
+            {
+              "text": "Juliano Aaniteli",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", CEO do Anime Friends, reconhece o passo grande dado com o anúncio:"
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "“A chegada de LiSA ao Anime Friends representa muito mais do que a confirmação de uma grande atração internacional. É a concretização de um encontro aguardado há anos pelos fãs brasileiros, que une uma artista de expressão mundial à grandeza do Anime Friends, evidencia a relevância conquistada pelo Brasil no cenário internacional da cultura pop asiática e reforça nosso compromisso de proporcionar experiências históricas ao público”, disse.",
+          "runs": [
+            {
+              "text": "“A chegada de LiSA ao Anime Friends representa muito mais do que a confirmação de uma grande atração internacional. É a concretização de um encontro aguardado há anos pelos fãs brasileiros, que une uma artista de expressão mundial à grandeza do Anime Friends, evidencia a relevância conquistada pelo Brasil no cenário internacional da cultura pop asiática e reforça nosso compromisso de proporcionar experiências históricas ao público”, disse."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Realizado em São Paulo desde 2003, o Anime Friends passou por mudanças de formato e também de gestão, consolidada há alguns anos nas mãos da MARU Division. Recordes de público são batidos a cada edição e a expectativa é de mais ampliação para 2027.",
+          "runs": [
+            {
+              "text": "Realizado em São Paulo desde 2003, o Anime Friends passou por mudanças de formato e também de gestão, consolidada há alguns anos nas mãos da MARU Division. Recordes de público são batidos a cada edição e a expectativa é de mais ampliação para 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo divulgado pela organização, há uma expectativa de reunir 300 mil pessoas na próxima edição, realizada mais uma vez no Distrito Anhembi. Para termos noção do número ambicioso, o recorde batido neste ano de 2026 foi de 230 mil pessoas.",
+          "runs": [
+            {
+              "text": "Segundo divulgado pela organização, há uma "
+            },
+            {
+              "text": "expectativa de reunir 300 mil pessoas na próxima edição",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", realizada mais uma vez no Distrito Anhembi. Para termos noção do número ambicioso, o recorde batido neste ano de 2026 foi de"
+            },
+            {
+              "text": " 230 mil pessoas",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pela projeção, o público pode aguardar vários nomes de peso a serem anunciados. Além de LiSA, também está confirmado o retorno do Bandai Namco Music Live Festival, mas ainda sem a revelação dos artistas que compõem este circuito de shows.",
+          "runs": [
+            {
+              "text": "Pela projeção, o público pode aguardar vários nomes de peso a serem anunciados. Além de LiSA, também está confirmado o retorno do "
+            },
+            {
+              "text": "Bandai Namco Music Live Festival",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", mas ainda sem a revelação dos artistas que compõem este circuito de shows."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ingressos ainda não estão à venda. Mais detalhes do evento você pode encontrar em www.animefriends.com.br.",
+          "runs": [
+            {
+              "text": "Ingressos ainda não estão à venda. Mais detalhes do evento você pode encontrar em "
+            },
+            {
+              "text": "www.animefriends.com.br",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.animefriends.com.br/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Comunicado de imprensa",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Comunicado de imprensa",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T14:05:31.000Z",
+      "updatedAt": "2026-12-18T14:06:21.000Z",
+      "expiresAt": "2026-12-25T14:05:31.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/18/lisa-e-confirmada-para-o-anime-friends-de-2027",
+          "publishedAt": "2026-12-18T14:05:31.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 4,
+      "wordCount": 644,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 19,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 2,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-85221a68",
+      "slug": "j-a-bayona-de-sociedade-da-neve-vai-dirigir-filme-live-action-de-attack-on-titan-jbox-85221a68",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "J.A. Bayona, de ‘Sociedade da Neve’, vai dirigir filme live-action de ‘Attack on Titan’",
+      "originalTitle": "J.A. Bayona, de ‘Sociedade da Neve’, vai dirigir filme live-action de ‘Attack on Titan’",
+      "summary": "O cineasta espanhol J.A. Bayona, indicado ao Oscar por Sociedade da Neve, foi escolhido para dirigir e produzir uma adaptação cinematográfica em live-action de Attack on Titan (Shingeki no Kyojin). A produção será realizada pela Warner Bros., que adquiriu os direitos da obra junto à editora japonesa Kodansha. A informação é exclusiva do site Deadline.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Cinema",
+        "Live Action",
+        "Mangá",
+        "Attack on Titan",
+        "filme de attack on titan",
+        "filme de shingeki no kyojin",
+        "live-action de attack on titan",
+        "live-action de shingeki no kyojin",
+        "Shingeki no Kyojin"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/18/j-a-bayona-de-sociedade-da-neve-vai-dirigir-filme-live-action-de-attack-on-titan",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/18/j-a-bayona-de-sociedade-da-neve-vai-dirigir-filme-live-action-de-attack-on-titan",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/attackontitan-jabayona-destacada.jpg",
+      "mediaQuery": "J.A. Bayona, de ‘Sociedade da Neve’, vai dirigir filme live-action de ‘Attack on Titan’",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2013/12/attackontitan-manga-volume11-destacada.jpg",
+          "alt": "ilustração de capa do volume 11 de ataque dos titãs",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O cineasta espanhol J.A. Bayona, indicado ao Oscar por Sociedade da Neve, foi escolhido para dirigir e produzir uma adaptação cinematográfica em live-action de Attack on Titan (Shingeki no Kyojin). A produção será realizada pela Warner Bros., que adquiriu os direitos da obra junto à editora japonesa Kodansha. A informação é exclusiva do site Deadline.",
+          "runs": [
+            {
+              "text": "O cineasta espanhol "
+            },
+            {
+              "text": "J.A. Bayona",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", indicado ao Oscar por "
+            },
+            {
+              "text": "Sociedade da Neve",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", foi escolhido para dirigir e produzir uma adaptação cinematográfica em live-action de "
+            },
+            {
+              "text": "Attack on Titan ",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "("
+            },
+            {
+              "text": "Shingeki no Kyojin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). A produção será realizada pela Warner Bros., que adquiriu os direitos da obra junto à editora japonesa Kodansha. A informação é exclusiva do site "
+            },
+            {
+              "text": "Deadline",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ".",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O roteiro, originalmente escrito por Jane Goldman (Kingsman: Serviço Secreto), está passando por uma nova revisão pelas mãos de Justin Kuritzkes, roteirista de Rivais e Queer. Entre os trabalhos anteriores de Bayona também estão O Orfanato, Sete Minutos Depois da Meia-Noite, O Impossível e Jurassic World: Reino Ameaçado.",
+          "runs": [
+            {
+              "text": "O roteiro, originalmente escrito por"
+            },
+            {
+              "text": " Jane Goldman",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Kingsman: Serviço Secreto",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), está passando por uma nova revisão pelas mãos de Justin Kuritzkes, roteirista de "
+            },
+            {
+              "text": "Rivais",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Queer",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Entre os trabalhos anteriores de Bayona também estão "
+            },
+            {
+              "text": "O Orfanato",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Sete Minutos Depois da Meia-Noite",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "O Impossível",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Jurassic World: Reino Ameaçado",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bayona produzirá o longa ao lado de sua parceira de longa data, Belén Atienza. David Heyman e Jeffrey Clifford também estarão envolvidos na produção pela Heyday Films, com Masi Oka e Sakiko Yamada como produtores. Rob Silva será produtor executivo.",
+          "runs": [
+            {
+              "text": "Bayona produzirá o longa ao lado de sua parceira de longa data, "
+            },
+            {
+              "text": "Belén Atienza",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". David Heyman e Jeffrey Clifford também estarão envolvidos na produção pela "
+            },
+            {
+              "text": "Heyday Films",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com Masi Oka e Sakiko Yamada como produtores. Rob Silva será produtor executivo."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2013/12/attackontitan-manga-volume11-destacada.jpg",
+          "alt": "ilustração de capa do volume 11 de ataque dos titãs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A história de Attack on Titan se passa em um mundo devastado por criaturas gigantescas conhecidas como titãs. Nele, a humanidade vive confinada atrás de enormes muralhas, tentando sobreviver aos ataques desses seres que devoram pessoas sem qualquer motivo aparente. É nesse cenário que acompanhamos Eren, Mikasa e Armin, três jovens que têm suas vidas transformadas quando os titãs conseguem romper as defesas de sua cidade. Determinado a acabar com a ameaça, Eren ingressa no exército ao lado dos amigos e passa a integrar uma unidade de exploração responsável por investigar o território além das muralhas.",
+          "runs": [
+            {
+              "text": "A história de "
+            },
+            {
+              "text": "Attack on Titan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " se passa em um mundo devastado por criaturas gigantescas conhecidas como titãs. Nele, a humanidade vive confinada atrás de enormes muralhas, tentando sobreviver aos ataques desses seres que devoram pessoas sem qualquer motivo aparente. É nesse cenário que acompanhamos Eren, Mikasa e Armin, três jovens que têm suas vidas transformadas quando os titãs conseguem romper as defesas de sua cidade. Determinado a acabar com a ameaça, Eren ingressa no exército ao lado dos amigos e passa a integrar uma unidade de exploração responsável por investigar o território além das muralhas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sua jornada, porém, ganha novos rumos quando ele descobre possuir a capacidade de se transformar em um Titã e manter a consciência durante a transformação. E à medida que avançam em suas investigações, os personagens descobrem que a ameaça dos titãs esconde uma realidade muito mais complexa do que imaginavam. O que começa como uma luta pela sobrevivência se transforma em um conflito envolvendo disputas políticas, guerras, manipulação histórica e ciclos de ódio entre diferentes povos.",
+          "runs": [
+            {
+              "text": "Sua jornada, porém, ganha novos rumos quando ele descobre possuir a capacidade de se transformar em um Titã e manter a consciência durante a transformação. E à medida que avançam em suas investigações, os personagens descobrem que a ameaça dos titãs esconde uma realidade muito mais complexa do que imaginavam. O que começa como uma luta pela sobrevivência se transforma em um conflito envolvendo disputas políticas, guerras, manipulação histórica e ciclos de ódio entre diferentes povos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Originalmente, Attack on Titan é um mangá criado por Hajime Isayama em 2009 na revista Bessatsu Shonen Magazine. Ao todo, foram 34 volumes encadernados publicados, que chegaram ao Brasil através da editora Panini. Sua aclamada adaptação em animê estreou em 2013, produzida pelo WIT Studio, tornando a franquia um sucesso mundial. Na 4ª e última temporada, houve uma troca de estúdio e o MAPPA passou a produzir a animação — confira nossa crítica.",
+          "runs": [
+            {
+              "text": "Originalmente, "
+            },
+            {
+              "text": "Attack on Titan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é um mangá criado por Hajime Isayama em 2009 na revista "
+            },
+            {
+              "text": "Bessatsu Shonen Magazine",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Ao todo, foram 34 volumes encadernados publicados, que chegaram ao Brasil através da editora Panini. Sua aclamada adaptação em animê estreou em 2013, produzida pelo "
+            },
+            {
+              "text": "WIT Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", tornando a franquia um sucesso mundial. Na 4ª e última temporada, houve uma troca de estúdio e o "
+            },
+            {
+              "text": "MAPPA ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "passou a produzir a animação — confira"
+            },
+            {
+              "text": " nossa crítica",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2021/04/08/critica-attack-on-titan-shingeki-no-kyojin-temporadas-1-4-parte-1/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No Brasil, o animê foi lançado via Crunchyroll (com direito à dublagem em português) e pelo extinto Funimation. Também teve uma passagem pelo extinto canal Loading.",
+          "runs": [
+            {
+              "text": "No Brasil, o animê foi lançado via "
+            },
+            {
+              "text": "Crunchyroll ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "(com direito à "
+            },
+            {
+              "text": "dublagem em português",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2023/09/11/attack-on-titan-final-season-the-final-chapters-part-1-esta-dublado-na-crunchyroll/"
+            },
+            {
+              "text": ") e pelo extinto "
+            },
+            {
+              "text": "Funimation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Também teve uma passagem pelo extinto canal "
+            },
+            {
+              "text": "Loading",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Essa não será a primeira adaptação de Attack on Titan para live-action. Em 2015, foi lançado um filme japonês em duas partes baseado no mangá. A primeira parte foi intitulada apenas como Shingeki no Kyojin, com a segunda recebendo o subtítulo End of the World. As duas partes foram dirigidas por Shinji Higuchi, com produção e distribuição pela Toho, lançadas no Brasil pela Sato Company.",
+          "runs": [
+            {
+              "text": "Essa não será a primeira adaptação de "
+            },
+            {
+              "text": "Attack on Titan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " para live-action. Em 2015, foi lançado um filme japonês em duas partes baseado no mangá. A primeira parte foi intitulada apenas como "
+            },
+            {
+              "text": "Shingeki no Kyojin",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", com a segunda recebendo o subtítulo "
+            },
+            {
+              "text": "End of the World",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". As duas partes foram dirigidas por Shinji Higuchi, com produção e distribuição pela Toho, lançadas no Brasil pela Sato Company."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Deadline",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Deadline",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T13:21:20.000Z",
+      "updatedAt": "2026-12-18T13:21:59.000Z",
+      "expiresAt": "2026-12-25T13:21:20.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/18/j-a-bayona-de-sociedade-da-neve-vai-dirigir-filme-live-action-de-attack-on-titan",
+          "publishedAt": "2026-12-18T13:21:20.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 3,
+      "wordCount": 500,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-aa1d2158",
+      "slug": "star-tripper-ganhara-anime-previsto-para-2027-animenew-aa1d2158",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Star Tripper ganhará anime previsto para 2027",
+      "originalTitle": "Star Tripper ganhará anime previsto para 2027",
+      "summary": "O mangá Star Tripper (Hoshitabi Shōnen), de Sakana Sakatsuki, ganhará uma adaptação em anime para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Hoshitabi Shōnen",
+        "Star Tripper"
+      ],
+      "url": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+      "sourceUrl": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper-ganhara-anime-previsto-para-2027.webp",
+      "mediaQuery": "Star Tripper ganhará anime previsto para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper.webp",
+          "alt": "anime Star Tripper",
+          "caption": "©坂月さかな／パイ インターナショナル／星旅少年製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/KlWt-uUQgzo"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Star Tripper (Hoshitabi Shōnen), de Sakana Sakatsuki, ganhará uma adaptação em anime para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Star Tripper",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (Hoshitabi Shōnen), de "
+            },
+            {
+              "text": "Sakana Sakatsuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará uma adaptação em "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " para televisão com estreia prevista para 2027. O projeto já revelou sua primeira imagem promocional e equipe principal."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+              "runs": [
+                {
+                  "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+                  "href": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer"
+                }
+              ]
+            },
+            {
+              "text": "Monogatari ganha prévia de novo episódio especial",
+              "runs": [
+                {
+                  "text": "Monogatari ganha prévia de novo episódio especial",
+                  "href": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A protagonista 303 (Sanmarusan) será interpretada por Megumi Han, conhecida por trabalhos em outras produções de anime. A animação ficará sob responsabilidade do estúdio Ajiado.",
+          "runs": [
+            {
+              "text": "A protagonista 303 (Sanmarusan) será interpretada por "
+            },
+            {
+              "text": "Megumi Han",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", conhecida por trabalhos em outras produções de anime. A animação ficará sob responsabilidade do estúdio "
+            },
+            {
+              "text": "Ajiado",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=KlWt-uUQgzo",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/KlWt-uUQgzo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yūta Murano, diretor de A Sign of Affection e Kakushigoto, comandará a série e também supervisionará os roteiros. Yumi Nakamura cuidará do design dos personagens, enquanto Yukari Hashimoto será responsável pela composição musical.",
+          "runs": [
+            {
+              "text": "Yūta Murano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", diretor de "
+            },
+            {
+              "text": "A Sign of Affection",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Kakushigoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", comandará a série e também supervisionará os roteiros. "
+            },
+            {
+              "text": "Yumi Nakamura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " cuidará do design dos personagens, enquanto Yukari Hashimoto será responsável pela composição musical."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Star-Tripper.webp",
+          "alt": "anime Star Tripper",
+          "caption": "©坂月さかな／パイ インターナショナル／星旅少年製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "História de Star Tripper",
+          "runs": [
+            {
+              "text": "História de Star Tripper",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha 303, um viajante da empresa Planetarium Ghost Travel. Durante suas jornadas, ele visita um planeta adormecido, onde a maioria dos habitantes está dormindo. Assim sua missão é preservar e registrar a cultura que ainda permanece naquele lugar.",
+          "runs": [
+            {
+              "text": "A trama acompanha 303, um viajante da empresa Planetarium Ghost Travel. Durante suas jornadas, ele visita um planeta adormecido, onde a maioria dos habitantes está dormindo. Assim sua missão é preservar e registrar a cultura que ainda permanece naquele lugar.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Portanto o mangá começou como uma história única em novembro de 2020, na plataforma PIE Comics, antes de ganhar serialização em julho de 2021.",
+          "runs": [
+            {
+              "text": "Portanto o mangá começou como uma história única em novembro de 2020, na plataforma "
+            },
+            {
+              "text": "PIE Comics",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", antes de ganhar serialização em julho de 2021."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra também conquistou o prêmio de mangá da 54ª edição do Japan Cartoonists Association Awards, em 2025. Por fim a PIE International publicará o sétimo volume no dia 23 de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "A obra também conquistou o prêmio de mangá da 54ª edição do Japan Cartoonists Association Awards, em 2025. Por fim a "
+            },
+            {
+              "text": "PIE International",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publicará o sétimo volume no dia 23 de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://hoshitabi-pr.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Star Tripper ganhará anime previsto para 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Star Tripper ganhará anime previsto para 2027",
+              "href": "https://animenew.com.br/star-tripper-anime-estreia-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T12:35:49.000Z",
+      "updatedAt": "2026-12-18T12:35:49.000Z",
+      "expiresAt": "2026-12-25T12:35:49.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/star-tripper-anime-estreia-2027",
+          "publishedAt": "2026-12-18T12:35:49.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 235,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-ff3549ae",
       "slug": "the-wrong-way-to-use-healing-magic-ganha-trailer-da-2-temporada-animenew-ff3549ae",
@@ -2319,6 +3664,302 @@
       }
     },
     {
+      "id": "animenew-56f99b62",
+      "slug": "digimon-crest-azul-revela-trailer-e-estreia-em-abril-animenew-56f99b62",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Digimon Crest Azul revela trailer e estreia em abril",
+      "originalTitle": "Digimon Crest Azul revela trailer e estreia em abril",
+      "summary": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Digimon",
+        "Digimon Crest Azul",
+        "Toei Animation"
+      ],
+      "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "sourceUrl": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp",
+      "mediaQuery": "Digimon Crest Azul revela trailer e estreia em abril",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
+          "runs": [
+            {
+              "text": "O novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " da franquia "
+            },
+            {
+              "text": "Digimon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+              "runs": [
+                {
+                  "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+                  "href": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+              "runs": [
+                {
+                  "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
+                  "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local).",
+          "runs": [
+            {
+              "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local)."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre os integrantes do elenco estão Reiji Kawashima como Aochika Utsugi e Marina Inoue como Doppelmon, seu parceiro Digimon. Shion Wakayama interpreta Kasumi Shidare, enquanto Saori Hayami dá voz a Tobinemon.",
+          "runs": [
+            {
+              "text": "Entre os integrantes do elenco estão "
+            },
+            {
+              "text": "Reiji Kawashima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Aochika Utsugi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e Marina Inoue como Doppelmon, seu parceiro Digimon. "
+            },
+            {
+              "text": "Shion Wakayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta "
+            },
+            {
+              "text": "Kasumi Shidare",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", enquanto "
+            },
+            {
+              "text": "Saori Hayami",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dá voz a "
+            },
+            {
+              "text": "Tobinemon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
+          "alt": "Digimon Crest Azul",
+          "caption": "© 本郷あきよし・東映アニメーション"
+        },
+        {
+          "type": "heading",
+          "text": "História se passa em uma academia",
+          "runs": [
+            {
+              "text": "História se passa em uma academia",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+          "runs": [
+            {
+              "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+          "runs": [
+            {
+              "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e Toei Animation.",
+          "runs": [
+            {
+              "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e "
+            },
+            {
+              "text": "Toei Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/news/index.php"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Digimon Crest Azul revela trailer e estreia em abril.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Digimon Crest Azul revela trailer e estreia em abril",
+              "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-17T21:09:54.000Z",
+      "updatedAt": "2026-12-17T21:09:54.000Z",
+      "expiresAt": "2026-12-24T21:09:54.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
+          "publishedAt": "2026-12-17T21:09:54.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 240,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
       "id": "jbox-97c01302",
       "slug": "one-piece-arco-de-wano-estreia-dublado-na-netflix-jbox-97c01302",
       "source": "JBox",
@@ -2970,81 +4611,116 @@
       }
     },
     {
-      "id": "jbox-1570bb28",
-      "slug": "digimon-novo-anime-e-anunciado-para-abril-de-2027-jbox-1570bb28",
+      "id": "jbox-f13cea66",
+      "slug": "digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027-jbox-f13cea66",
       "source": "JBox",
       "sourceType": "JBOX",
       "sourceLanguage": "pt-BR",
       "language": "pt-BR",
-      "title": "Digimon: Novo animê é anunciado para abril de 2027",
-      "originalTitle": "Digimon: Novo animê é anunciado para abril de 2027",
-      "summary": "Foi anunciado nas redes oficiais de Digimon um novo animê para a franquia. Chamado de Digimon Crest Azul (Digimon Ao no Akashi), o animê tem estreia marcada para o dia 4 de abril do ano que vem.",
-      "author": "Teke",
+      "title": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
+      "originalTitle": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
+      "summary": "A Bandai Namco Entertainment divulgou um novo trailer de Digimon Story Time Stranger, apresentando a história da expansão de conteúdo adicional A Hero’s Eternal Legacy. O lançamento da DLC está previsto para 2027 e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa.",
+      "author": "Igor Lunei",
       "tags": [
-        "Anime",
-        "Digimon Ao no Akashi",
-        "Digimon Crest Azul",
-        "novo anime de digimon"
+        "Games",
+        "Digimon Story Time Stranger: A Hero's Eternal Legacy",
+        "Digimon Story: Time Stranger",
+        "dlc de Digimon Story Time Stranger"
       ],
-      "url": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-doppelmon-destacada.jpg",
-      "mediaQuery": "Digimon: Novo animê é anunciado para abril de 2027",
+      "url": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-story-time-stranger-destacada.jpg",
+      "mediaQuery": "Digimon Story Time Stranger: Nova expansão é anunciada para 2027",
       "mediaType": "anime",
-      "mediaGallery": [
+      "mediaGallery": [],
+      "mediaEmbeds": [
         {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-poster.jpg",
-          "alt": "imagem: pôster de 'Digimon Crest Azul' destacando os quatro personagens principais e seus Digimons parceiros.",
-          "caption": ""
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/ZZPt34BFNOQ"
         }
       ],
-      "mediaEmbeds": [],
       "sourceContent": [
         {
           "type": "paragraph",
-          "text": "Foi anunciado nas redes oficiais de Digimon um novo animê para a franquia. Chamado de Digimon Crest Azul (Digimon Ao no Akashi), o animê tem estreia marcada para o dia 4 de abril do ano que vem.",
+          "text": "A Bandai Namco Entertainment divulgou um novo trailer de Digimon Story Time Stranger, apresentando a história da expansão de conteúdo adicional A Hero’s Eternal Legacy. O lançamento da DLC está previsto para 2027 e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa.",
           "runs": [
             {
-              "text": "Foi anunciado nas redes oficiais de "
+              "text": "A "
             },
             {
-              "text": "Digimon",
+              "text": "Bandai Namco Entertainment",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um novo trailer de "
+            },
+            {
+              "text": "Digimon Story Time Stranger",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", apresentando a história da expansão de conteúdo adicional "
+            },
+            {
+              "text": "A Hero’s Eternal Legacy",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". O lançamento da DLC está previsto para "
+            },
+            {
+              "text": "2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e contará com mais de 50 Digimons adicionais, além de um salto temporal de três anos na narrativa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira:",
+          "runs": [
+            {
+              "text": "Confira:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=ZZPt34BFNOQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/ZZPt34BFNOQ"
+        },
+        {
+          "type": "paragraph",
+          "text": "No início deste mês, o jogo também foi escolhido como um dos vencedores da categoria Partner Award no PlayStation Partner Awards 2026.",
+          "runs": [
+            {
+              "text": "No início deste mês, o jogo também foi escolhido como um dos vencedores da categoria "
+            },
+            {
+              "text": "Partner Award",
               "marks": [
                 "em",
                 "strong"
               ]
             },
             {
-              "text": " ",
-              "marks": [
-                "em"
-              ]
+              "text": " no "
             },
             {
-              "text": "um novo animê para a franquia. Chamado de "
-            },
-            {
-              "text": "Digimon Crest Azul",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Digimon Ao no Akashi",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), o animê tem estreia marcada para o dia "
-            },
-            {
-              "text": "4 de abril do ano que vem",
+              "text": "PlayStation Partner Awards 2026",
               "marks": [
                 "strong"
               ]
@@ -3056,447 +4732,55 @@
         },
         {
           "type": "paragraph",
-          "text": "Confira o teaser e o pôster divulgados:",
+          "text": "Digimon Story Time Stranger foi lançado originalmente em outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, via Steam. Em 10 de julho desse ano, o título também chegou ao Nintendo Switch e ao Nintendo Switch 2. A versão para o novo console da Nintendo conta com gráficos aprimorados e dois modos de exibição: desempenho e qualidade.",
           "runs": [
             {
-              "text": "Confira o teaser e o pôster divulgados:"
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "View this post on Instagram",
-          "runs": [
+              "text": "Digimon Story Time Stranger",
+              "marks": [
+                "em"
+              ]
+            },
             {
-              "text": " View this post on Instagram ",
-              "href": "https://www.instagram.com/reel/Dg9qK6ODhC5/?utm_source=ig_embed&utm_campaign=loading"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/digimon-crest-azul-poster.jpg",
-          "alt": "imagem: pôster de 'Digimon Crest Azul' destacando os quatro personagens principais e seus Digimons parceiros."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Divulgação/Toei Animation",
-          "runs": [
-            {
-              "text": "Imagem: Divulgação/Toei Animation"
+              "text": " foi lançado originalmente em outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, via Steam. Em 10 de julho desse ano, o título também chegou ao Nintendo Switch e ao Nintendo Switch 2. A versão para o novo console da Nintendo conta com gráficos aprimorados e dois modos de exibição: desempenho e qualidade."
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Digimon Crest Azul conta com direção de Toshinori Watanabe (Tokyo Ghoul:re) e composição da história por Toshiaki Sato (Noble Reincarnation: Born Blessed, So I’ll Obtain Ultimate Power). A trilha sonora por Taro Umebayashi (Yuri!!! on Ice). O design original de personagens é por Aki Minamino (Gakuen iDOLM@STER), sendo adaptado para animação por Norie Kanekubo (design secundário de personagens em Digimon Beatbreak). Já o design original dos novos Digimons é por Fumiya Kobayashi, sendo adaptado para animação por Akihiro Asanuma, já veterano no trabalho em outros animês da franquia.",
+          "text": "A primeira expansão do passe de temporada, Additional Digimon & Episode Pack 1: Alternate Dimension, foi lançada em 8 de dezembro de 2025 e adicionou novos conteúdos à história, além de rotas de digivolução para Digimons Mega. Posteriormente, foram lançados outros dois pacotes de episódios: Additional Digimon & Episode Pack 2: GAKU-RAN, em 21 de janeiro de 2026, e Additional Digimon & Episode Pack 3: Anti-ParadoX, 11 de março de 2026.",
           "runs": [
             {
-              "text": "Digimon Crest Azul",
-              "marks": [
-                "em"
-              ]
+              "text": "A primeira expansão do passe de temporada, "
             },
             {
-              "text": " conta com direção de "
-            },
-            {
-              "text": "Toshinori Watanabe",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Tokyo Ghoul:re",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") e composição da história por "
-            },
-            {
-              "text": "Toshiaki Sato",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Noble Reincarnation: Born Blessed, So I’ll Obtain Ultimate Power",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "). A trilha sonora por "
-            },
-            {
-              "text": "Taro Umebayashi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Yuri!!! on Ice",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "). O design original de personagens é por "
-            },
-            {
-              "text": "Aki Minamino",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Gakuen iDOLM@STER",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), sendo adaptado para animação por "
-            },
-            {
-              "text": "Norie Kanekubo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (design secundário de personagens em "
-            },
-            {
-              "text": "Digimon Beatbreak",
+              "text": "Additional Digimon & Episode Pack 1: Alternate Dimension",
               "marks": [
                 "strong",
                 "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/10/27/critica-digimon-beatbreak/"
-            },
-            {
-              "text": "). Já o design original dos novos Digimons é por "
-            },
-            {
-              "text": "Fumiya Kobayashi",
-              "marks": [
-                "strong"
               ]
             },
             {
-              "text": ", sendo adaptado para animação por "
+              "text": ", foi lançada em 8 de dezembro de 2025 e adicionou novos conteúdos à história, além de rotas de digivolução para Digimons Mega. Posteriormente, foram lançados outros dois pacotes de episódios: "
             },
             {
-              "text": "Akihiro Asanuma",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", já veterano no trabalho em outros animês da franquia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A produção da animação, como de costume, é pela Toei Animation, e comemora os 30 anos da franquia.",
-          "runs": [
-            {
-              "text": "A produção da animação, como de costume, é pela "
-            },
-            {
-              "text": "Toei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", e comemora os 30 anos da franquia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história se passa em uma escola de elite para humanos e Digimons, chamada Academia de Domadores Tsukuyomi. A escola conta com quatro casas nobres, compostas por famílias que tem o poder de manifestar seus respectivos brasões que podem evoluir os Digimons, algo herdado através da própria linhagem familiar. Aochika Utsugi se transfere para a escola junto ao seu Doppelmon, entrando para o dormitório Cavaleiro, considerado o mais fraco da escola. No entanto, Aochika ainda pretende chegar ao topo do colégio — e para isso ele conta um poder secreto: a capacidade de usar um quinto brasão que não pertence a nenhuma das famílias tradicionais.",
-          "runs": [
-            {
-              "text": "A história se passa em uma escola de elite para humanos e Digimons, chamada Academia de Domadores Tsukuyomi. A escola conta com quatro casas nobres, compostas por famílias que tem o poder de manifestar seus respectivos brasões que podem evoluir os Digimons, algo herdado através da própria linhagem familiar. Aochika Utsugi se transfere para a escola junto ao seu Doppelmon, entrando para o dormitório Cavaleiro, considerado o mais fraco da escola. No entanto, Aochika ainda pretende chegar ao topo do colégio — e para isso ele conta um poder secreto: a capacidade de usar um quinto brasão que não pertence a nenhuma das famílias tradicionais."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Os nomes principais do elenco de Crest Azul foram divulgados. Confira:",
-          "runs": [
-            {
-              "text": "Os nomes principais do elenco de "
-            },
-            {
-              "text": "Crest Azul",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foram divulgados. Confira:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Reiji Kawashima (Fushi em To Your Eternity) como Aochika Utsugi",
-              "runs": [
-                {
-                  "text": "Reiji Kawashima",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Fushi em "
-                },
-                {
-                  "text": "To Your Eternity",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Aochika Utsugi",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Marina Inoue (Armin em Attack on Titan) como Doppelmon",
-              "runs": [
-                {
-                  "text": "Marina Inoue",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Armin em "
-                },
-                {
-                  "text": "Attack on Titan",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Doppelmon ",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Shion Wakayama (Momo em Dandadan) como Kasumi Shidare",
-              "runs": [
-                {
-                  "text": "Shion Wakayama",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Momo em "
-                },
-                {
-                  "text": "Dandadan",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Kasumi Shidare",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Saori Hayami (Yor em Spy x Family) como Tobinemon",
-              "runs": [
-                {
-                  "text": "Saori Hayami",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " (Yor em "
-                },
-                {
-                  "text": "Spy x Family",
-                  "marks": [
-                    "em"
-                  ]
-                },
-                {
-                  "text": ") como "
-                },
-                {
-                  "text": "Tobinemon",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Outros personagens divulgados não tiverem dubladores responsáveis informados, sendo eles:",
-          "runs": [
-            {
-              "text": "Outros personagens divulgados não tiverem dubladores responsáveis informados, sendo eles:"
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Oboro Tsuji e seu parceiro, Kotemon",
-              "runs": [
-                {
-                  "text": "Oboro Tsuji",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " e seu parceiro, "
-                },
-                {
-                  "text": "Kotemon",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            },
-            {
-              "text": "Yamame Yukishiro e seu parceiro, Muchomon",
-              "runs": [
-                {
-                  "text": "Yamame Yukishiro",
-                  "marks": [
-                    "strong"
-                  ]
-                },
-                {
-                  "text": " e seu parceiro, "
-                },
-                {
-                  "text": "Muchomon",
-                  "marks": [
-                    "strong"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O animê mais recente da franquia foi Digimon Beatbreak, exibido entre outubro de 2025 e setembro de 2026. A série está disponível com legendas na Crunchyroll. Além disso, uma reprise especial que compila os episódios favoritos dos fãs em Adventure, 02, Tamers e Frontier está atualmente em exibição.",
-          "runs": [
-            {
-              "text": "O animê mais recente da franquia foi "
-            },
-            {
-              "text": "Digimon Beatbreak",
+              "text": "Additional Digimon & Episode Pack 2: GAKU-RAN",
               "marks": [
                 "strong",
                 "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/10/27/critica-digimon-beatbreak/"
+              ]
             },
             {
-              "text": ", exibido entre outubro de 2025 e setembro de 2026. A série está disponível com legendas na Crunchyroll. Além disso, uma reprise especial que compila os episódios favoritos dos fãs em "
+              "text": ", em 21 de janeiro de 2026, e "
             },
             {
-              "text": "Adventure",
+              "text": "Additional Digimon & Episode Pack 3: Anti-ParadoX",
               "marks": [
+                "strong",
                 "em"
               ]
             },
             {
-              "text": ", "
-            },
-            {
-              "text": "02",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Tamers",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Frontier",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "está atualmente em exibição",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/11/digimon-serie-com-episodios-selecionados-estreia-no-brasil-este-mes-via-youtube/"
-            },
-            {
-              "text": "."
+              "text": ", 11 de março de 2026."
             }
           ]
         },
@@ -3505,24 +4789,21 @@
         },
         {
           "type": "paragraph",
-          "text": "Fonte: Digimon Crest Azul (site oficial)",
+          "text": "Fonte: Canal da Bandai Namco Entertainment America no YouTube",
           "runs": [
             {
-              "text": "Fonte",
+              "text": "Fonte: ",
               "marks": [
                 "strong"
               ]
             },
             {
-              "text": ": "
-            },
-            {
-              "text": "Digimon Crest Azul (site oficial)",
+              "text": "Canal da Bandai Namco Entertainment America no YouTube",
               "marks": [
-                "em",
-                "strong"
+                "strong",
+                "em"
               ],
-              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/en/index.php"
+              "href": "https://www.youtube.com/watch?v=ZZPt34BFNOQ"
             }
           ]
         },
@@ -3575,9 +4856,751 @@
         }
       ],
       "contentMode": "full",
-      "publishedAt": "2026-12-15T16:35:56.000Z",
-      "updatedAt": "2026-12-15T16:36:55.000Z",
-      "expiresAt": "2026-12-22T16:35:56.000Z",
+      "publishedAt": "2026-12-16T16:10:02.000Z",
+      "updatedAt": "2026-12-16T16:11:27.000Z",
+      "expiresAt": "2026-12-23T16:10:02.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/16/digimon-story-time-stranger-nova-expansao-e-anunciada-para-2027",
+          "publishedAt": "2026-12-16T16:10:02.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 230,
+      "qualityScore": 0.967,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 9,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-6bb0c4f5",
+      "slug": "necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027-jbox-6bb0c4f5",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Necromancer Isekai’ ganha primeiro teaser e confirma estreia para 2027",
+      "originalTitle": "‘Necromancer Isekai’ ganha primeiro teaser e confirma estreia para 2027",
+      "summary": "A REMOW divulgou hoje (15) o primeiro vídeo promocional de Necromancer Isekai: How I Went from Abandoned Villager to the Emperor’s Favorite, adaptação para animê da série de novels escrita por Nazuna Miki. A estreia está prevista para 2027.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "animê de Necromancer Isekai",
+        "Necromancer Isekai",
+        "Necromancer Isekai: How I Went from Abandoned Villager to the Emperor's Favorite",
+        "trailer de Necromancer Isekai"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/15/necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/15/necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/necromancer-isekai-destacada.jpg",
+      "mediaQuery": "‘Necromancer Isekai’ ganha primeiro teaser e confirma estreia para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/necromancer-isekai-poster.jpg",
+          "alt": "Imagem: pôster do animê 'Necromancer Isekai', com vários personagens usando trajes medievais de fantasia acima de um mapa gigante.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/9dLKNxWn7ro"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A REMOW divulgou hoje (15) o primeiro vídeo promocional de Necromancer Isekai: How I Went from Abandoned Villager to the Emperor’s Favorite, adaptação para animê da série de novels escrita por Nazuna Miki. A estreia está prevista para 2027.",
+          "runs": [
+            {
+              "text": "A REMOW divulgou hoje (15) o primeiro vídeo promocional de "
+            },
+            {
+              "text": "Necromancer Isekai: How I Went from Abandoned Villager to the Emperor’s Favorite",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", adaptação para animê da série de "
+            },
+            {
+              "text": "novels",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " escrita por "
+            },
+            {
+              "text": "Nazuna Miki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A estreia está prevista para 2027."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira:",
+          "runs": [
+            {
+              "text": "Confira:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=9dLKNxWn7ro",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/9dLKNxWn7ro"
+        },
+        {
+          "type": "paragraph",
+          "text": "Na trama, acompanhamos Matteo, que reencarna em outro mundo como neto de um aristocrata. Ao descobrir seus poderes, ele aprende a utilizar magia antiga e a chocar ovos de dragão. Quando o imperador fica sabendo de suas habilidades mágicas e decide conhecê-lo pessoalmente, Matteo precisa lidar com um detalhe: o cara esconde uma identidade secreta.",
+          "runs": [
+            {
+              "text": "Na trama, acompanhamos Matteo, que reencarna em outro mundo como neto de um aristocrata. Ao descobrir seus poderes, ele aprende a utilizar magia antiga e a chocar ovos de dragão. Quando o imperador fica sabendo de suas habilidades mágicas e decide conhecê-lo pessoalmente, Matteo precisa lidar com um detalhe: o cara esconde uma identidade secreta."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/necromancer-isekai-poster.jpg",
+          "alt": "Imagem: pôster do animê 'Necromancer Isekai', com vários personagens usando trajes medievais de fantasia acima de um mapa gigante."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: REMOW/Divulgação",
+          "runs": [
+            {
+              "text": "Imagem: REMOW/Divulgação"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O animê é produzido pelos estúdios l-a-unch・BOX e GENCO, com direção de Masahiko Komino, roteiro de Tsutomu Kaneko, design de personagens de Junko Yamanaka e direção de som de Yoshihiro Akase.",
+          "runs": [
+            {
+              "text": "O animê é produzido pelos estúdios "
+            },
+            {
+              "text": "l-a-unch・BOX",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "GENCO",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com direção de "
+            },
+            {
+              "text": "Masahiko Komino",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", roteiro de "
+            },
+            {
+              "text": "Tsutomu Kaneko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", design de personagens de "
+            },
+            {
+              "text": "Junko Yamanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e direção de som de "
+            },
+            {
+              "text": "Yoshihiro Akase",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto foi anunciado originalmente em 2023 e a série de novels começou a ser publicada no site Shosetsuka ni Naro em maio de 2020. Então, em 2021, a editora Shueisha passou a lançar os volumes impressos, com o oitavo chegando às lojas japonesas em junho de 2025. Uma adaptação em mangá, ilustrada por Suzume Kumo, começou a ser publicada na plataforma Dash x Comic em dezembro de 2022. Seu terceiro volume foi lançado em maio de 2025.",
+          "runs": [
+            {
+              "text": "O projeto foi anunciado originalmente em 2023 e a série de "
+            },
+            {
+              "text": "novels",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " começou a ser publicada no site "
+            },
+            {
+              "text": "Shosetsuka ni Naro",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " em maio de 2020. Então, em 2021, a editora "
+            },
+            {
+              "text": "Shueisha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " passou a lançar os volumes impressos, com o oitavo chegando às lojas japonesas em junho de 2025. Uma adaptação em mangá, ilustrada por "
+            },
+            {
+              "text": "Suzume Kumo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", começou a ser publicada na plataforma "
+            },
+            {
+              "text": "Dash x Comic",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " em dezembro de 2022. Seu terceiro volume foi lançado em maio de 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Aqui no Brasil, nem as novels e nem o mangá foram anunciados por alguma editora até então.",
+          "runs": [
+            {
+              "text": "Aqui no Brasil, nem as "
+            },
+            {
+              "text": "novels ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "e nem o mangá foram anunciados por alguma editora até então."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Anime News Network",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Anime News Network",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-15T17:05:24.000Z",
+      "updatedAt": "2026-12-15T17:06:18.000Z",
+      "expiresAt": "2026-12-22T17:05:24.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/15/necromancer-isekai-ganha-primeiro-teaser-e-confirma-estreia-para-2027",
+          "publishedAt": "2026-12-15T17:05:24.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 244,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-db262532",
+      "slug": "girl-meets-rock-anime-e-anunciado-para-julho-de-2027-jbox-db262532",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "originalTitle": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "summary": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "animê de Girl Meets Rock!",
+        "Girl Meets Rock!"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-destacada.jpg",
+      "mediaQuery": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
+          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
+          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
+          "runs": [
+            {
+              "text": "O mangá "
+            },
+            {
+              "text": "Girl Meets Rock!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Futsu no Keion-bu",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), escrito por "
+            },
+            {
+              "text": "Kuwahali",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ilustrado por "
+            },
+            {
+              "text": "Tetsuo Ideuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará uma adaptação para animê com estreia prevista para "
+            },
+            {
+              "text": "julho de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", quando ocorre a "
+            },
+            {
+              "text": "Temporada de Verão",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:",
+          "runs": [
+            {
+              "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
+          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Aniplex/Divulgação",
+          "runs": [
+            {
+              "text": "Imagem: Aniplex/Divulgação"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:",
+          "runs": [
+            {
+              "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
+          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo."
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção do animê ficará a cargo de Takayuki Kikuchi, com produção dos estúdios A-1 Pictures e Psyde Kick Studio. Tsuyoshi Tobita será o diretor assistente, enquanto Yu Saito e Akane Takeda farão o design de personagens. A trilha sonora será composta por Makoto Miyazaki.",
+          "runs": [
+            {
+              "text": "A direção do animê ficará a cargo de "
+            },
+            {
+              "text": "Takayuki Kikuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com produção dos estúdios "
+            },
+            {
+              "text": "A-1 Pictures",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Psyde Kick Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". "
+            },
+            {
+              "text": "Tsuyoshi Tobita",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será o diretor assistente, enquanto "
+            },
+            {
+              "text": "Yu Saito",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Akane Takeda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " farão o design de personagens. A trilha sonora será composta por "
+            },
+            {
+              "text": "Makoto Miyazaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Novas informações e um vídeo promocional serão apresentados durante a Jump Festa deste ano, no próximo sábado, dia 19 de dezembro.",
+          "runs": [
+            {
+              "text": "Novas informações e um vídeo promocional serão apresentados durante a "
+            },
+            {
+              "text": "Jump Festa",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " deste ano, no próximo sábado, dia "
+            },
+            {
+              "text": "19 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda.",
+          "runs": [
+            {
+              "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma Shonen Jump+, da editora Shueisha. Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do MANGA Plus, em inglês ou espanhol.",
+          "runs": [
+            {
+              "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma "
+            },
+            {
+              "text": "Shonen Jump+",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": ", da editora "
+            },
+            {
+              "text": "Shueisha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do "
+            },
+            {
+              "text": "MANGA Plus",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", em inglês ou espanhol."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Anime News Network",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Anime News Network",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-14T23:28:55.000Z",
+      "updatedAt": "2026-12-14T23:31:41.000Z",
+      "expiresAt": "2026-12-21T23:28:55.000Z",
       "category": "Animes",
       "eventType": "SEASON",
       "facts": [],
@@ -3585,24 +5608,24 @@
       "sources": [
         {
           "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/15/digimon-novo-anime-e-anunciado-para-abril-de-2027",
-          "publishedAt": "2026-12-15T16:35:56.000Z",
-          "author": "Teke"
+          "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
+          "publishedAt": "2026-12-14T23:28:55.000Z",
+          "author": "Igor Lunei"
         }
       ],
       "sourceCount": 1,
       "readingMinutes": 2,
-      "wordCount": 403,
-      "qualityScore": 0.995,
+      "wordCount": 275,
+      "qualityScore": 0.917,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
         "sections": 0,
-        "blocks": 16,
+        "blocks": 13,
         "sourceCount": 1,
         "ingestMode": "wp-rest",
         "contentMode": "full",
-        "mediaCount": 1,
+        "mediaCount": 2,
         "embedCount": 0,
         "sourcePagesRead": 0
       }
