@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T02:38:23.288Z",
+  "generatedAt": "2026-12-18T08:51:23.056Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "degraded",
+  "feedStatus": "fresh",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,13 +17,11 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": false,
+      "ok": true,
       "enabled": true,
-      "count": 0,
-      "mode": "failed",
-      "errors": [
-        "This operation was aborted"
-      ]
+      "count": 33,
+      "mode": "wp-rest",
+      "errors": []
     },
     {
       "key": "ANMTV",
@@ -56,20 +54,1187 @@
     }
   ],
   "stats": {
-    "collected": 10,
-    "grouped": 2,
-    "published": 16,
-    "newStories": 2,
-    "fullArticles": 16,
+    "collected": 43,
+    "grouped": 13,
+    "published": 13,
+    "newStories": 13,
+    "fullArticles": 13,
     "previewArticles": 0,
-    "avgWords": 281,
-    "withHeroImage": 16,
-    "withOrderedMedia": 13,
+    "avgWords": 268,
+    "withHeroImage": 13,
+    "withOrderedMedia": 11,
     "skippedTranslation": 0,
-    "skippedQuality": 8,
-    "durationMs": 18026
+    "skippedQuality": 25,
+    "durationMs": 15128
   },
   "items": [
+    {
+      "id": "animenew-ff3549ae",
+      "slug": "the-wrong-way-to-use-healing-magic-ganha-trailer-da-2-temporada-animenew-ff3549ae",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "originalTitle": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "summary": "A segunda temporada de The Wrong Way to Use Healing Magic (The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield) recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes"
+      ],
+      "url": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+      "sourceUrl": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic-ganha-trailer-da-2a-temporada.webp",
+      "mediaQuery": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic.webp",
+          "alt": "The Wrong Way to Use Healing Magic",
+          "caption": "©くろかた／MFブックス／「治癒魔法の間違った使い方」S2製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/WBKhtUGbMec"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A segunda temporada de The Wrong Way to Use Healing Magic (The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield) recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027.",
+          "runs": [
+            {
+              "text": "A segunda temporada de "
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic: Recovery Team Running Through the Battlefield",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") recebeu seu primeiro trailer e uma nova imagem promocional. O anime também confirmou estreia para julho de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além das novidades, a produção revelou uma mudança importante no elenco de voz. Kikuko Inoue assumirá o papel de Rose, substituindo Atsuko Tanaka, que faleceu em agosto de 2024.",
+          "runs": [
+            {
+              "text": "Além das novidades, a produção revelou uma mudança importante no elenco de voz. "
+            },
+            {
+              "text": "Kikuko Inoue",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " assumirá o papel de Rose, substituindo "
+            },
+            {
+              "text": "Atsuko Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que faleceu em agosto de 2024."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=WBKhtUGbMec",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/WBKhtUGbMec"
+        },
+        {
+          "type": "paragraph",
+          "text": "A nova temporada contará novamente com integrantes da equipe anterior. Chiemi Kishi e Soji Nezu retornam ao design de personagens, ao lado de Kenji Tanabe.",
+          "runs": [
+            {
+              "text": "A nova temporada contará novamente com integrantes da equipe anterior. "
+            },
+            {
+              "text": "Chiemi Kishi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Soji Nezu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retornam ao design de personagens, ao lado de "
+            },
+            {
+              "text": "Kenji Tanabe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Wrong-Way-to-Use-Healing-Magic.webp",
+          "alt": "The Wrong Way to Use Healing Magic",
+          "caption": "©くろかた／MFブックス／「治癒魔法の間違った使い方」S2製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "Produção e história",
+          "runs": [
+            {
+              "text": "Produção e história"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção continua sob responsabilidade de Takahide Ogata, com animação dos estúdios Studio Add e Shinei Animation. Shōgo Yasukawa permanece responsável pelos roteiros, enquanto a trilha sonora fica novamente com Elements Garden.",
+          "runs": [
+            {
+              "text": "A direção continua sob responsabilidade de Takahide Ogata, com animação dos estúdios Studio Add e Shinei Animation. Shōgo Yasukawa permanece responsável pelos roteiros, enquanto a trilha sonora fica novamente com Elements Garden."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de The Wrong Way to Use Healing Magic",
+          "runs": [
+            {
+              "text": "História de The Wrong Way to Use Healing Magic"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A história acompanha Usato, um estudante transportado para outro mundo junto de dois colegas. Enquanto seus companheiros são convocados como heróis, ele descobre possuir uma rara habilidade de magia de cura e acaba recrutado por Rose para integrar um grupo de resgate.",
+          "runs": [
+            {
+              "text": "A história acompanha Usato, um estudante transportado para outro mundo junto de dois colegas. Enquanto seus companheiros são convocados como heróis, ele descobre possuir uma rara habilidade de magia de cura e acaba recrutado por Rose para integrar um grupo de resgate.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Contudo a primeira temporada estreou em janeiro de 2024. Assim como no lançamento anterior, a Crunchyroll confirmou a transmissão da continuação.",
+          "runs": [
+            {
+              "text": "Contudo a primeira temporada estreou em janeiro de 2024. Assim como no lançamento anterior, a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " confirmou a transmissão da continuação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://season1.chiyumahou-anime.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Wrong Way to Use Healing Magic ganha trailer da 2ª temporada",
+              "href": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T05:01:03.000Z",
+      "updatedAt": "2026-12-18T05:01:03.000Z",
+      "expiresAt": "2026-12-25T05:01:03.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/the-wrong-way-to-use-healing-magic-2-trailer",
+          "publishedAt": "2026-12-18T05:01:03.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 250,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-8b8ab8a6",
+      "slug": "monogatari-ganha-previa-de-novo-episodio-especial-animenew-8b8ab8a6",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Monogatari ganha prévia de novo episódio especial",
+      "originalTitle": "Monogatari ganha prévia de novo episódio especial",
+      "summary": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Monogatari Series Off & Monster Season",
+        "Shaft"
+      ],
+      "url": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+      "sourceUrl": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Monogatari-ganha-previa-de-novo-episodio-especial.webp",
+      "mediaQuery": "Monogatari ganha prévia de novo episódio especial",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/81NKxsWgdvM"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "MONOGATARI Series: OFF & MONSTER Season",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O segundo trailer foi apresentado pela Aniplex e traz uma prévia da música de abertura, intitulada “Honey Mastered”, interpretada por Eri Kitamura, que também retorna como a personagem Karen Araragi.",
+          "runs": [
+            {
+              "text": "O segundo trailer foi apresentado pela Aniplex e traz uma prévia da música de abertura, intitulada “Honey Mastered”, interpretada por "
+            },
+            {
+              "text": "Eri Kitamura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que também retorna como a personagem Karen Araragi."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=81NKxsWgdvM",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/81NKxsWgdvM"
+        },
+        {
+          "type": "paragraph",
+          "text": "O especial será exibido às 21h (horário do Japão) nos canais Tokyo MX, BS11, Gunma TV e Tochigi TV.",
+          "runs": [
+            {
+              "text": "O especial será exibido às 21h (horário do Japão) nos canais Tokyo MX, BS11, Gunma TV e Tochigi TV."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe de produção",
+          "runs": [
+            {
+              "text": "Equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção-chefe fica novamente nas mãos de Akiyuki Simbo, enquanto Midori Yoshizawa assume a direção do episódio no estúdio SHAFT. Fuyashi Tou retorna para supervisionar os roteiros ao lado de Simbo, e Akio Watanabe participa novamente como designer de personagens e diretor-chefe de animação.",
+          "runs": [
+            {
+              "text": "A direção-chefe fica novamente nas mãos de "
+            },
+            {
+              "text": "Akiyuki Simbo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", enquanto "
+            },
+            {
+              "text": "Midori Yoshizawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " assume a direção do episódio no estúdio "
+            },
+            {
+              "text": "SHAFT",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Fuyashi Tou retorna para supervisionar os roteiros ao lado de Simbo, e Akio Watanabe participa novamente como designer de personagens e diretor-chefe de animação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A música “Shelter”, interpretada por Mulasaki Ima, também faz parte do episódio.",
+          "runs": [
+            {
+              "text": "A música “Shelter”, interpretada por Mulasaki Ima, também faz parte do episódio.",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A série começou sua exibição em julho de 2024, inicialmente pelo serviço ABEMA no Japão. Já a Crunchyroll disponibilizou o anime internacionalmente durante seu lançamento original.",
+          "runs": [
+            {
+              "text": "A série começou sua exibição em julho de 2024, inicialmente pelo serviço ABEMA no Japão. Já a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": " disponibilizou o anime internacionalmente durante seu lançamento original."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.monogatari-series.com/oms/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Monogatari ganha prévia de novo episódio especial.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Monogatari ganha prévia de novo episódio especial",
+              "href": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:55:09.000Z",
+      "updatedAt": "2026-12-18T04:55:09.000Z",
+      "expiresAt": "2026-12-25T04:55:09.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
+          "publishedAt": "2026-12-18T04:55:09.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 1,
+      "wordCount": 202,
+      "qualityScore": 0.966,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-1891ea7c",
+      "slug": "the-greatest-magicmaster-ganha-trailer-e-estreia-em-2027-animenew-1891ea7c",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "originalTitle": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "summary": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Saikyō Mahōshi no Inton Keikaku",
+        "The Greatest Magicmaster's Retirement Plan"
+      ],
+      "url": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+      "sourceUrl": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmaster-ganha-trailer-e-estreia-em-2027.webp",
+      "mediaQuery": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmasters-Retirement-Plan.webp",
+          "alt": "The Greatest Magicmaster's Retirement Plan",
+          "caption": "©イズシロ・ホビージャパン／『最強魔法師の隠遁󠄀計画』製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/SDG9-cdTJGE"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "The Greatest Magicmaster’s Retirement Plan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Saikyō Mahōshi no Inton Keikaku",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "runs": [
+                {
+                  "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+                  "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade foi revelada no dia 16 de dezembro. A atriz Yūki Kuwahara dará voz a Alice Tilake, uma usuária rara de magia de luz e melhor amiga de Tesfia.",
+          "runs": [
+            {
+              "text": "A novidade foi revelada no dia 16 de dezembro. A atriz "
+            },
+            {
+              "text": "Yūki Kuwahara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dará voz a Alice Tilake, uma usuária rara de magia de luz e melhor amiga de Tesfia."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=SDG9-cdTJGE",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/SDG9-cdTJGE"
+        },
+        {
+          "type": "paragraph",
+          "text": "A série adapta a light novel escrita por Izushiro e ilustrada por Ruria Miyuki. A exibição acontecerá no bloco Agaru Anime, da CBC, TBS e outras 26 emissoras afiliadas.",
+          "runs": [
+            {
+              "text": "A série adapta a light novel escrita por "
+            },
+            {
+              "text": "Izushiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ilustrada por Ruria Miyuki. A exibição acontecerá no bloco Agaru Anime, da CBC, TBS e outras 26 emissoras afiliadas."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmasters-Retirement-Plan.webp",
+          "alt": "The Greatest Magicmaster's Retirement Plan",
+          "caption": "©イズシロ・ホビージャパン／『最強魔法師の隠遁󠄀計画』製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e produção",
+          "runs": [
+            {
+              "text": "Elenco e produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Sendo assim o elenco principal conta com Yūto Uemura como Alus Reigin, Yui Ogura como Loki Leevahl e Eri Yukimura como Tesfia Fable.",
+          "runs": [
+            {
+              "text": "Sendo assim o elenco principal conta com Yūto Uemura como Alus Reigin, Yui Ogura como Loki Leevahl e Eri Yukimura como Tesfia Fable."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A direção está nas mãos de Yūsuke Suzuki, no estúdio HOTLINE. Gigaemon Ichikawa cuida dos roteiros, enquanto Yūki Kitajima assina o design de personagens. Takatoshi Hamano atua como diretor de som.",
+          "runs": [
+            {
+              "text": "A direção está nas mãos de Yūsuke Suzuki, no estúdio HOTLINE. Gigaemon Ichikawa cuida dos roteiros, enquanto Yūki Kitajima assina o design de personagens. Takatoshi Hamano atua como diretor de som."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História e mangá prequel",
+          "runs": [
+            {
+              "text": "História e mangá prequel",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A trama acompanha Alus, um jovem prodígio que deseja abandonar o serviço militar após derrotar inúmeros Fiends. Entretanto, ele acaba ingressando em uma academia mágica para treinar novos sucessores, enquanto continua enfrentando criaturas secretamente.",
+          "runs": [
+            {
+              "text": "A trama acompanha Alus, um jovem prodígio que deseja abandonar o serviço militar após derrotar inúmeros Fiends. Entretanto, ele acaba ingressando em uma academia mágica para treinar novos sucessores, enquanto continua enfrentando criaturas secretamente.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim além do anime, a franquia ganhará um mangá prequel chamado Saikyō Mahōshi no Inton Keikaku Zero, previsto para este inverno no Japão.",
+          "runs": [
+            {
+              "text": "Por fim além do anime, a franquia ganhará um mangá prequel chamado "
+            },
+            {
+              "text": "Saikyō Mahōshi no Inton Keikaku Zero",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", previsto para este inverno no Japão."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://saikyo-mahoushi.com/news/261216_character-kv-3/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Greatest Magicmaster ganha trailer e estreia em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Greatest Magicmaster ganha trailer e estreia em 2027",
+              "href": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:49:37.000Z",
+      "updatedAt": "2026-12-18T04:49:37.000Z",
+      "expiresAt": "2026-12-25T04:49:37.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
+          "publishedAt": "2026-12-18T04:49:37.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.976,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 14,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-1d256b2a",
+      "slug": "code-geass-star-chaser-aspal-revela-trailer-e-elenco-completo-animenew-1d256b2a",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "originalTitle": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "summary": "O novo anime Code Geass: Star Chaser Aspal divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos cinemas japoneses, entre março e maio de 2027.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Code Geass: Star Chaser"
+      ],
+      "url": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+      "sourceUrl": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Code-Geass-Star-Chaser-Aspal-revela-trailer-e-elenco-completo.webp",
+      "mediaQuery": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/G9pJfW749sQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime Code Geass: Star Chaser Aspal divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos cinemas japoneses, entre março e maio de 2027.",
+          "runs": [
+            {
+              "text": "O novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Code Geass: Star Chaser Aspal",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um trailer inédito, novos integrantes do elenco. Sebdi assim temos as datas de exibição de suas quatro partes nos "
+            },
+            {
+              "text": "cinemas japoneses",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", entre março e maio de 2027."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Digimon Crest Azul revela trailer e estreia em abril",
+              "runs": [
+                {
+                  "text": "Digimon Crest Azul revela trailer e estreia em abril",
+                  "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027"
+                }
+              ]
+            },
+            {
+              "text": "Walking Home with You revela trailer e elenco principal",
+              "runs": [
+                {
+                  "text": "Walking Home with You revela trailer e elenco principal",
+                  "href": "https://animenew.com.br/walking-home-with-you-anime-trailer-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Bandai Namco Filmworks confirmou que a produção terá estreias mensais. A primeira parte chega em 5 de março, seguida pela segunda em 2 de abril, a terceira em 30 de abril e a quarta em 28 de maio.",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " confirmou que a produção terá estreias mensais. A primeira parte chega em 5 de março, seguida pela segunda em 2 de abril, a terceira em 30 de abril e a quarta em 28 de maio."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=G9pJfW749sQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/G9pJfW749sQ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre as novas vozes anunciadas estão Takuya Satō como Heraclius, Taito Ban como Nestor, Kenyū Horiuchi como Ilnarios, Yūya Uchida como Connon, Minami Tanaka como Hilda, Yui Tsukada como Skiar e Mamiko Noto como Embra.",
+          "runs": [
+            {
+              "text": "Entre as novas vozes anunciadas estão "
+            },
+            {
+              "text": "Takuya Satō",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Heraclius, "
+            },
+            {
+              "text": "Taito Ban",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Nestor, "
+            },
+            {
+              "text": "Kenyū Horiuchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Ilnarios, "
+            },
+            {
+              "text": "Yūya Uchida",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Connon, "
+            },
+            {
+              "text": "Minami Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Hilda, "
+            },
+            {
+              "text": "Yui Tsukada",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Skiar e "
+            },
+            {
+              "text": "Mamiko Noto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como Embra."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História e equipe de produção",
+          "runs": [
+            {
+              "text": "História e equipe de produção",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Ambientada no ano 606 do calendário Kōreki, a trama acompanha Aspal, um jovem escravizado que vive na cidade imperial de Neapolis, sob o domínio tirânico do imperador Fokasu. Sua vida muda após conhecer Zoe, uma mulher misteriosa que possui apenas a cabeça.",
+          "runs": [
+            {
+              "text": "Ambientada no ano 606 do calendário Kōreki, a trama acompanha Aspal, um jovem escravizado que vive na cidade imperial de Neapolis, sob o domínio tirânico do imperador Fokasu. Sua vida muda após conhecer Zoe, uma mulher misteriosa que possui apenas a cabeça.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ivan Shibata interpreta Aspal, enquanto Hibiku Yamamura dá voz a Zoe.",
+          "runs": [
+            {
+              "text": "Ivan Shibata interpreta Aspal, enquanto Hibiku Yamamura dá voz a Zoe."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kazuya Nomura dirige o projeto no estúdio Sunrise. Ademais Mado Nozaki cuida dos roteiros, Rolua desenvolve os personagens e Taro Iwashiro assina a trilha sonora.",
+          "runs": [
+            {
+              "text": "Kazuya Nomura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o projeto no estúdio "
+            },
+            {
+              "text": "Sunrise",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Ademais "
+            },
+            {
+              "text": "Mado Nozaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " cuida dos roteiros, Rolua desenvolve os personagens e Taro Iwashiro assina a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto também terá sessões antecipadas no Japão em janeiro e fevereiro de 2027, antes das exibições especiais abertas ao público.",
+          "runs": [
+            {
+              "text": "O projeto também terá sessões antecipadas no Japão em janeiro e fevereiro de 2027, antes das exibições especiais abertas ao público."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://geass.jp/aspal/character/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Code Geass: Star Chaser Aspal revela trailer e elenco completo.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Code Geass: Star Chaser Aspal revela trailer e elenco completo",
+              "href": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-18T04:41:00.000Z",
+      "updatedAt": "2026-12-18T04:41:00.000Z",
+      "expiresAt": "2026-12-25T04:41:00.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/code-geass-star-chaser-aspal-trailer-elenco",
+          "publishedAt": "2026-12-18T04:41:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 257,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-a4480967",
       "slug": "chainsaw-man-direitos-da-serie-podem-ter-sido-transferidos-jbox-a4480967",
@@ -1145,302 +2310,6 @@
         "facts": 0,
         "sections": 0,
         "blocks": 13,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-56f99b62",
-      "slug": "digimon-crest-azul-revela-trailer-e-estreia-em-abril-animenew-56f99b62",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Digimon Crest Azul revela trailer e estreia em abril",
-      "originalTitle": "Digimon Crest Azul revela trailer e estreia em abril",
-      "summary": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Digimon",
-        "Digimon Crest Azul",
-        "Toei Animation"
-      ],
-      "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
-      "sourceUrl": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp",
-      "mediaQuery": "Digimon Crest Azul revela trailer e estreia em abril",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
-          "alt": "Digimon Crest Azul",
-          "caption": "© 本郷あきよし・東映アニメーション"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027.",
-          "runs": [
-            {
-              "text": "O novo "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " da franquia "
-            },
-            {
-              "text": "Digimon",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ganhou título oficial, trailer, elenco principal e equipe de produção. Intitulada Digimon Crest Azul, a série estreia em 4 de abril de 2027."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-              "runs": [
-                {
-                  "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-                  "href": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco"
-                }
-              ]
-            },
-            {
-              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-              "runs": [
-                {
-                  "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-                  "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local).",
-          "runs": [
-            {
-              "text": "A novidade foi anunciada em 15 de dezembro, junto com a divulgação do visual principal e dos primeiros detalhes da história. A transmissão acontecerá pela Fuji TV e outros canais japoneses, às 9h (horário local)."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=LWJ9SWEHaZ4",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/LWJ9SWEHaZ4"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entre os integrantes do elenco estão Reiji Kawashima como Aochika Utsugi e Marina Inoue como Doppelmon, seu parceiro Digimon. Shion Wakayama interpreta Kasumi Shidare, enquanto Saori Hayami dá voz a Tobinemon.",
-          "runs": [
-            {
-              "text": "Entre os integrantes do elenco estão "
-            },
-            {
-              "text": "Reiji Kawashima",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " como "
-            },
-            {
-              "text": "Aochika Utsugi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e Marina Inoue como Doppelmon, seu parceiro Digimon. "
-            },
-            {
-              "text": "Shion Wakayama",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " interpreta "
-            },
-            {
-              "text": "Kasumi Shidare",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", enquanto "
-            },
-            {
-              "text": "Saori Hayami",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dá voz a "
-            },
-            {
-              "text": "Tobinemon",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul.webp",
-          "alt": "Digimon Crest Azul",
-          "caption": "© 本郷あきよし・東映アニメーション"
-        },
-        {
-          "type": "heading",
-          "text": "História se passa em uma academia",
-          "runs": [
-            {
-              "text": "História se passa em uma academia",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
-          "runs": [
-            {
-              "text": "A trama apresenta a Tsukuyomi Tamer Academy, uma escola de elite onde jovens treinam ao lado de seus parceiros Digimon. O protagonista Aochika Utsugi é transferido para o Knight Dorm, considerado o alojamento mais fraco da instituição.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
-          "runs": [
-            {
-              "text": "Ao lado dos colegas, ele pretende alcançar o título de First Stars, reservado aos melhores estudantes. Entretanto, o protagonista esconde um segredo relacionado a Doppelmon.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e Toei Animation.",
-          "runs": [
-            {
-              "text": "Toshinori Watanabe dirige a produção, enquanto Toshiaki Satō cuida dos roteiros. Aki Minamino assina o design dos personagens. Por fim a animação é produzida pela Fuji TV, Yomiko Advertising e "
-            },
-            {
-              "text": "Toei Animation",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://www.toei-anim.co.jp/tv/digimon_aonoakashi/news/index.php"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Digimon Crest Azul revela trailer e estreia em abril.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Digimon Crest Azul revela trailer e estreia em abril",
-              "href": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-17T21:09:54.000Z",
-      "updatedAt": "2026-12-17T21:09:54.000Z",
-      "expiresAt": "2026-12-24T21:09:54.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
-          "publishedAt": "2026-12-17T21:09:54.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 240,
-      "qualityScore": 0.972,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
         "sourceCount": 1,
         "ingestMode": "rss-full",
         "contentMode": "full",
@@ -2993,7 +3862,7 @@
       "sourceCount": 1,
       "readingMinutes": 1,
       "wordCount": 200,
-      "qualityScore": 0.962,
+      "qualityScore": 0.902,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -3824,1951 +4693,6 @@
         "ingestMode": "wp-rest",
         "contentMode": "full",
         "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-4ca50786",
-      "slug": "pokemon-jornadas-de-mestre-estreia-no-sbt-jbox-4ca50786",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "originalTitle": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "summary": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
-      "author": "Rafael Jiback",
-      "tags": [
-        "Anime",
-        "Streaming",
-        "animes no sbt",
-        "pokémon em streaming",
-        "POKEMON JORNADAS",
-        "Pokémon Jornadas de Mestre",
-        "Pokémon no SBT"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/pokemonjornadasdemestre-destacada.jpg",
-      "mediaQuery": "Pokémon: ‘Jornadas de Mestre’ estreia no +SBT",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
-          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O +SBT adicionou hoje (10) a 2ª temporada da série Pokémon Jornadas, chamada de Jornadas de Mestre. Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "+SBT",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " adicionou hoje (10) a 2ª temporada da série"
-            },
-            {
-              "text": " Pokémon Jornadas",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", chamada de "
-            },
-            {
-              "text": "Jornadas de Mestre",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ". Os 42 episódios estão disponíveis gratuitamente no catálogo dublados, assim como a temporada anterior."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por enquanto, a 3ª temporada, chamada de Jornadas Supremas, vai ao ar somente no SBT (o canal de TV), dentro do Sábado Animado. A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase ‘Jornadas’ ainda em janeiro deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda.",
-          "runs": [
-            {
-              "text": "Por enquanto, a 3ª temporada, chamada de "
-            },
-            {
-              "text": "Jornadas Supremas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", vai ao ar somente no SBT (o canal de TV), "
-            },
-            {
-              "text": "dentro do ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
-            },
-            {
-              "text": "Sábado Animado",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/11/27/pokemon-volta-a-tv-aberta-pelo-sbt-mas-com-episodio-aleatorio/"
-            },
-            {
-              "text": ". A estreia da série no bloco infantil foi a partir dessa fase, sem ter exibido as anteriores. O streaming do SBT anunciou a aquisição de toda a fase "
-            },
-            {
-              "text": "‘Jornadas’",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ainda em "
-            },
-            {
-              "text": "janeiro",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/01/05/sbt-kids-tera-pokemon-jornadas-em-sua-programacao/"
-            },
-            {
-              "text": " deste ano, mas lançou o animê apenas em novembro, tanto no canal linear SBT Kids, quanto no serviço sob demanda."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/maissbt-pokemonjornadasdemestre.jpg",
-          "alt": "imagem: tela de Pokémon Jornadas de Mestre no +SBT"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Reprodução/SBT",
-          "runs": [
-            {
-              "text": "Imagem: Reprodução/SBT"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "▶️ Clique aqui para acessar a página da série no +SBT",
-          "runs": [
-            {
-              "text": "▶️ Clique aqui para acessar a página da série no +SBT",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Pokémon Jornadas foi exibido no Japão com o título simples de Pocket Monsters (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar.",
-          "runs": [
-            {
-              "text": "Pokémon Jornadas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi exibido no Japão com o título simples de "
-            },
-            {
-              "text": "Pocket Monsters",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " (o mesmo da 1ª fase da série) de 2019 a 2022, trazendo uma nova jornada para Ash Ketchum e seu companheiro Pikachu, que agora contam também com a companhia do novato Goh. Enquanto Ash segue seu sonho de se tornar um Mestre Pokémon, Goh demonstra interesse especial pelo lendário Mew, almejando capturá-lo. A história dessa vez acompanha os protagonistas por todas as regiões conhecidas do universo da franquia até Galar."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "24ª temporada de todo o animê de Pokémon, a fase Jornadas de Mestre é marcada pelo retorno de vários personagens que marcaram a série, como Mewtwo, Iris, Dawn, Cynthia e o clássico rival Gary. A estreia no Brasil aconteceu em janeiro de 2022, pela Netflix, que foi a plataforma de streaming exclusiva de toda a saga ‘Jornadas’. Na época, foi chamada de Grandes Jornadas, título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo Prime Video, já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação).",
-          "runs": [
-            {
-              "text": "24ª temporada de todo o animê de Pokémon, a fase "
-            },
-            {
-              "text": "Jornadas de Mestre",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é marcada pelo retorno de vários personagens que marcaram a série, como"
-            },
-            {
-              "text": " Mewtwo",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2020/11/15/pokemon-jornadas-video-promocional-de-episodio-com-mewtwo-e-postado/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Iris",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/04/06/pokemon-iris-faz-aparicao-em-jornadas-em-maio/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Dawn, Cynthia",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/11/05/jornadas-pokemon-episodio-especial-com-dawn-e-cynthia-ganha-trailer/"
-            },
-            {
-              "text": " e o "
-            },
-            {
-              "text": "clássico rival Gary",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2021/01/09/pokemon-conta-oficial-da-indicio-de-retorno-de-gary-e-iris-em-jornadas/"
-            },
-            {
-              "text": ". A estreia no Brasil aconteceu em "
-            },
-            {
-              "text": "janeiro de 2022",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2022/01/28/grandes-jornadas-pokemon-estreia-dublado-na-netflix/"
-            },
-            {
-              "text": ", pela "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que foi a plataforma de streaming exclusiva de toda a saga"
-            },
-            {
-              "text": " ‘Jornadas’",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". Na época, foi chamada de "
-            },
-            {
-              "text": "Grandes Jornadas",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", título alterado pouco depois. No começo deste ano, chegou a ganhar exibição também pelo "
-            },
-            {
-              "text": "Prime Video",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", já estando fora de catálogo (provavelmente foi o que atrasou o lançamento do SBT, mas aqui é só especulação)."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=dihcy9kIdkQ",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/dihcy9kIdkQ"
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fontes: +SBT",
-          "runs": [
-            {
-              "text": "Fontes",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "+SBT",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://mais.sbt.com.br/serie/bd76dfae-0ab6-4aa5-ae35-783d7969d67d"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T23:16:56.000Z",
-      "updatedAt": "2026-12-10T23:18:03.000Z",
-      "expiresAt": "2026-12-17T23:16:56.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/10/pokemon-jornadas-de-mestre-estreia-no-sbt",
-          "publishedAt": "2026-12-10T23:16:56.000Z",
-          "author": "Rafael Jiback"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 320,
-      "qualityScore": 0.919,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-8a58f8cc",
-      "slug": "detective-conan-ganha-especial-interativo-no-japao-jbox-8a58f8cc",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘Detective Conan’ ganha especial interativo no Japão",
-      "originalTitle": "‘Detective Conan’ ganha especial interativo no Japão",
-      "summary": "Seguindo a comemoração dos 30 anos de criação da obra, o animê de Detective Conan ganhará uma ação inédita na TV japonesa a partir do próximo dia 12. Espectadores poderão enviar suas deduções do novo caso da série, tentando adivinhar quem é o culpado da vez.",
-      "author": "Rafael Jiback",
-      "tags": [
-        "Anime",
-        "30 anos detective conan",
-        "Detective Conan",
-        "especial detective conan"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/10/detective-conan-ganha-especial-interativo-no-japao",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/10/detective-conan-ganha-especial-interativo-no-japao",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/detectiveconan-especial30anos-destacada.jpg",
-      "mediaQuery": "‘Detective Conan’ ganha especial interativo no Japão",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/detective-conan-especialinterativo2026.jpg",
-          "alt": "imagem: ilustração do especial interativo do Detective Conan, com o personagem de azul à direita com uma grande sombra projetada no chão, fundo branco e grande interrogação no centro",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Seguindo a comemoração dos 30 anos de criação da obra, o animê de Detective Conan ganhará uma ação inédita na TV japonesa a partir do próximo dia 12. Espectadores poderão enviar suas deduções do novo caso da série, tentando adivinhar quem é o culpado da vez.",
-          "runs": [
-            {
-              "text": "Seguindo a comemoração dos 30 anos de criação da obra, o animê de "
-            },
-            {
-              "text": "Detective Conan",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ganhará uma ação inédita na TV japonesa a partir do próximo dia 12. Espectadores poderão enviar suas deduções do novo caso da série, tentando adivinhar quem é o culpado da vez."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Funciona assim: o episódio que vai ao ar no dia 12 e o que vai passar no dia 19 terão pistas a serem percebidas pelo público. Depois que acabar a transmissão do 2º episódio, espectadores poderão enviar quem eles acham que é o criminoso através de um site especial, com o final sendo revelado no 3º episódio, que vai passar dia 26 de dezembro na Yomiuri TV e na Nippon TV. Depois do capítulo final, uma IA do Conan “avaliará” as opiniões enviadas e distribuirá uma pontuação final.",
-          "runs": [
-            {
-              "text": "Funciona assim: o episódio que vai ao ar no dia 12 e o que vai passar no dia 19 terão pistas a serem percebidas pelo público. Depois que acabar a transmissão do 2º episódio, espectadores poderão enviar quem eles acham que é o criminoso através de um site especial, com o final sendo revelado no 3º episódio, que vai passar dia "
-            },
-            {
-              "text": "26 de dezembro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na Yomiuri TV e na Nippon TV. Depois do capítulo final, "
-            },
-            {
-              "text": "uma IA do Conan",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " “avaliará” as opiniões enviadas e distribuirá uma pontuação final."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na trama da vez, que leva o título de O Assassinato na Ilha 31 (em tradução livre), o detetive Kogoro recebe o chamado de um advogado e consultor jurídico de uma empresa chamada Grupo Sadakane. A intenção seria investigar uma ilha que esconderia barras de ouro, mas antes de partir, Kogoro precisa atender ao inspetor Megure, e assim Conan e Ran são encarregados de ir para o local.",
-          "runs": [
-            {
-              "text": "Na trama da vez, que leva o título de "
-            },
-            {
-              "text": "O Assassinato na Ilha 31",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "(em tradução livre), o detetive Kogoro recebe o chamado de um advogado e consultor jurídico de uma empresa chamada Grupo Sadakane. A intenção seria investigar uma ilha que esconderia barras de ouro, mas antes de partir, Kogoro precisa atender ao inspetor Megure, e assim Conan e Ran são encarregados de ir para o local."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/detective-conan-especialinterativo2026.jpg",
-          "alt": "imagem: ilustração do especial interativo do Detective Conan, com o personagem de azul à direita com uma grande sombra projetada no chão, fundo branco e grande interrogação no centro"
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem de divulgação do especial. | Reprodução/TMS",
-          "runs": [
-            {
-              "text": "Imagem de divulgação do especial. | Reprodução/TMS"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O diretor da série, Yasuichiro Yamamoto, explicou que essa ideia matuta na cabeça dele há cerca de 20 anos, quando ele assistiu ao dorama de detetive Anrakuisu Tantei (da TV Asahi). O programa funcionava de forma semelhante, estimulando o público a participar da resolução do mistério. Enquanto eram definidos os especiais de 30 anos de Detective Conan, ele insistiu pra que esse projeto fizesse parte, conseguindo inseri-lo ao fim das comemorações.",
-          "runs": [
-            {
-              "text": "O diretor da série, "
-            },
-            {
-              "text": "Yasuichiro Yamamoto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", explicou que essa ideia matuta na cabeça dele há cerca de 20 anos, quando ele assistiu ao dorama de detetive "
-            },
-            {
-              "text": "Anrakuisu Tantei",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " (da TV Asahi). O programa funcionava de forma semelhante, estimulando o público a participar da resolução do mistério. Enquanto eram definidos os especiais de 30 anos de "
-            },
-            {
-              "text": "Detective Conan",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", ele insistiu pra que esse projeto fizesse parte, conseguindo inseri-lo ao fim das comemorações."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Só que agora o medo dele é que o caso esteja realmente difícil:",
-          "runs": [
-            {
-              "text": "Só que agora o medo dele é que o caso esteja realmente difícil:"
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "“Quando começamos a desenvolver a ideia, definimos como objetivo não ter nenhum participante que acertasse a resposta. Por isso, estou preocupado se conseguimos fazer isso funcionar bem” — disse aos risos nervosos.",
-          "runs": [
-            {
-              "text": "“Quando começamos a desenvolver a ideia, definimos como objetivo não ter nenhum participante que acertasse a resposta. Por isso, estou preocupado se conseguimos fazer isso funcionar bem” — disse aos risos nervosos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Takahiro Okura, responsável pelo roteiro, também deu suas palavras apreensivas (segue em tradução livre):",
-          "runs": [
-            {
-              "text": "Takahiro Okura",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", responsável pelo roteiro, também deu suas palavras apreensivas (segue em tradução livre):"
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "“Na verdade, nunca havia feito uma história em que o público tivesse que descobrir quem era o culpado, nem mesmo em meus romances. E ainda por cima seriam três episódios consecutivos, com o objetivo de não haver nenhum acertador!? Minha preocupação era não perder aquilo que faz de Detetive Conan o que ele é. Mesmo conduzindo a trama em torno da descoberta do culpado, procurei não prejudicar o charme e a atmosfera de Conan. O resultado foi uma versão própria desse formato de ‘descubra quem é o culpado’. Mas como será que tudo vai terminar? Confio que, no fim, o diretor Yamamoto dará um jeito em tudo.”",
-          "runs": [
-            {
-              "text": "“Na verdade, nunca havia feito uma história em que o público tivesse que descobrir quem era o culpado, nem mesmo em meus romances. E ainda por cima seriam três episódios consecutivos, com o objetivo de não haver nenhum acertador!? Minha preocupação era não perder aquilo que faz de "
-            },
-            {
-              "text": "Detetive Conan",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " o que ele é. Mesmo conduzindo a trama em torno da descoberta do culpado, procurei não prejudicar o charme e a atmosfera de Conan. O resultado foi uma versão própria desse formato de ‘descubra quem é o culpado’. Mas como será que tudo vai terminar? Confio que, no fim, o diretor Yamamoto dará um jeito em tudo.”"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Neste ano comemorativo, Detective Conan fez várias colaborações inéditas. Uma delas chegou parcialmente por aqui, com a parceria com a série Star Detective Precure!.",
-          "runs": [
-            {
-              "text": "Neste ano comemorativo, "
-            },
-            {
-              "text": "Detective Conan",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " fez várias colaborações inéditas. Uma delas chegou parcialmente por aqui, com a "
-            },
-            {
-              "text": "parceria com a série ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/05/27/detective-conan-e-star-detective-precure-farao-crossover-entre-maio-e-junho/"
-            },
-            {
-              "text": "Star Detective Precure!",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/05/27/detective-conan-e-star-detective-precure-farao-crossover-entre-maio-e-junho/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Episódios antigos da série podem ser assistidos com legendas na Netflix e na Crunchyroll, mas os recentes você precisa ir ao Japão assistir ou procurar “meios alternativos”.",
-          "runs": [
-            {
-              "text": "Episódios antigos da série podem ser assistidos com legendas na"
-            },
-            {
-              "text": " Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e na "
-            },
-            {
-              "text": "Crunchyroll",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", mas os recentes você precisa ir ao Japão assistir ou procurar “meios alternativos”."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Oricon",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Oricon",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.oricon.co.jp/news/2495857/photo/1/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T19:11:25.000Z",
-      "updatedAt": "2026-12-10T19:55:23.000Z",
-      "expiresAt": "2026-12-17T19:11:25.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/10/detective-conan-ganha-especial-interativo-no-japao",
-          "publishedAt": "2026-12-10T19:11:25.000Z",
-          "author": "Rafael Jiback"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 516,
-      "qualityScore": 0.946,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 15,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-215dfeca",
-      "slug": "ghost-of-tsushima-legends-ganha-trailer-e-novo-dublador-animenew-215dfeca",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-      "originalTitle": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-      "summary": "A nova animação Ghost of Tsushima: Legends divulgou seu primeiro trailer de apresentação e anunciou Kappei Yamaguchi como novo integrante do elenco. Portanto a estreia da produção está prevista para 2028.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Ghost of Tsushima",
-        "Kamikaze Douga"
-      ],
-      "url": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco",
-      "sourceUrl": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ghost-of-Tsushima-Legends-ganha-trailer-e-novo-dublador.webp",
-      "mediaQuery": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ghost-of-Tsushima-Legends.webp",
-          "alt": "Ghost of Tsushima Legends",
-          "caption": "©GoTLAC / SIE"
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/89kQ5xHDfhM"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A nova animação Ghost of Tsushima: Legends divulgou seu primeiro trailer de apresentação e anunciou Kappei Yamaguchi como novo integrante do elenco. Portanto a estreia da produção está prevista para 2028.",
-          "runs": [
-            {
-              "text": "A nova animação "
-            },
-            {
-              "text": "Ghost of Tsushima: Legends",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " divulgou seu primeiro trailer de apresentação e anunciou Kappei Yamaguchi como novo integrante do elenco. Portanto a estreia da produção está prevista para 2028."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-              "runs": [
-                {
-                  "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-                  "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco"
-                }
-              ]
-            },
-            {
-              "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-              "runs": [
-                {
-                  "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-                  "href": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O anúncio aconteceu no dia 8 de dezembro, junto à divulgação de um vídeo promocional. A série será lançada exclusivamente pela Crunchyroll, que inicialmente previa a estreia para 2027, antes do adiamento.",
-          "runs": [
-            {
-              "text": "O anúncio aconteceu no dia 8 de dezembro, junto à divulgação de um vídeo promocional. A série será lançada exclusivamente pela "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": ", que inicialmente previa a estreia para 2027, antes do adiamento."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=89kQ5xHDfhM",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/89kQ5xHDfhM"
-        },
-        {
-          "type": "paragraph",
-          "text": "Entre os nomes já confirmados estão Mayumi Sako e Shinya Fukumatsu. Sendo assim a direção ficará nas mãos de Takanobu Mizuno, conhecido pelo curta The Duel, de Star Wars: Visions, com produção do estúdio Kamikaze Douga.",
-          "runs": [
-            {
-              "text": "Entre os nomes já confirmados estão "
-            },
-            {
-              "text": "Mayumi Sako",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Shinya Fukumatsu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Sendo assim a direção ficará nas mãos de "
-            },
-            {
-              "text": "Takanobu Mizuno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", conhecido pelo curta "
-            },
-            {
-              "text": "The Duel",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", de "
-            },
-            {
-              "text": "Star Wars: Visions",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com produção do estúdio "
-            },
-            {
-              "text": "Kamikaze Douga",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ghost-of-Tsushima-Legends.webp",
-          "alt": "Ghost of Tsushima Legends",
-          "caption": "©GoTLAC / SIE"
-        },
-        {
-          "type": "heading",
-          "text": "História de Ghost of Tsushima: Legends",
-          "runs": [
-            {
-              "text": "História de "
-            },
-            {
-              "text": "Ghost of Tsushima: Legends",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A história adapta o modo multiplayer Legends, lançado originalmente em 2020 como conteúdo adicional de Ghost of Tsushima. Contudo diferentemente da campanha principal, que aborda a invasão mongol à ilha de Tsushima em 1274, Legends explora elementos do folclore e da mitologia japonesa.",
-          "runs": [
-            {
-              "text": "A história adapta o modo multiplayer Legends, lançado originalmente em 2020 como conteúdo adicional de "
-            },
-            {
-              "text": "Ghost of Tsushima",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Contudo diferentemente da campanha principal, que aborda a invasão mongol à ilha de Tsushima em 1274, Legends explora elementos do folclore e da mitologia japonesa."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Equipe de produção",
-          "runs": [
-            {
-              "text": "Equipe de produção",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Satoshi Maejima e Gen Urobuchi escreve o roteiro, enquanto Takashi Okazaki cuidará do design de personagens. Por fim a trilha sonora terá composição de Keiji Inai, com Yoshikazu Iwanami na direção de som.",
-          "runs": [
-            {
-              "text": "Satoshi Maejima",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Gen Urobuchi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " escreve o roteiro, enquanto "
-            },
-            {
-              "text": "Takashi Okazaki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " cuidará do design de personagens. Por fim a trilha sonora terá composição de "
-            },
-            {
-              "text": "Keiji Inai",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com "
-            },
-            {
-              "text": "Yoshikazu Iwanami",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " na direção de som."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: ANN",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "ANN",
-              "href": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Ghost of Tsushima: Legends ganha trailer e novo dublador.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-              "href": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T00:43:46.000Z",
-      "updatedAt": "2026-12-10T00:43:46.000Z",
-      "expiresAt": "2026-12-17T00:43:46.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco",
-          "publishedAt": "2026-12-10T00:43:46.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 229,
-      "qualityScore": 0.91,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 12,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-e3f01916",
-      "slug": "are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco-animenew-e3f01916",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-      "originalTitle": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-      "summary": "O anime Are You a Landmine, Chihara-san? (Jirai nandesu ka? Chihara-san) divulgou nesta quarta-feira (9) um novo trailer, integrantes adicionais do elenco e detalhes das músicas-tema. A estreia está marcada para 7 de janeiro de 2027.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Are You a Landmine Chihara-san?",
-        "Jirai nandesu ka? Chihara-san"
-      ],
-      "url": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco",
-      "sourceUrl": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Are-You-a-Landmine-Chihara-san-revela-novo-trailer-e-elenco.webp",
-      "mediaQuery": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/7E3wnk_UAy0"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O anime Are You a Landmine, Chihara-san? (Jirai nandesu ka? Chihara-san) divulgou nesta quarta-feira (9) um novo trailer, integrantes adicionais do elenco e detalhes das músicas-tema. A estreia está marcada para 7 de janeiro de 2027.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "Are You a Landmine, Chihara-san?",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Jirai nandesu ka? Chihara-san",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ") divulgou nesta quarta-feira (9) um novo trailer, integrantes adicionais do elenco e detalhes das músicas-tema. A estreia está marcada para 7 de janeiro de 2027."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-              "runs": [
-                {
-                  "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-                  "href": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer"
-                }
-              ]
-            },
-            {
-              "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-              "runs": [
-                {
-                  "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-                  "href": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=7E3wnk_UAy0",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/7E3wnk_UAy0"
-        },
-        {
-          "type": "paragraph",
-          "text": "O vídeo promocional apresenta trechos da abertura “Aimai Mine”, interpretada por Mai Chihara, personagem dublada por Sayumi Suzushiro. Já o encerramento, intitulado “Mikansei no Heart”, ficará por conta do cantor Sou.",
-          "runs": [
-            {
-              "text": "O vídeo promocional apresenta trechos da abertura “Aimai Mine”, interpretada por "
-            },
-            {
-              "text": "Mai Chihara",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", personagem dublada por "
-            },
-            {
-              "text": "Sayumi Suzushiro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Já o encerramento, intitulado “Mikansei no Heart”, ficará por conta do cantor "
-            },
-            {
-              "text": "Sou",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Novos nomes no elenco",
-          "runs": [
-            {
-              "text": "Novos nomes no elenco",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Yasuaki Fujii dirige o anime no estúdio Synergy SP, com roteiros supervisionados por Keiichiro Ochi e designs de personagens de Majiro.",
-          "runs": [
-            {
-              "text": "Yasuaki Fujii",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dirige o anime no estúdio "
-            },
-            {
-              "text": "Synergy SP",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com roteiros supervisionados por "
-            },
-            {
-              "text": "Keiichiro Ochi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e designs de personagens de "
-            },
-            {
-              "text": "Majiro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Are You a Landmine, Chihara-san?",
-          "runs": [
-            {
-              "text": "História de Are You a Landmine, Chihara-san?"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A história acompanha Kuroki, um estudante do ensino médio que passa a sentar ao lado de Mai Chihara, uma garota conhecida por sua aparência gótica e personalidade considerada problemática. Entretanto, ele descobre que ela é muito mais gentil do que os rumores sugerem.",
-          "runs": [
-            {
-              "text": "A história acompanha Kuroki, um estudante do ensino médio que passa a sentar ao lado de Mai Chihara, uma garota conhecida por sua aparência gótica e personalidade considerada problemática. Entretanto, ele descobre que ela é muito mais gentil do que os rumores sugerem.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por fim a série estreia no bloco Super Animeism Turbo, nas emissoras MBS, TBS e outras 26 afiliadas.",
-          "runs": [
-            {
-              "text": "Por fim a série estreia no bloco "
-            },
-            {
-              "text": "Super Animeism Turbo",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", nas emissoras MBS, TBS e outras 26 afiliadas."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://chiharasan-anime.com/news/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Are You a Landmine, Chihara-san? revela novo trailer e elenco.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Are You a Landmine, Chihara-san? revela novo trailer e elenco",
-              "href": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T00:36:28.000Z",
-      "updatedAt": "2026-12-10T00:36:28.000Z",
-      "expiresAt": "2026-12-17T00:36:28.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/are-you-a-landmine-chihara-san-revela-novo-trailer-e-elenco",
-          "publishedAt": "2026-12-10T00:36:28.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 203,
-      "qualityScore": 0.906,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-7bc70116",
-      "slug": "manga-four-knights-of-the-apocalypse-entra-em-arco-final-animenew-7bc70116",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Mangá Four Knights of the Apocalypse entra em arco final",
-      "originalTitle": "Mangá Four Knights of the Apocalypse entra em arco final",
-      "summary": "O mangá The Seven Deadly Sins: Four Knights of the Apocalypse (Mokushiroku no Yon-kishi), sequência de Nanatsu no Taizai, começará seu arco final em 23 de dezembro, conforme anunciado pela Weekly Shonen Magazine.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Mangás",
-        "Notícias",
-        "Four Knights of the Apocalypse",
-        "Mokushiroku no Yon-kishi"
-      ],
-      "url": "https://animenew.com.br/four-knights-of-the-apocalypse-arco-final",
-      "sourceUrl": "https://animenew.com.br/four-knights-of-the-apocalypse-arco-final",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Manga-Four-Knights-of-the-Apocalypse-entra-em-arco-final.webp",
-      "mediaQuery": "Mangá Four Knights of the Apocalypse entra em arco final",
-      "mediaType": "manga",
-      "mediaGallery": [],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O mangá The Seven Deadly Sins: Four Knights of the Apocalypse (Mokushiroku no Yon-kishi), sequência de Nanatsu no Taizai, começará seu arco final em 23 de dezembro, conforme anunciado pela Weekly Shonen Magazine.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "The Seven Deadly Sins: Four Knights of the Apocalypse",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Mokushiroku no Yon-kishi",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), sequência de "
-            },
-            {
-              "text": "Nanatsu no Taizai",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", começará seu arco final em 23 de dezembro, conforme anunciado pela "
-            },
-            {
-              "text": "Weekly Shonen Magazine",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "The Sorcery Emperor’s Aide ganhará mangá",
-              "runs": [
-                {
-                  "text": "The Sorcery Emperor’s Aide ganhará mangá",
-                  "href": "https://animenew.com.br/the-sorcery-emperors-aide-manga"
-                }
-              ]
-            },
-            {
-              "text": "Mangá Märchen Crown será encerrado em novembro",
-              "runs": [
-                {
-                  "text": "Mangá Märchen Crown será encerrado em novembro",
-                  "href": "https://animenew.com.br/marchen-crown-manga-chega-ao-fim"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A confirmação aconteceu na edição 2/3 da revista, que também antecipou a chegada da batalha decisiva da história. Sendo assim o próximo capítulo contará ainda com uma página colorida especial.",
-          "runs": [
-            {
-              "text": "A confirmação aconteceu na edição 2/3 da revista, que também antecipou a chegada da batalha decisiva da história. Sendo assim o próximo capítulo contará ainda com uma página colorida especial."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Percival",
-          "runs": [
-            {
-              "text": "História de Percival"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Escrito e ilustrado por Nakaba Suzuki, o mangá acompanha Percival, um jovem que vive tranquilamente com seu avô em uma região isolada acima das nuvens. Sua vida muda quando um invasor aparece e destrói tudo o que ele conhecia. A partir desse acontecimento, Percival parte em uma jornada para descobrir a verdade sobre seu destino, que está diretamente ligado ao fim do mundo.",
-          "runs": [
-            {
-              "text": "Escrito e ilustrado por ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "Nakaba Suzuki",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", o mangá acompanha Percival, um jovem que vive tranquilamente com seu avô em uma região isolada acima das nuvens. Sua vida muda quando um invasor aparece e destrói tudo o que ele conhecia.",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "A partir desse acontecimento, Percival parte em uma jornada para descobrir a verdade sobre seu destino, que está diretamente ligado ao fim do mundo.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Publicação e anime",
-          "runs": [
-            {
-              "text": "Publicação e anime",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A obra ganhou início em janeiro de 2021 na Weekly Shonen Magazine, onde sua primeira parte encerrou em novembro de 2023. A adaptação em anime estreou em outubro de 2023, enquanto a segunda temporada chegou em outubro de 2024.",
-          "runs": [
-            {
-              "text": "A obra ganhou início em janeiro de 2021 na "
-            },
-            {
-              "text": "Weekly Shonen Magazine",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", onde sua primeira parte encerrou em novembro de 2023. A adaptação em "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " estreou em outubro de 2023, enquanto a segunda temporada chegou em outubro de 2024."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por fim no Brasil e em outros mercados, a série está disponível na Netflix.",
-          "runs": [
-            {
-              "text": "Por fim no Brasil e em outros mercados, a série está disponível na "
-            },
-            {
-              "text": "Netflix",
-              "href": "https://animenew.com.br/tag/netflix/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: ANN",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "ANN",
-              "href": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Mangá Four Knights of the Apocalypse entra em arco final.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Mangá Four Knights of the Apocalypse entra em arco final",
-              "href": "https://animenew.com.br/four-knights-of-the-apocalypse-arco-final/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T00:30:08.000Z",
-      "updatedAt": "2026-12-10T00:30:08.000Z",
-      "expiresAt": "2026-12-17T00:30:08.000Z",
-      "category": "Mangás & novels",
-      "eventType": "MANGA",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/four-knights-of-the-apocalypse-arco-final",
-          "publishedAt": "2026-12-10T00:30:08.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 222,
-      "qualityScore": 0.907,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 10,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-a4cb27d9",
-      "slug": "p-a-works-anima-video-da-crunchyroll-para-voos-da-delta-animenew-a4cb27d9",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-      "originalTitle": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-      "summary": "A Crunchyroll anunciou um vídeo original animado pelo estúdio P.A. Works para os voos da Delta Air Lines. A produção apresenta a personagem Hime e seus amigos.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Notícias",
-        "Otaku",
-        "Crunchyroll",
-        "P.A. Works"
-      ],
-      "url": "https://animenew.com.br/p-a-works-anima-video-da-crunchyroll-para-voos-da-delta",
-      "sourceUrl": "https://animenew.com.br/p-a-works-anima-video-da-crunchyroll-para-voos-da-delta",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/P.A.-Works-anima-video-da-Crunchyroll-para-voos-da-Delta.webp",
-      "mediaQuery": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/G41rmzbXgAAdHW9.webp",
-          "alt": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-          "caption": "Mic Maeda. Produce/ PM: Creative Plus, Inc."
-        }
-      ],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/buX8JXWUbS4"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "A Crunchyroll anunciou um vídeo original animado pelo estúdio P.A. Works para os voos da Delta Air Lines. A produção apresenta a personagem Hime e seus amigos.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Crunchyroll",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " anunciou um vídeo original animado pelo estúdio "
-            },
-            {
-              "text": "P.A. Works",
-              "href": "https://animenew.com.br/tag/p-a-works/"
-            },
-            {
-              "text": " para os voos da Delta Air Lines. A produção apresenta a personagem Hime e seus amigos."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-              "runs": [
-                {
-                  "text": "Shangri-La Frontier 3 revela músicas de abertura e encerramento",
-                  "href": "https://animenew.com.br/shangri-la-frontier-3-musicas-tema-trailer"
-                }
-              ]
-            },
-            {
-              "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-              "runs": [
-                {
-                  "text": "Spirit Circle revela novos dubladores e estreia em dezembro",
-                  "href": "https://animenew.com.br/spirit-circle-anime-revela-elenco-e-estreia"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O material começou a ser disponibilizado nesta terça-feira, 8 de dezembro, e tem como objetivo orientar os passageiros sobre como acessar o Wi-Fi durante os voos. Sendo assim a animação utiliza personagens da Crunchyroll para apresentar as instruções de maneira visual.",
-          "runs": [
-            {
-              "text": "O material começou a ser disponibilizado nesta terça-feira, 8 de dezembro, e tem como objetivo orientar os passageiros sobre como acessar o Wi-Fi durante os voos. Sendo assim a animação utiliza personagens da Crunchyroll para apresentar as instruções de maneira visual."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=buX8JXWUbS4",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/buX8JXWUbS4"
-        },
-        {
-          "type": "heading",
-          "text": "Crunchyroll amplia parceria com a Delta",
-          "runs": [
-            {
-              "text": "Crunchyroll amplia parceria com a Delta",
-              "marks": [
-                "strong"
-              ]
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A parceria entre as empresas começou em novembro de 2025, quando a Crunchyroll passou a oferecer uma seleção de animes nas telas individuais dos assentos da companhia aérea.",
-          "runs": [
-            {
-              "text": "A parceria entre as empresas começou em novembro de 2025, quando a Crunchyroll passou a oferecer uma seleção de animes nas telas individuais dos assentos da companhia aérea."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/G41rmzbXgAAdHW9.webp",
-          "alt": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-          "caption": "Mic Maeda. Produce/ PM: Creative Plus, Inc."
-        },
-        {
-          "type": "paragraph",
-          "text": "O catálogo reúne mais de 50 mil episódios de aproximadamente 2 mil títulos, incluindo Black Clover, Solo Leveling, Frieren: Beyond Journey’s End, Dragon Ball Z e The Apothecary Diaries.",
-          "runs": [
-            {
-              "text": "O catálogo reúne mais de 50 mil episódios de aproximadamente 2 mil títulos, incluindo "
-            },
-            {
-              "text": "Black Clover",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Solo Leveling",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Frieren: Beyond Journey’s End",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Dragon Ball Z",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "The Apothecary Diaries",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Além disso, desde dezembro de 2026, integrantes do programa Delta SkyMiles podem resgatar um período de teste do Crunchyroll Premium. Contudo também é possível acessar uma avaliação gratuita de 24 horas pelo Delta Sync Wi-Fi, durante ou após o voo.",
-          "runs": [
-            {
-              "text": "Além disso, desde dezembro de 2026, integrantes do programa Delta SkyMiles podem resgatar um período de teste do Crunchyroll Premium. Contudo também é possível acessar uma avaliação gratuita de 24 horas pelo Delta Sync Wi-Fi, durante ou após o voo."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Por fim o serviço está disponível em mais de 940 aeronaves da companhia.",
-          "runs": [
-            {
-              "text": "Por fim o serviço está disponível em mais de 940 aeronaves da companhia."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em P.A. Works anima vídeo da Crunchyroll para voos da Delta.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
-              "href": "https://animenew.com.br/p-a-works-anima-video-da-crunchyroll-para-voos-da-delta/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-10T00:19:29.000Z",
-      "updatedAt": "2026-12-10T00:19:29.000Z",
-      "expiresAt": "2026-12-17T00:19:29.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/p-a-works-anima-video-da-crunchyroll-para-voos-da-delta",
-          "publishedAt": "2026-12-10T00:19:29.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 231,
-      "qualityScore": 0.909,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
         "embedCount": 1,
         "sourcePagesRead": 0
       }
