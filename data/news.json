@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:15:17.972Z",
+  "generatedAt": "2026-12-21T23:36:37.831Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,406 @@
   ],
   "stats": {
     "collected": 42,
-    "grouped": 22,
-    "published": 22,
-    "newStories": 22,
-    "fullArticles": 22,
+    "grouped": 21,
+    "published": 21,
+    "newStories": 21,
+    "fullArticles": 21,
     "previewArticles": 0,
-    "avgWords": 312,
-    "withHeroImage": 22,
+    "avgWords": 316,
+    "withHeroImage": 18,
     "withOrderedMedia": 19,
     "skippedTranslation": 0,
-    "skippedQuality": 16,
-    "durationMs": 11028
+    "skippedQuality": 18,
+    "durationMs": 11970
   },
   "items": [
+    {
+      "id": "animenew-5f77df20",
+      "slug": "magic-knight-rayearth-revela-novo-trailer-da-parte-2-animenew-5f77df20",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Magic Knight Rayearth revela novo trailer da parte 2",
+      "originalTitle": "Magic Knight Rayearth revela novo trailer da parte 2",
+      "summary": "O anime Magic Knight Rayearth divulgou um novo trailer para sua segunda parte, acompanhado de visual atualizado, integrantes do elenco e novas músicas-tema. A prévia também apresenta trechos das canções de abertura e encerramento.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Magic Knight Rayearth"
+      ],
+      "url": "https://animenew.com.br/magic-knight-rayearth-parte-2-trailer",
+      "sourceUrl": "https://animenew.com.br/magic-knight-rayearth-parte-2-trailer",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magic-Knight-Rayearth.webp",
+      "mediaQuery": "Magic Knight Rayearth revela novo trailer da parte 2",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magic-Knight-Rayearth.webp",
+          "alt": "Magic Knight Rayearth",
+          "caption": "© CLAMP・ST／講談社・TMS・テレビ朝日"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/cast-Magic-Knight-Rayearth.webp",
+          "alt": "",
+          "caption": "© CLAMP・ST／講談社・TMS・テレビ朝日"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/Adda8uxkS6A"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Magic Knight Rayearth divulgou um novo trailer para sua segunda parte, acompanhado de visual atualizado, integrantes do elenco e novas músicas-tema. A prévia também apresenta trechos das canções de abertura e encerramento.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Magic Knight Rayearth",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou um novo trailer para sua segunda parte, acompanhado de visual atualizado, integrantes do elenco e novas músicas-tema. A prévia também apresenta trechos das canções de abertura e encerramento."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Though I Am an Inept Villainess revela nova música de encerramento",
+              "runs": [
+                {
+                  "text": "Though I Am an Inept Villainess revela nova música de encerramento",
+                  "href": "https://animenew.com.br/though-i-am-an-inept-villainess-enbu"
+                }
+              ]
+            },
+            {
+              "text": "One Piece Film God Valley ganha data de lançamento",
+              "runs": [
+                {
+                  "text": "One Piece Film God Valley ganha data de lançamento",
+                  "href": "https://animenew.com.br/one-piece-film-god-valley-estreia-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=Adda8uxkS6A",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/Adda8uxkS6A"
+        },
+        {
+          "type": "paragraph",
+          "text": "A banda Polkadot Stingray será responsável pela nova abertura, intitulada “Enten”. Já o encerramento, chamado “Watashi ga Iru yo”, ficará por conta de FictionJunction YUUKA, projeto musical formado pela compositora Yuki Kajiura e pela cantora Yuuka Nanri.",
+          "runs": [
+            {
+              "text": "A banda "
+            },
+            {
+              "text": "Polkadot Stingray",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será responsável pela nova abertura, intitulada “Enten”. Já o encerramento, chamado “Watashi ga Iru yo”, ficará por conta de "
+            },
+            {
+              "text": "FictionJunction YUUK",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "A, projeto musical formado pela compositora "
+            },
+            {
+              "text": "Yuki Kajiura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e pela cantora "
+            },
+            {
+              "text": "Yuuka Nanri",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Magic-Knight-Rayearth.webp",
+          "alt": "Magic Knight Rayearth",
+          "caption": "© CLAMP・ST／講談社・TMS・テレビ朝日"
+        },
+        {
+          "type": "paragraph",
+          "text": "A colaboração marca o retorno da dupla com uma nova música para anime após quase 20 anos. O último lançamento sob esse nome foi “romanesque”, da série El Cazador de la Bruja, em 2007.",
+          "runs": [
+            {
+              "text": "A colaboração marca o retorno da dupla com uma nova música para anime após quase 20 anos. O último lançamento sob esse nome foi “romanesque”, da série El Cazador de la Bruja, em 2007."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Novos integrantes do elenco",
+          "runs": [
+            {
+              "text": "Novos integrantes do elenco",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/cast-Magic-Knight-Rayearth.webp",
+          "caption": "© CLAMP・ST／講談社・TMS・テレビ朝日"
+        },
+        {
+          "type": "paragraph",
+          "text": "Entre as novidades estão Yuki Ono como Lantis, Simba Tsuchiya como Eagle Vision, Yū Serizawa como Asuka, Shizuka Itō como Tarta e Tatra, além de Manaka Iwami como Primera.",
+          "runs": [
+            {
+              "text": "Entre as novidades estão "
+            },
+            {
+              "text": "Yuki Ono",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como"
+            },
+            {
+              "text": " Lantis",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Simba Tsuchiya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Eagle Vision",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Yū Serizawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Asuka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Shizuka Itō",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Tarta",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Tatra",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", além de "
+            },
+            {
+              "text": "Manaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " Iwami como "
+            },
+            {
+              "text": "Primera",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A série estreou em 7 de outubro e terá dois cours consecutivos. A primeira parte encerrou sua exibição com o episódio 10, em 9 de dezembro. A Crunchyroll transmite o anime com legendas e dublagem em inglês.",
+          "runs": [
+            {
+              "text": "A série estreou em 7 de outubro e terá dois cours consecutivos. A primeira parte encerrou sua exibição com o episódio 10, em 9 de dezembro. A "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": " transmite o anime com legendas e dublagem em inglês."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por fim a história acompanha Hikaru (lucy), Umi (Marine) e Fuu (Anne), três estudantes transportadas para o mundo mágico de Cephiro, onde precisam salvar o reino.",
+          "runs": [
+            {
+              "text": "Por fim a história acompanha Hikaru (lucy), Umi (Marine) e Fuu (Anne), três estudantes transportadas para o mundo mágico de "
+            },
+            {
+              "text": "Cephiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", onde precisam salvar o reino."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://rayearth-anime.com/news/341/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Magic Knight Rayearth revela novo trailer da parte 2.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Magic Knight Rayearth revela novo trailer da parte 2",
+              "href": "https://animenew.com.br/magic-knight-rayearth-parte-2-trailer/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-21T17:18:52.000Z",
+      "updatedAt": "2026-12-21T17:18:52.000Z",
+      "expiresAt": "2026-12-28T17:18:52.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/magic-knight-rayearth-parte-2-trailer",
+          "publishedAt": "2026-12-21T17:18:52.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 249,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-74950edb",
       "slug": "reborn-tem-novo-anime-oficialmente-anunciado-jbox-74950edb",
@@ -388,7 +775,7 @@
       ],
       "url": "https://animenew.com.br/yu-yu-hakusho-novo-jogo-mobile-burning-spirit",
       "sourceUrl": "https://animenew.com.br/yu-yu-hakusho-novo-jogo-mobile-burning-spirit",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Yu-Yu-Hakusho-anuncia-novo-jogo-para-celular.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Yu-Yu-Hakusho-Chojo-Bujutsu-kai-Burning-Spirit.webp",
       "mediaQuery": "Yu Yu Hakusho anuncia novo jogo para celular",
       "mediaType": "anime",
       "mediaGallery": [
@@ -734,7 +1121,7 @@
       ],
       "url": "https://animenew.com.br/yuji-tokuno-critica-animacoes-ia",
       "sourceUrl": "https://animenew.com.br/yuji-tokuno-critica-animacoes-ia",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Diretor-de-Chitose-kun-critica-animacoes-feitas-por-IA.webp",
+      "image": "",
       "mediaQuery": "Diretor de Chitose-kun critica animações feitas por IA",
       "mediaType": "manga",
       "mediaGallery": [],
@@ -932,7 +1319,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 223,
-      "qualityScore": 0.967,
+      "qualityScore": 0.827,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -966,7 +1353,7 @@
       ],
       "url": "https://animenew.com.br/though-i-am-an-inept-villainess-enbu",
       "sourceUrl": "https://animenew.com.br/though-i-am-an-inept-villainess-enbu",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Though-I-Am-an-Inept-Villainess-revela-nova-musica-de-encerramento.webp",
+      "image": "",
       "mediaQuery": "Though I Am an Inept Villainess revela nova música de encerramento",
       "mediaType": "anime",
       "mediaGallery": [],
@@ -1301,7 +1688,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 243,
-      "qualityScore": 0.972,
+      "qualityScore": 0.832,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -1334,7 +1721,7 @@
       ],
       "url": "https://animenew.com.br/tank-chair-2-temporada-2027",
       "sourceUrl": "https://animenew.com.br/tank-chair-2-temporada-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tank-Chair-confirma-2a-temporada-para-2027.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Tank-Chair-segunda-temporada.webp",
       "mediaQuery": "Tank Chair confirma 2ª temporada para 2027",
       "mediaType": "anime",
       "mediaGallery": [
@@ -1642,7 +2029,7 @@
       ],
       "url": "https://animenew.com.br/one-piece-film-god-valley-estreia-2027",
       "sourceUrl": "https://animenew.com.br/one-piece-film-god-valley-estreia-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-Film-God-Valley-ganha-previsao-de-lancamento.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-Filme-God-Valley.webp",
       "mediaQuery": "One Piece Film God Valley ganha data de lançamento",
       "mediaType": "anime",
       "mediaGallery": [
@@ -1917,7 +2304,7 @@
       ],
       "url": "https://animenew.com.br/dark-gathering-2-temporada-2027",
       "sourceUrl": "https://animenew.com.br/dark-gathering-2-temporada-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Dark-Gathering-2a-temporada-ganha-estreia-para-2027.webp",
+      "image": "",
       "mediaQuery": "Dark Gathering: 2ª temporada ganha estreia para 2027",
       "mediaType": "anime",
       "mediaGallery": [],
@@ -2205,7 +2592,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 216,
-      "qualityScore": 0.969,
+      "qualityScore": 0.829,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -2238,7 +2625,7 @@
       ],
       "url": "https://animenew.com.br/love-live-hasu-no-sora-anime-teaser",
       "sourceUrl": "https://animenew.com.br/love-live-hasu-no-sora-anime-teaser",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Love-Live-Hasu-no-Sora-ganha-teaser-de-historia.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HU6cX_6bYAET8LO.webp",
       "mediaQuery": "Love Live! Hasu no Sora ganha teaser de história",
       "mediaType": "anime",
       "mediaGallery": [
@@ -2537,7 +2924,7 @@
       ],
       "url": "https://animenew.com.br/bleach-dont-bleach-my-fist-manga-2027",
       "sourceUrl": "https://animenew.com.br/bleach-dont-bleach-my-fist-manga-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Bleach-Dont-Bleach-My-Fist-ganhara-manga-em-2027.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Bleach-Dont-Bleach-My-Fist.webp",
       "mediaQuery": "Bleach: Don’t Bleach My Fist ganhará mangá em 2027",
       "mediaType": "manga",
       "mediaGallery": [
@@ -2884,7 +3271,7 @@
       ],
       "url": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027",
       "sourceUrl": "https://animenew.com.br/spy-x-family-4-temporada-novo-filme-2027",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Spy-x-Family-confirma-4a-temporada-e-novo-filme.webp",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/HZ9WiY8bcAAHqrS.webp",
       "mediaQuery": "Spy x Family confirma 4ª temporada e novo filme",
       "mediaType": "anime",
       "mediaGallery": [
@@ -3652,7 +4039,7 @@
       "sourceCount": 1,
       "readingMinutes": 6,
       "wordCount": 1101,
-      "qualityScore": 1,
+      "qualityScore": 0.97,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -4006,7 +4393,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 340,
-      "qualityScore": 0.982,
+      "qualityScore": 0.922,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -7050,663 +7437,6 @@
         "contentMode": "full",
         "mediaCount": 1,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-db262532",
-      "slug": "girl-meets-rock-anime-e-anunciado-para-julho-de-2027-jbox-db262532",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
-      "originalTitle": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
-      "summary": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
-      "author": "Igor Lunei",
-      "tags": [
-        "Anime",
-        "animê de Girl Meets Rock!",
-        "Girl Meets Rock!"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-destacada.jpg",
-      "mediaQuery": "Girl Meets Rock!: Animê é anunciado para julho de 2027",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
-          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra.",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
-          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo.",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O mangá Girl Meets Rock! (Futsu no Keion-bu), escrito por Kuwahali e ilustrado por Tetsuo Ideuchi, ganhará uma adaptação para animê com estreia prevista para julho de 2027, quando ocorre a Temporada de Verão.",
-          "runs": [
-            {
-              "text": "O mangá "
-            },
-            {
-              "text": "Girl Meets Rock!",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Futsu no Keion-bu",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), escrito por "
-            },
-            {
-              "text": "Kuwahali",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e ilustrado por "
-            },
-            {
-              "text": "Tetsuo Ideuchi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", ganhará uma adaptação para animê com estreia prevista para "
-            },
-            {
-              "text": "julho de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", quando ocorre a "
-            },
-            {
-              "text": "Temporada de Verão",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:",
-          "runs": [
-            {
-              "text": "O anúncio foi feito pela Aniplex no último sábado (12), acompanhado da divulgação de uma ilustração promocional:"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-1.jpg",
-          "alt": "Imagem: cartaz de anúncio do animê 'Girl Meets Rock', com a protagonista, uma estudante de ensino médio com uniforme preto, em uma sala de música tocando guitarra."
-        },
-        {
-          "type": "paragraph",
-          "text": "Imagem: Aniplex/Divulgação",
-          "runs": [
-            {
-              "text": "Imagem: Aniplex/Divulgação"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:",
-          "runs": [
-            {
-              "text": "E também de uma ilustração especial feita pelo próprio Ideuchi:"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/girl-meets-rock-2.jpg",
-          "alt": "Imagem: ilustração com os personagens do mangá 'Girl Meets Rock!', é um grupo de estudantes animados, com a protagonista segurando uma guitarra e sorrindo, na frente de um fundo amarelo."
-        },
-        {
-          "type": "paragraph",
-          "text": "A direção do animê ficará a cargo de Takayuki Kikuchi, com produção dos estúdios A-1 Pictures e Psyde Kick Studio. Tsuyoshi Tobita será o diretor assistente, enquanto Yu Saito e Akane Takeda farão o design de personagens. A trilha sonora será composta por Makoto Miyazaki.",
-          "runs": [
-            {
-              "text": "A direção do animê ficará a cargo de "
-            },
-            {
-              "text": "Takayuki Kikuchi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com produção dos estúdios "
-            },
-            {
-              "text": "A-1 Pictures",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Psyde Kick Studio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". "
-            },
-            {
-              "text": "Tsuyoshi Tobita",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " será o diretor assistente, enquanto "
-            },
-            {
-              "text": "Yu Saito",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Akane Takeda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " farão o design de personagens. A trilha sonora será composta por "
-            },
-            {
-              "text": "Makoto Miyazaki",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Novas informações e um vídeo promocional serão apresentados durante a Jump Festa deste ano, no próximo sábado, dia 19 de dezembro.",
-          "runs": [
-            {
-              "text": "Novas informações e um vídeo promocional serão apresentados durante a "
-            },
-            {
-              "text": "Jump Festa",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " deste ano, no próximo sábado, dia "
-            },
-            {
-              "text": "19 de dezembro",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda.",
-          "runs": [
-            {
-              "text": "Na trama, acompanhamos Chihiro Hatono, uma estudante que acaba de entrar no ensino médio e sonha em formar uma banda de rock. Apaixonada pelo rock clássico e com uma guitarra novinha em mãos, ela pretende entrar no clube de música da escola. Apesar de ser bastante tímida e introvertida, Chihiro está determinada a realizar seu desejo de se tornar uma estrela do rock. Antes disso, porém, a querida precisa encontrar integrantes para sua banda."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma Shonen Jump+, da editora Shueisha. Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do MANGA Plus, em inglês ou espanhol.",
-          "runs": [
-            {
-              "text": "O mangá foi originalmente lançado em abril de 2024, na plataforma "
-            },
-            {
-              "text": "Shonen Jump+",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", da editora "
-            },
-            {
-              "text": "Shueisha",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Ainda em publicação, o gibi já reúne 12 volumes compilados. Aqui no Brasil, a obra ainda não foi anunciada por nenhuma editora. Contudo, ela pode ser lida através do "
-            },
-            {
-              "text": "MANGA Plus",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", em inglês ou espanhol."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Anime News Network",
-          "runs": [
-            {
-              "text": "Fonte: ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "Anime News Network",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-14T23:28:55.000Z",
-      "updatedAt": "2026-12-14T23:31:41.000Z",
-      "expiresAt": "2026-12-21T23:28:55.000Z",
-      "category": "Animes",
-      "eventType": "SEASON",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/14/girl-meets-rock-anime-e-anunciado-para-julho-de-2027",
-          "publishedAt": "2026-12-14T23:28:55.000Z",
-          "author": "Igor Lunei"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 275,
-      "qualityScore": 0.917,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 13,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-e3b137c3",
-      "slug": "evangelion-ganha-perfil-oficial-em-portugues-no-instagram-jbox-e3b137c3",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "‘Evangelion’ ganha perfil oficial em português no Instagram",
-      "originalTitle": "‘Evangelion’ ganha perfil oficial em português no Instagram",
-      "summary": "Depois de Gundam, agora foi a vez de Evangelion ganhar um perfil oficial em português no Instagram. Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a chegada de Rebuild of Evangelion à Netflix foram divulgadas.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "Evangelion",
-        "Evangelion Next Genesis",
-        "Neon Genesis Evangelion",
-        "rebuild of evangelion"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/evangelion-destacada.jpg",
-      "mediaQuery": "‘Evangelion’ ganha perfil oficial em português no Instagram",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Depois de Gundam, agora foi a vez de Evangelion ganhar um perfil oficial em português no Instagram. Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a chegada de Rebuild of Evangelion à Netflix foram divulgadas.",
-          "runs": [
-            {
-              "text": "Depois de "
-            },
-            {
-              "text": "Gundam",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/10/21/gundam-franquia-ganha-perfil-oficial-brasileiro-no-instagram/"
-            },
-            {
-              "text": ", agora foi a vez de "
-            },
-            {
-              "text": "Evangelion",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "ganhar um "
-            },
-            {
-              "text": "perfil oficial em português no Instagram",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.instagram.com/evangelion.pt.official"
-            },
-            {
-              "text": ". Por enquanto, apenas a postagem sobre o anúncio do perfil e a notícia sobre a "
-            },
-            {
-              "text": "chegada de ",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
-            },
-            {
-              "text": "Rebuild of Evangelion",
-              "marks": [
-                "strong",
-                "em"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
-            },
-            {
-              "text": " à Netflix",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/02/rebuild-of-evangelion-chega-completo-a-netflix-em-dezembro/"
-            },
-            {
-              "text": " foram divulgadas."
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "View this post on Instagram",
-          "runs": [
-            {
-              "text": " View this post on Instagram ",
-              "href": "https://www.instagram.com/p/DgyR3H0M8Ku/?utm_source=ig_embed&utm_campaign=loading"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A presença oficial da franquia no Brasil por enquanto parece ter direcionamento apenas nas redes sociais. O perfil divulgou que tem foco em divulgar notícias sobre a série, além de informações sobre produtos, eventos e mais novidades. Além da página em português, também foram criados perfis oficiais em inglês, espanhol e coreano.",
-          "runs": [
-            {
-              "text": "A presença oficial da franquia no Brasil por enquanto parece ter direcionamento apenas nas redes sociais. O perfil divulgou que tem foco em divulgar notícias sobre a série, além de informações sobre produtos, eventos e mais novidades. Além da página em português, também foram criados perfis oficiais em inglês, espanhol e coreano."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Os quatro filmes de Rebuild of Evangelion estreiam na Netflix no próximo dia 18 de dezembro. Eles retornam para os streamings depois de terem sido retirados do Prime Video, onde estavam disponíveis até o último mês de agosto.",
-          "runs": [
-            {
-              "text": "Os quatro filmes de "
-            },
-            {
-              "text": "Rebuild of Evangelion",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " estreiam na Netflix no próximo dia 18 de dezembro. Eles retornam para os streamings depois de terem sido retirados do Prime Video, onde estavam disponíveis até o último mês de agosto."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Espera-se que, além da chegada de Rebuild na Netflix, o perfil futuramente conte com notícias sobre o projeto Next Genesis, novo animê com produção dos estúdios Khara e CloverWorks. A série foi anunciada em comemoração aos 30 anos da franquia.",
-          "runs": [
-            {
-              "text": "Espera-se que, além da chegada de "
-            },
-            {
-              "text": "Rebuild",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " na Netflix, o perfil futuramente conte com notícias sobre o projeto "
-            },
-            {
-              "text": "Next Genesis",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", novo animê com produção dos estúdios Khara e CloverWorks. A série foi anunciada em comemoração aos 30 anos da franquia."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Perfil oficial de Evangelion no Instagram",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "Perfil oficial de Evangelion no Instagram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://www.instagram.com/evangelion.pt.official"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-14T19:13:57.000Z",
-      "updatedAt": "2026-12-14T19:16:44.000Z",
-      "expiresAt": "2026-12-21T19:13:57.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/14/evangelion-ganha-perfil-oficial-em-portugues-no-instagram",
-          "publishedAt": "2026-12-14T19:13:57.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 1,
-      "wordCount": 200,
-      "qualityScore": 0.902,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 8,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     }
