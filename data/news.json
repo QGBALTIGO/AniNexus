@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:47:21.235Z",
+  "generatedAt": "2026-12-21T17:15:17.972Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 33,
+      "count": 32,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,321 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 21,
-    "published": 21,
-    "newStories": 21,
-    "fullArticles": 21,
+    "collected": 42,
+    "grouped": 22,
+    "published": 22,
+    "newStories": 22,
+    "fullArticles": 22,
     "previewArticles": 0,
-    "avgWords": 317,
-    "withHeroImage": 21,
-    "withOrderedMedia": 18,
+    "avgWords": 312,
+    "withHeroImage": 22,
+    "withOrderedMedia": 19,
     "skippedTranslation": 0,
-    "skippedQuality": 18,
-    "durationMs": 8866
+    "skippedQuality": 16,
+    "durationMs": 11028
   },
   "items": [
+    {
+      "id": "jbox-74950edb",
+      "slug": "reborn-tem-novo-anime-oficialmente-anunciado-jbox-74950edb",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Reborn!’ tem novo animê oficialmente anunciado",
+      "originalTitle": "‘Reborn!’ tem novo animê oficialmente anunciado",
+      "summary": "Foi anunciado durante a Jump Festa 2027 que Reborn! (Katekyo Hitman Reborn!) vai ganhar um novo animê. Ainda não foi informado nenhum detalhe sobre a nova produção, inclusive se ela se trata de uma continuação ou não. Foi divulgado durante o painel do evento que o novo projeto ainda deve demorar um tempo para sair.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Katekyou Hitman Reborn",
+        "novo animê de Reborn",
+        "reborn",
+        "Tutor Hitman Reborn"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/21/reborn-tem-novo-anime-oficialmente-anunciado",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/21/reborn-tem-novo-anime-oficialmente-anunciado",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2024/05/reborn-destacada.jpg",
+      "mediaQuery": "‘Reborn!’ tem novo animê oficialmente anunciado",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/reborn-novo-anime-ilustracao.jpg",
+          "alt": "imagem: ilustração feita por Akira Amano para comemorar o novo animê de 'Reborn!'. Tsuna aparece junto ao personagem que dá nome à obra.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/-uqLbcCgKdo"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado durante a Jump Festa 2027 que Reborn! (Katekyo Hitman Reborn!) vai ganhar um novo animê. Ainda não foi informado nenhum detalhe sobre a nova produção, inclusive se ela se trata de uma continuação ou não. Foi divulgado durante o painel do evento que o novo projeto ainda deve demorar um tempo para sair.",
+          "runs": [
+            {
+              "text": "Foi anunciado durante a Jump Festa 2027 que "
+            },
+            {
+              "text": "Reborn! ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "(Katekyo Hitman Reborn!)",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " vai ganhar um novo animê. Ainda não foi informado nenhum detalhe sobre a nova produção, inclusive se ela se trata de uma continuação ou não. Foi divulgado durante o painel do evento que o novo projeto ainda deve demorar um tempo para sair."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo de anúncio divulgado reúne várias cenas da adaptação original. Confira:",
+          "runs": [
+            {
+              "text": "O vídeo de anúncio divulgado reúne várias cenas da adaptação original. Confira:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=-uqLbcCgKdo",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/-uqLbcCgKdo"
+        },
+        {
+          "type": "paragraph",
+          "text": "A autora do mangá, Akira Amano, fez uma ilustração comemorativa para a nova adaptação:",
+          "runs": [
+            {
+              "text": "A autora do mangá, "
+            },
+            {
+              "text": "Akira Amano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", fez uma ilustração comemorativa para a nova adaptação:"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/reborn-novo-anime-ilustracao.jpg",
+          "alt": "imagem: ilustração feita por Akira Amano para comemorar o novo animê de 'Reborn!'. Tsuna aparece junto ao personagem que dá nome à obra."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Akira Amano",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Akira Amano"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este ano, o primeiro animê de Reborn! completou 20 anos de idade. Ações comemorativas aconteceram no Japão ao longo de 2026 para a divulgação. A animação foi exibida entre 2006 e 2010, sendo uma produção do estúdio Artland Inc., que inclusive já fechou as portas.",
+          "runs": [
+            {
+              "text": "Este ano, o primeiro animê de "
+            },
+            {
+              "text": "Reborn!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " completou 20 anos de idade. Ações comemorativas aconteceram no Japão ao longo de 2026 para a divulgação. A animação foi exibida entre 2006 e 2010, sendo uma produção do estúdio "
+            },
+            {
+              "text": "Artland Inc.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que inclusive já fechou as portas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A série contou com 203 episódios — 65 deles estão disponíveis dublados em português, versão encomendada pelo antigo Anime Onegai (streaming da REMOW) que está disponível atualmente na Netflix. A Crunchyroll disponibiliza o animê apenas com legendas.",
+          "runs": [
+            {
+              "text": "A série contou com 203 episódios — "
+            },
+            {
+              "text": "65 deles estão disponíveis dublados em português",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", versão encomendada pelo antigo Anime Onegai (streaming da REMOW) que está disponível atualmente na "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.netflix.com/br/title/81028061"
+            },
+            {
+              "text": ". A "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.crunchyroll.com/pt-br/series/GRNQ13VQR/reborn"
+            },
+            {
+              "text": " disponibiliza o animê apenas com legendas."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Para comemorar o novo animê, a obra original chegou de forma inédita ao MANGA Plus, mas está disponível por lá apenas em inglês e espanhol.",
+          "runs": [
+            {
+              "text": "Para comemorar o novo animê, a obra original chegou de forma inédita ao "
+            },
+            {
+              "text": "MANGA Plus",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://mangaplus.shueisha.co.jp/titles/100891"
+            },
+            {
+              "text": ", mas está disponível por lá apenas em inglês e espanhol."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Reborn! (YouTube)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Reborn! (YouTube)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://youtu.be/-uqLbcCgKdo"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-21T16:21:47.000Z",
+      "updatedAt": "2026-12-21T16:23:59.000Z",
+      "expiresAt": "2026-12-28T16:21:47.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/21/reborn-tem-novo-anime-oficialmente-anunciado",
+          "publishedAt": "2026-12-21T16:21:47.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 211,
+      "qualityScore": 0.968,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-b5c890f7",
       "slug": "yu-yu-hakusho-anuncia-novo-jogo-para-celular-animenew-b5c890f7",
@@ -4257,7 +4558,7 @@
       "sourceCount": 1,
       "readingMinutes": 4,
       "wordCount": 644,
-      "qualityScore": 1,
+      "qualityScore": 0.965,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -4736,7 +5037,7 @@
       "sourceCount": 1,
       "readingMinutes": 3,
       "wordCount": 500,
-      "qualityScore": 1,
+      "qualityScore": 0.942,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
