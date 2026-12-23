@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:30:32.497Z",
+  "generatedAt": "2026-12-23T22:06:05.523Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -57,19 +57,1134 @@
   ],
   "stats": {
     "collected": 10,
-    "grouped": 9,
-    "published": 27,
-    "newStories": 9,
-    "fullArticles": 27,
+    "grouped": 8,
+    "published": 31,
+    "newStories": 8,
+    "fullArticles": 31,
     "previewArticles": 0,
-    "avgWords": 343,
-    "withHeroImage": 23,
-    "withOrderedMedia": 25,
+    "avgWords": 331,
+    "withHeroImage": 26,
+    "withOrderedMedia": 29,
     "skippedTranslation": 0,
     "skippedQuality": 0,
-    "durationMs": 18041
+    "durationMs": 18031
   },
   "items": [
+    {
+      "id": "animenew-38863e0b",
+      "slug": "isshiki-san-novo-trailer-revela-tema-de-encerramento-animenew-38863e0b",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "originalTitle": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "summary": "O novo trailer de Isshiki-san saiu nesta quarta-feira (23) e apresenta a música de encerramento do anime. O vídeo também confirma mais um nome no elenco. Isshiki-san Wants to Know About Love estreia em 7 de janeiro de 2027 no Japão.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Asaka",
+        "Isshiki-san wa Koi o Shiritai",
+        "Isshiki-san Wants to Know About Love"
+      ],
+      "url": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+      "sourceUrl": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+      "mediaQuery": "Isshiki-san: Novo trailer revela tema de encerramento",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+          "alt": "Rinna de noiva em visual do anime do novo trailer de Isshiki-san",
+          "caption": "©あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Isshiki-san-tema-encerramento.webp",
+          "alt": "Isshiki-san tema encerramento",
+          "caption": "© あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/NzKObqtSoKs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo trailer de Isshiki-san saiu nesta quarta-feira (23) e apresenta a música de encerramento do anime. O vídeo também confirma mais um nome no elenco. Isshiki-san Wants to Know About Love estreia em 7 de janeiro de 2027 no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "novo trailer de Isshiki-san",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " saiu nesta quarta-feira (23) e apresenta a música de encerramento do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": ". O vídeo também confirma mais um nome no elenco. "
+            },
+            {
+              "text": "Isshiki-san Wants to Know About Love",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " estreia em 7 de janeiro de 2027 no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Enako canta abertura e entra no elenco de Isshiki-san",
+              "runs": [
+                {
+                  "text": "Enako canta abertura e entra no elenco de Isshiki-san",
+                  "href": "https://animenew.com.br/isshiki-san-wants-to-know-about-love-enako"
+                }
+              ]
+            },
+            {
+              "text": "Isshiki-san revela novos personagens do anime",
+              "runs": [
+                {
+                  "text": "Isshiki-san revela novos personagens do anime",
+                  "href": "https://animenew.com.br/isshiki-san-anime-novos-personagens-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=NzKObqtSoKs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/NzKObqtSoKs"
+        },
+        {
+          "type": "paragraph",
+          "text": "A cantora Asaka interpreta o encerramento, “Koi no DING♡DONG”. A faixa chega às plataformas digitais em 8 de janeiro, e o CD sai em 17 de fevereiro. Já a abertura, “Gō Yoku Koi o Seisu!?”, fica por conta de Enako.",
+          "runs": [
+            {
+              "text": "A cantora "
+            },
+            {
+              "text": "Asaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta o encerramento, “Koi no DING♡DONG”. A faixa chega às plataformas digitais em 8 de janeiro, e o CD sai em 17 de fevereiro. Já a abertura, “Gō Yoku Koi o Seisu!?”, fica por conta de Enako."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/isshiki-san-visual-vestido-de-noiva.webp",
+          "alt": "Rinna de noiva em visual do anime do novo trailer de Isshiki-san",
+          "caption": "©あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "O que mostra o novo trailer de Isshiki-san",
+          "runs": [
+            {
+              "text": "O que mostra o novo trailer de Isshiki-san"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Makoto Yasumura entra no elenco como Teiichi Moriya, superintendente da Polícia Metropolitana. Ele se junta a Riko Akechi, voz de Rinna, e a Shūichirō Umeda, que interpreta Meishi.",
+          "runs": [
+            {
+              "text": "Makoto Yasumura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " entra no elenco como "
+            },
+            {
+              "text": "Teiichi Moriya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", superintendente da Polícia Metropolitana. Ele se junta a "
+            },
+            {
+              "text": "Riko Akechi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Rinna, e a "
+            },
+            {
+              "text": "Shūichirō Umeda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que interpreta Meishi."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Isshiki-san-tema-encerramento.webp",
+          "alt": "Isshiki-san tema encerramento",
+          "caption": "© あららぎあゆね/KADOKAWA/一式さん製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "A exibição começa às 21h30 no canal AT-X (9h30 de Brasília). Em seguida, o anime passa por Kansai TV, Tokyo MX e BS11.",
+          "runs": [
+            {
+              "text": "A exibição começa às 21h30 no canal AT-X (9h30 de Brasília). Em seguida, o anime passa por Kansai TV, Tokyo MX e BS11."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Isshiki-san Wants to Know About Love",
+          "runs": [
+            {
+              "text": "História de Isshiki-san Wants to Know About Love"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Rinna Milford Isshiki é uma policial de elite que entrou na corporação aos 17 anos, mas nunca se apaixonou. Então ela conhece Meishi Rokutanda, um detetive gentil e atrapalhado. Inexperientes no amor, os dois formam uma espécie de casal para descobrir como funciona o romance.",
+          "runs": [
+            {
+              "text": "Rinna Milford Isshiki é uma policial de elite que entrou na corporação aos 17 anos, mas nunca se apaixonou. Então ela conhece Meishi Rokutanda, um detetive gentil e atrapalhado. Inexperientes no amor, os dois formam uma espécie de casal para descobrir como funciona o romance.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kazuya Komai dirige a série no estúdio Sakura Create. O mangá de Ayune Araragi sai na revista Monthly Shōnen Ace, da Kadokawa, desde 2020.",
+          "runs": [
+            {
+              "text": "Kazuya Komai dirige a série no estúdio "
+            },
+            {
+              "text": "Sakura Create",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de Ayune Araragi sai na revista "
+            },
+            {
+              "text": "Monthly Shōnen Ace",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da "
+            },
+            {
+              "text": "Kadokawa",
+              "href": "https://animenew.com.br/tag/kadokawa"
+            },
+            {
+              "text": ", desde 2020."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://isshikisan-anime.com/"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Isshiki-san: Novo trailer revela tema de encerramento.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Isshiki-san: Novo trailer revela tema de encerramento",
+              "href": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T21:06:36.000Z",
+      "updatedAt": "2026-12-23T21:06:36.000Z",
+      "expiresAt": "2026-12-30T21:06:36.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento",
+          "publishedAt": "2026-12-23T21:06:36.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 258,
+      "qualityScore": 0.976,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 14,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-e7d67835",
+      "slug": "one-piece-oda-confirma-que-arco-elbaf-esta-no-fim-animenew-e7d67835",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "originalTitle": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "summary": "O arco Elbaf de One Piece está perto do fim. Eiichiro Oda fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a Jump Festa 2027, em Chiba, no Japão.",
+      "author": "AnimeNew",
+      "tags": [
+        "Mangás",
+        "Notícias",
+        "Eiichiro Oda",
+        "One Piece",
+        "Weekly Shonen Jump"
+      ],
+      "url": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+      "sourceUrl": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+      "mediaQuery": "One Piece: Oda confirma que arco Elbaf está no fim",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+          "alt": "116 do mangá",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O arco Elbaf de One Piece está perto do fim. Eiichiro Oda fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a Jump Festa 2027, em Chiba, no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "arco Elbaf",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "One Piece",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " está perto do fim. "
+            },
+            {
+              "text": "Eiichiro Oda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " fez a revelação em sua carta anual aos fãs, lida no domingo (20) durante a "
+            },
+            {
+              "text": "Jump Festa 2027",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", em Chiba, no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "One Piece Film God Valley ganha data de lançamento",
+              "runs": [
+                {
+                  "text": "One Piece Film God Valley ganha data de lançamento",
+                  "href": "https://animenew.com.br/one-piece-film-god-valley-estreia-2027"
+                }
+              ]
+            },
+            {
+              "text": "Netflix anuncia remake de One Piece para fevereiro de 2027",
+              "runs": [
+                {
+                  "text": "Netflix anuncia remake de One Piece para fevereiro de 2027",
+                  "href": "https://animenew.com.br/one-piece-remake-estreia-2027-netflix"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo o autor, a saída de Elbaf marca o início dos acontecimentos finais que ele planeja desde o começo da publicação. Oda não informou quando o mangá termina nem quantos capítulos restam. A mensagem foi lida por Mayumi Tanaka, voz de Luffy no anime.",
+          "runs": [
+            {
+              "text": "Segundo o autor, a saída de Elbaf marca o início dos acontecimentos finais que ele planeja desde o começo da publicação. Oda não informou quando o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " termina nem quantos capítulos restam. A mensagem foi lida por "
+            },
+            {
+              "text": "Mayumi Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Luffy no anime."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/One-Piece-116.webp",
+          "alt": "116 do mangá"
+        },
+        {
+          "type": "heading",
+          "text": "Franquia completa 30 anos em 2027",
+          "runs": [
+            {
+              "text": "Franquia completa 30 anos em 2027"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A nova etapa coincide com o aniversário de três décadas da série, lançada em julho de 1997 na revista Weekly Shonen Jump. A Netflix estreia em 4 de fevereiro o remake The One Piece, que reconta a história desde o East Blue.",
+          "runs": [
+            {
+              "text": "A nova etapa coincide com o aniversário de três décadas da série, lançada em julho de 1997 na revista "
+            },
+            {
+              "text": "Weekly Shonen Jump",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". A "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em 4 de fevereiro o remake The One Piece, que reconta a história desde o East Blue."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Já o filme One Piece Film God Valley chega aos cinemas japoneses em 6 de agosto de 2027. Outro longa, One Piece Film Baad, está previsto para 2029, quando o anime completa 30 anos.",
+          "runs": [
+            {
+              "text": "Já o filme One Piece Film God Valley chega aos cinemas japoneses em 6 de agosto de 2027. Outro longa, One Piece Film Baad, está previsto para 2029, quando o anime completa 30 anos."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de One Piece",
+          "runs": [
+            {
+              "text": "História de One Piece"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Monkey D. Luffy, um jovem com corpo de borracha, sai ao mar para encontrar o tesouro One Piece e se tornar o Rei dos Piratas. Ao lado dos Chapéus de Palha, ele percorre a Grand Line e chega a Elbaf, a terra dos gigantes.",
+          "runs": [
+            {
+              "text": "Monkey D. Luffy, um jovem com corpo de borracha, sai ao mar para encontrar o tesouro One Piece e se tornar o Rei dos Piratas. Ao lado dos Chapéus de Palha, ele percorre a Grand Line e chega a Elbaf, a terra dos gigantes.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261220dog00m200033000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em One Piece: Oda confirma que arco Elbaf está no fim.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "One Piece: Oda confirma que arco Elbaf está no fim",
+              "href": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:55:50.000Z",
+      "updatedAt": "2026-12-23T20:55:50.000Z",
+      "expiresAt": "2026-12-30T20:55:50.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/one-piece-oda-arco-elbaf-fim",
+          "publishedAt": "2026-12-23T20:55:50.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-a69bcec4",
+      "slug": "a-returner-s-magic-should-be-special-tera-3-temporada-animenew-a69bcec4",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "originalTitle": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "summary": "O anime A Returner’s Magic Should Be Special terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "A Returner's Magic Should Be Special",
+        "Kikansha no Mahō wa Tokubetsu Desu",
+        "WEBTOON"
+      ],
+      "url": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+      "sourceUrl": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+      "image": "",
+      "mediaQuery": "A Returner’s Magic Should Be Special terá 3ª temporada",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/A_JrD4LzabQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime A Returner’s Magic Should Be Special terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "A Returner’s Magic Should Be Special",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma terceira temporada. A confirmação saiu na madrugada desta quinta-feira (24), no Japão, após a exibição do episódio que encerrou a segunda fase no bloco +Ultra, da Fuji TV."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "A Returner’s Magic Should Be Special confirma estreia da 2ª temporada",
+              "runs": [
+                {
+                  "text": "A Returner’s Magic Should Be Special confirma estreia da 2ª temporada",
+                  "href": "https://animenew.com.br/a-returners-magic-should-be-special-2-temporada"
+                }
+              ]
+            },
+            {
+              "text": "Crunchyroll revela calendário de animes do outono de 2026",
+              "runs": [
+                {
+                  "text": "Crunchyroll revela calendário de animes do outono de 2026",
+                  "href": "https://animenew.com.br/animes-outono-2026-crunchyroll-calendario"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção publicou uma ilustração de agradecimento ao público e um vídeo com mensagens dos quatro dubladores principais.",
+          "runs": [
+            {
+              "text": "A produção publicou uma ilustração de agradecimento ao público e um vídeo com mensagens dos quatro dubladores principais."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=A_JrD4LzabQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/A_JrD4LzabQ"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco comemora a continuação",
+          "runs": [
+            {
+              "text": "Elenco comemora a continuação"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuma Terashima, voz de Desir, contou que o elenco sempre torcia por uma sequência ao fim de cada temporada. Sayumi Suzushiro, intérprete de Romantica, agradeceu aos fãs e destacou a evolução dos personagens. Natsumi Fujiwara e Asami Seto, que dublam Pram e Azest, também celebraram a notícia.",
+          "runs": [
+            {
+              "text": "Takuma Terashima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Desir, contou que o elenco sempre torcia por uma sequência ao fim de cada temporada. "
+            },
+            {
+              "text": "Sayumi Suzushiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", intérprete de Romantica, agradeceu aos fãs e destacou a evolução dos personagens. "
+            },
+            {
+              "text": "Natsumi Fujiwara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e Asami Seto, que dublam Pram e Azest, também celebraram a notícia."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de A Returner’s Magic Should Be Special",
+          "runs": [
+            {
+              "text": "História de A Returner’s Magic Should Be Special"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Desir Herman e seus companheiros enfrentam o último inimigo do Mundo das Sombras, mas são derrotados, e o mundo acaba destruído. O mago então desperta treze anos no passado, no dia em que entra na Academia Hebrion. Com a nova chance, ele reúne os antigos aliados para mudar o futuro.",
+          "runs": [
+            {
+              "text": "Desir Herman e seus companheiros enfrentam o último inimigo do Mundo das Sombras, mas são derrotados, e o mundo acaba destruído. O mago então desperta treze anos no passado, no dia em que entra na Academia Hebrion. Com a nova chance, ele reúne os antigos aliados para mudar o futuro.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A obra nasceu como web novel de Usonan e ganhou um webtoon ilustrado por Wookjakga. A primeira temporada estreou em outubro de 2023, e a segunda, em outubro de 2026, com animação do estúdio Arvo Animation.",
+          "runs": [
+            {
+              "text": "A obra nasceu como web novel de "
+            },
+            {
+              "text": "Usonan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e ganhou um webtoon ilustrado por Wookjakga. A primeira temporada estreou em outubro de 2023, e a segunda, em outubro de 2026, com animação do estúdio "
+            },
+            {
+              "text": "Arvo Animation",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200058000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em A Returner’s Magic Should Be Special terá 3ª temporada.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "A Returner’s Magic Should Be Special terá 3ª temporada",
+              "href": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:44:45.000Z",
+      "updatedAt": "2026-12-23T20:44:45.000Z",
+      "expiresAt": "2026-12-30T20:44:45.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/a-returners-magic-should-be-special-3-temporada",
+          "publishedAt": "2026-12-23T20:44:45.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 245,
+      "qualityScore": 0.831,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-cf092b31",
+      "slug": "reincarnated-as-a-sword-tera-3-temporada-do-anime-animenew-cf092b31",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "originalTitle": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "summary": "A terceira temporada de Reincarnated as a Sword está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do anime, último da fase atual, exibido no Japão na programação desta quarta-feira (23).",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Isekai",
+        "Reincarnated as a Sword",
+        "Tensei Shitara Ken Deshita"
+      ],
+      "url": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+      "sourceUrl": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+      "mediaQuery": "Reincarnated as a Sword terá 3ª temporada do anime",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+          "alt": "Reincarnated as a Sword Terceira temporada",
+          "caption": "©棚架ユウ・るろお／マイクロマガジン社／転剣II製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/8iJoFdDer_Y"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A terceira temporada de Reincarnated as a Sword está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do anime, último da fase atual, exibido no Japão na programação desta quarta-feira (23).",
+          "runs": [
+            {
+              "text": "A terceira temporada de "
+            },
+            {
+              "text": "Reincarnated as a Sword",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " está confirmada. O anúncio veio logo após o episódio 12 da segunda temporada do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": ", último da fase atual, exibido no Japão na programação desta quarta-feira (23)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Reincarnated as a Sword 2 revela trailer e novos dubladores",
+              "runs": [
+                {
+                  "text": "Reincarnated as a Sword 2 revela trailer e novos dubladores",
+                  "href": "https://animenew.com.br/reincarnated-as-a-sword-2-trailer-elenco"
+                }
+              ]
+            },
+            {
+              "text": "Os 30 melhores animes com protagonista overpower",
+              "runs": [
+                {
+                  "text": "Os 30 melhores animes com protagonista overpower",
+                  "href": "https://animenew.com.br/animes-onde-protagonista-e-overpower"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção divulgou um comercial e uma ilustração comemorativa. Na imagem, Fran e Mestre aparecem sob um céu estrelado, ao lado de uma figura misteriosa de roupas brancas, que segura um cajado e olha para trás.",
+          "runs": [
+            {
+              "text": "A produção divulgou um comercial e uma ilustração comemorativa. Na imagem, Fran e Mestre aparecem sob um céu estrelado, ao lado de uma figura misteriosa de roupas brancas, que segura um cajado e olha para trás."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=8iJoFdDer_Y",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/8iJoFdDer_Y"
+        },
+        {
+          "type": "paragraph",
+          "text": "A identidade da personagem não foi revelada, mas sua presença indica novos rumos para a história. A equipe também não informou a data de estreia nem o estúdio responsável pelos próximos episódios.",
+          "runs": [
+            {
+              "text": "A identidade da personagem não foi revelada, mas sua presença indica novos rumos para a história. A equipe também não informou a data de estreia nem o estúdio responsável pelos próximos episódios."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Reincarnated-as-a-Sword.webp",
+          "alt": "Reincarnated as a Sword Terceira temporada",
+          "caption": "©棚架ユウ・るろお／マイクロマガジン社／転剣II製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "História de Reincarnated as a Sword",
+          "runs": [
+            {
+              "text": "História de Reincarnated as a Sword"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Um homem morre e renasce em um mundo de fantasia como uma espada inteligente. Lá, ele encontra Fran, uma garota da tribo dos gatos negros, que passa a empunhá-lo e a chamá-lo de Mestre. Juntos, os dois viajam como aventureiros e enfrentam monstros para ficarem mais fortes.",
+          "runs": [
+            {
+              "text": "Um homem morre e renasce em um mundo de fantasia como uma espada inteligente. Lá, ele encontra Fran, uma garota da tribo dos gatos negros, que passa a empunhá-lo e a chamá-lo de Mestre. Juntos, os dois viajam como aventureiros e enfrentam monstros para ficarem mais fortes.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Anime estreou em 2022",
+          "runs": [
+            {
+              "text": "Anime estreou em 2022"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira temporada foi ao ar entre outubro e dezembro de 2022, e a segunda começou em outubro de 2026, com animação do estúdio C2C. Shinichiro Miki dubla Mestre, enquanto Ai Kakuma interpreta Fran. A obra adapta a light novel de Yuu Tanaka, ilustrada por Llo e publicada pela Micro Magazine.",
+          "runs": [
+            {
+              "text": "A primeira temporada foi ao ar entre outubro e dezembro de 2022, e a segunda começou em outubro de 2026, com animação do estúdio "
+            },
+            {
+              "text": "C2C",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Shinichiro Miki dubla Mestre, enquanto Ai Kakuma interpreta Fran. A obra adapta a "
+            },
+            {
+              "text": "light novel",
+              "href": "https://animenew.com.br/light-novel"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Yuu Tanaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ilustrada por Llo e publicada pela Micro Magazine."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200061000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Reincarnated as a Sword terá 3ª temporada do anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Reincarnated as a Sword terá 3ª temporada do anime",
+              "href": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T20:37:34.000Z",
+      "updatedAt": "2026-12-23T20:37:34.000Z",
+      "expiresAt": "2026-12-30T20:37:34.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/reincarnated-as-a-sword-3-temporada",
+          "publishedAt": "2026-12-23T20:37:34.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 253,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-fa39afd1",
       "slug": "filme-de-medalist-ganha-trailer-e-musica-tema-animenew-fa39afd1",
