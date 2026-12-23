@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T10:26:52.910Z",
+  "generatedAt": "2026-12-23T17:30:32.497Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
   "editorialMode": "source-fidelity",
   "collectorVersion": 40,
-  "feedStatus": "fresh",
+  "feedStatus": "degraded",
   "collectorError": null,
   "sources": [
     "JBox WordPress",
@@ -17,11 +17,13 @@
     {
       "key": "JBOX",
       "name": "JBox",
-      "ok": true,
+      "ok": false,
       "enabled": true,
-      "count": 33,
-      "mode": "wp-rest",
-      "errors": []
+      "count": 0,
+      "mode": "failed",
+      "errors": [
+        "This operation was aborted"
+      ]
     },
     {
       "key": "ANMTV",
@@ -54,20 +56,1100 @@
     }
   ],
   "stats": {
-    "collected": 43,
-    "grouped": 23,
-    "published": 23,
-    "newStories": 23,
-    "fullArticles": 23,
+    "collected": 10,
+    "grouped": 9,
+    "published": 27,
+    "newStories": 9,
+    "fullArticles": 27,
     "previewArticles": 0,
-    "avgWords": 359,
-    "withHeroImage": 20,
-    "withOrderedMedia": 21,
+    "avgWords": 343,
+    "withHeroImage": 23,
+    "withOrderedMedia": 25,
     "skippedTranslation": 0,
-    "skippedQuality": 17,
-    "durationMs": 8414
+    "skippedQuality": 0,
+    "durationMs": 18041
   },
   "items": [
+    {
+      "id": "animenew-fa39afd1",
+      "slug": "filme-de-medalist-ganha-trailer-e-musica-tema-animenew-fa39afd1",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Filme de Medalist ganha trailer e música-tema",
+      "originalTitle": "Filme de Medalist ganha trailer e música-tema",
+      "summary": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "ENGI",
+        "Medalist",
+        "Tatsuya Kitani"
+      ],
+      "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+      "sourceUrl": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+      "mediaQuery": "Filme de Medalist ganha trailer e música-tema",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+          "alt": "Medalist",
+          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O filme de Medalist ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em 19 de fevereiro de 2027, com música-tema de Tatsuya Kitani.",
+          "runs": [
+            {
+              "text": "O filme de "
+            },
+            {
+              "text": "Medalist",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ganhou nesta quarta-feira (23) o trailer principal e um novo visual. O longa chega aos cinemas japoneses em "
+            },
+            {
+              "text": "19 de fevereiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com música-tema de "
+            },
+            {
+              "text": "Tatsuya Kitani",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Medalist ganha filme de anime com estreia em fevereiro",
+              "runs": [
+                {
+                  "text": "Medalist ganha filme de anime com estreia em fevereiro",
+                  "href": "https://animenew.com.br/medalist-filme-estreia-fevereiro"
+                }
+              ]
+            },
+            {
+              "text": "Medalist 2ª temporada revela abertura e novo elenco",
+              "runs": [
+                {
+                  "text": "Medalist 2ª temporada revela abertura e novo elenco",
+                  "href": "https://animenew.com.br/medalist-2-temporada-opening-elenco"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=vZ4RVDnM6OI",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/vZ4RVDnM6OI"
+        },
+        {
+          "type": "paragraph",
+          "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela.",
+          "runs": [
+            {
+              "text": "A canção “Yakan Hikou” foi escrita, composta e arranjada pelo cantor especialmente para a produção. Fã da obra, Kitani contou que ficou feliz com o convite, mas também sentiu muita pressão. Ele disse ter se inspirado na determinação de Inori e na confiança que o treinador Tsukasa deposita nela."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Medalist.webp",
+          "alt": "Medalist",
+          "caption": "©つるまいかだ・講談社／メダリスト製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de Tsurumaikada. A história mostra a patinadora Miku antes dos acontecimentos do filme.",
+          "runs": [
+            {
+              "text": "Quem for às sessões entre 19 e 25 de fevereiro, no Japão, receberá um livreto com um mangá inédito de "
+            },
+            {
+              "text": "Tsurumaikada",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A história mostra a patinadora Miku antes dos acontecimentos do filme."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História do filme de Medalist",
+          "runs": [
+            {
+              "text": "História do filme de Medalist"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
+          "runs": [
+            {
+              "text": "Inori começou a patinar mais tarde que as rivais e encontrou em Tsukasa um treinador disposto a apostar nela. Depois de vencer o torneio regional de Chubu, a dupla chega ao campeonato nacional de novatos do Japão. Lá, Inori enfrenta Hikaru, considerada um gênio da patinação, treinada pelo medalhista de ouro Jun Yodaka.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Produção do estúdio ENGI",
+          "runs": [
+            {
+              "text": "Produção do estúdio ENGI"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Yasutaka Yamamoto dirige o anime no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista Afternoon, da Kodansha.",
+          "runs": [
+            {
+              "text": "Yasutaka Yamamoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " no estúdio ENGI, com roteiro de Jukki Hanada e música de Yuki Hayashi. A ex-patinadora Akiko Suzuki assina as coreografias. O mangá é publicado na revista "
+            },
+            {
+              "text": "Afternoon",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", da Kodansha."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Famitsu",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Famitsu",
+              "href": "https://www.famitsu.com/article/202612/98369"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Filme de Medalist ganha trailer e música-tema.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Filme de Medalist ganha trailer e música-tema",
+              "href": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T14:07:36.000Z",
+      "updatedAt": "2026-12-23T14:07:36.000Z",
+      "expiresAt": "2026-12-30T14:07:36.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/filme-de-medalist-trailer-musica-tema",
+          "publishedAt": "2026-12-23T14:07:36.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 248,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-dc0b7cfb",
+      "slug": "sekiro-no-defeat-ganha-trailer-e-estreia-em-janeiro-animenew-dc0b7cfb",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "originalTitle": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "summary": "A versão animada para TV de Sekiro: No Defeat estreia em 6 de janeiro de 2027 no Japão, com oito episódios. O anime ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Crunchyroll",
+        "FromSoftware",
+        "Sekiro No Defeat"
+      ],
+      "url": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+      "sourceUrl": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+      "image": "",
+      "mediaQuery": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/oKWrL9A-F4E"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A versão animada para TV de Sekiro: No Defeat estreia em 6 de janeiro de 2027 no Japão, com oito episódios. O anime ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura.",
+          "runs": [
+            {
+              "text": "A versão animada para TV de "
+            },
+            {
+              "text": "Sekiro: No Defeat",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em "
+            },
+            {
+              "text": "6 de janeiro de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no Japão, com oito episódios. O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " ganhou nesta quarta-feira (23) o trailer principal, que também apresenta a música de abertura."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Sekiro: No Defeat será lançado como série de 8 episódios",
+              "runs": [
+                {
+                  "text": "Sekiro: No Defeat será lançado como série de 8 episódios",
+                  "href": "https://animenew.com.br/sekiro-no-defeat-serie-8-episodios"
+                }
+              ]
+            },
+            {
+              "text": "Sekiro: No Defeat revela trailer e estreia nos cinemas em 2026",
+              "runs": [
+                {
+                  "text": "Sekiro: No Defeat revela trailer e estreia nos cinemas em 2026",
+                  "href": "https://animenew.com.br/sekiro-no-defeat-anime-trailer-estreia-2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=oKWrL9A-F4E",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/oKWrL9A-F4E"
+        },
+        {
+          "type": "paragraph",
+          "text": "A faixa “KIN-GYO” é interpretada por KITAMI, projeto solo de Reiji Okamoto, integrante da banda OKAMOTO’S. Já o encerramento usa “Blu”, de Ryuichi Sakamoto.",
+          "runs": [
+            {
+              "text": "A faixa “KIN-GYO” é interpretada por "
+            },
+            {
+              "text": "KITAMI",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", projeto solo de Reiji Okamoto, integrante da banda OKAMOTO’S. Já o encerramento usa “Blu”, de Ryuichi Sakamoto."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção chegou primeiro aos cinemas japoneses, em 4 de setembro. A série trará cenas e cortes que não aparecem no filme. A exibição começa às 22h30, no horário do Japão, pela Tokyo MX e outras emissoras. Fora do país, a Crunchyroll fará a transmissão.",
+          "runs": [
+            {
+              "text": "A produção chegou primeiro aos "
+            },
+            {
+              "text": "cinemas japoneses",
+              "href": "https://animenew.com.br/cinema"
+            },
+            {
+              "text": ", em 4 de setembro. A série trará cenas e cortes que não aparecem no filme. A exibição começa às 22h30, no horário do Japão, pela Tokyo MX e outras emissoras. Fora do país, a "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " fará a transmissão."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Sekiro: No Defeat",
+          "runs": [
+            {
+              "text": "História de Sekiro: No Defeat"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "No Japão do período Sengoku, o shinobi Lobo protege Kuro, um garoto cujo sangue concede a imortalidade. Os dois descobrem que esse poder também espalha uma doença mortal. Quando Kuro decide encerrar a própria linhagem, mesmo que isso custe sua vida, Lobo luta para mudar o destino do jovem mestre.",
+          "runs": [
+            {
+              "text": "No Japão do período Sengoku, o shinobi Lobo protege Kuro, um garoto cujo sangue concede a imortalidade. Os dois descobrem que esse poder também espalha uma doença mortal. Quando Kuro decide encerrar a própria linhagem, mesmo que isso custe sua vida, Lobo luta para mudar o destino do jovem mestre.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Estúdio Qzil.la assina a animação",
+          "runs": [
+            {
+              "text": "Estúdio Qzil.la assina a animação"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Kenichi Kutsuna dirige o anime no Qzil.la, com animação 2D feita à mão. Daisuke Namikawa dubla Lobo, e Miyuki Satō interpreta Kuro. A obra adapta Sekiro: Shadows Die Twice, jogo da FromSoftware lançado em 2019.",
+          "runs": [
+            {
+              "text": "Kenichi Kutsuna",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige o anime no Qzil.la, com animação 2D feita à mão. Daisuke Namikawa dubla Lobo, e Miyuki Satō interpreta Kuro. A obra adapta "
+            },
+            {
+              "text": "Sekiro: Shadows Die Twice",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", jogo da "
+            },
+            {
+              "text": "FromSoftware",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " lançado em 2019."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200084000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Sekiro: No Defeat ganha trailer e estreia em janeiro.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Sekiro: No Defeat ganha trailer e estreia em janeiro",
+              "href": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T13:38:52.000Z",
+      "updatedAt": "2026-12-23T13:38:52.000Z",
+      "expiresAt": "2026-12-30T13:38:52.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/sekiro-no-defeat-trailer-estreia-janeiro-2027",
+          "publishedAt": "2026-12-23T13:38:52.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 246,
+      "qualityScore": 0.831,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-d8c9615a",
+      "slug": "how-not-to-summon-a-demon-lord-3-estreia-em-2027-animenew-d8c9615a",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "originalTitle": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "summary": "A terceira temporada de How NOT to Summon a Demon Lord será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de Aoi Koga de volta ao anime como Rose.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "How NOT to Summon a Demon Lord",
+        "Isekai",
+        "Isekai Maou to Shoukan Shoujo no Dorei Majutsu"
+      ],
+      "url": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+      "sourceUrl": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp",
+      "mediaQuery": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/abez_-M6JCs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "A terceira temporada de How NOT to Summon a Demon Lord será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de Aoi Koga de volta ao anime como Rose.",
+          "runs": [
+            {
+              "text": "A terceira temporada de "
+            },
+            {
+              "text": "How NOT to Summon a Demon Lord",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " será exibida em 2027. Divulgada nesta quarta-feira (23) no Japão, a novidade veio com a confirmação de "
+            },
+            {
+              "text": "Aoi Koga",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de volta ao "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " como Rose."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "How NOT to Summon a Demon Lord ganha 3ª temporada",
+              "runs": [
+                {
+                  "text": "How NOT to Summon a Demon Lord ganha 3ª temporada",
+                  "href": "https://animenew.com.br/how-not-to-summon-a-demon-lord-ganha-3a-temporada"
+                }
+              ]
+            },
+            {
+              "text": "Os 30 melhores animes com protagonista overpower",
+              "runs": [
+                {
+                  "text": "Os 30 melhores animes com protagonista overpower",
+                  "href": "https://animenew.com.br/animes-onde-protagonista-e-overpower"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Koga disse estar feliz em ver a história continuar. A dubladora lembrou que Rose entrou na série a partir da segunda temporada e adiantou que a personagem seguirá tão devotada ao mestre quanto antes.",
+          "runs": [
+            {
+              "text": "Koga disse estar feliz em ver a história continuar. A dubladora lembrou que Rose entrou na série a partir da segunda temporada e adiantou que a personagem seguirá tão devotada ao mestre quanto antes."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/How-NOT-to-Summon.webp"
+        },
+        {
+          "type": "paragraph",
+          "text": "O canal oficial também publicou um vídeo de cinco minutos que resume a temporada anterior, com narração de Masaaki Mizunaka, voz de Diablo. Além disso, a franquia ganhará o jogo Diablo Rising na plataforma G123, previsto para 2027.",
+          "runs": [
+            {
+              "text": "O canal oficial também publicou um vídeo de cinco minutos que resume a temporada anterior, com narração de "
+            },
+            {
+              "text": "Masaaki Mizunaka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", voz de Diablo. Além disso, a franquia ganhará o jogo Diablo Rising na plataforma G123, previsto para 2027."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=abez_-M6JCs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/abez_-M6JCs"
+        },
+        {
+          "type": "heading",
+          "text": "História de How NOT to Summon a Demon Lord",
+          "runs": [
+            {
+              "text": "História de How NOT to Summon a Demon Lord"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuma Sakamoto é um dos melhores jogadores de um MMORPG, no qual é conhecido como Rei Demônio. Um dia, ele acorda em outro mundo com a aparência de seu personagem, Diablo. Tímido, passa a agir como um verdadeiro lorde demônio para lidar com as pessoas e enfrentar inimigos poderosos.",
+          "runs": [
+            {
+              "text": "Takuma Sakamoto é um dos melhores jogadores de um MMORPG, no qual é conhecido como Rei Demônio. Um dia, ele acorda em outro mundo com a aparência de seu personagem, Diablo. Tímido, passa a agir como um verdadeiro lorde demônio para lidar com as pessoas e enfrentar inimigos poderosos.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tezuka Productions anima a nova fase",
+          "runs": [
+            {
+              "text": "Tezuka Productions anima a nova fase"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Com o subtítulo ULT, a temporada tem direção de Satoshi Kuwabara e animação da Tezuka Productions. Kazuyuki Fudeyasu cuida do roteiro. A obra adapta a light novel de Yukiya Murasaki, publicada pela Kodansha. As fases anteriores foram ao ar em 2018 e 2021.",
+          "runs": [
+            {
+              "text": "Com o subtítulo "
+            },
+            {
+              "text": "ULT",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", a temporada tem direção de Satoshi Kuwabara e animação da "
+            },
+            {
+              "text": "Tezuka Productions",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Kazuyuki Fudeyasu cuida do roteiro. A obra adapta a "
+            },
+            {
+              "text": "light novel",
+              "href": "https://animenew.com.br/light-novel"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Yukiya Murasaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", publicada pela Kodansha. As fases anteriores foram ao ar em 2018 e 2021."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200040000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em How NOT to Summon a Demon Lord 3 estreia em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "How NOT to Summon a Demon Lord 3 estreia em 2027",
+              "href": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T10:14:46.000Z",
+      "updatedAt": "2026-12-23T10:14:46.000Z",
+      "expiresAt": "2026-12-30T10:14:46.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/how-not-to-summon-a-demon-lord-3-temporada-2027",
+          "publishedAt": "2026-12-23T10:14:46.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 258,
+      "qualityScore": 0.974,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-071ed80d",
+      "slug": "kuru-hi-mo-nekome-waku-ganha-adaptacao-para-anime-animenew-071ed80d",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "originalTitle": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "summary": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Izumi Takemoto",
+        "Kuru Hi mo Nekomewaku",
+        "Mangá"
+      ],
+      "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+      "sourceUrl": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+      "mediaQuery": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+          "alt": "Kuru Hi mo Nekomewaku",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Kuru Hi mo Nekomewaku, de Izumi Takemoto, ganhará um anime para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23).",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Kuru Hi mo Nekomewaku",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de "
+            },
+            {
+              "text": "Izumi Takemoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará um "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " para TV na primavera japonesa de 2027. A adaptação já aparecia na divulgação do segundo volume, que chegou às lojas do Japão nesta quarta-feira (23)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
+              "runs": [
+                {
+                  "text": "The Cat and the Dragon ganha trailer com estreia para 2026",
+                  "href": "https://animenew.com.br/the-cat-and-the-dragon-ganha-trailer-com-estreia-para-2026"
+                }
+              ]
+            },
+            {
+              "text": "Would you like to be a tanuki? ganha adaptação para anime",
+              "runs": [
+                {
+                  "text": "Would you like to be a tanuki? ganha adaptação para anime",
+                  "href": "https://animenew.com.br/would-you-like-to-be-a-tanuki-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois.",
+          "runs": [
+            {
+              "text": "O projeto terá episódios curtos. Estúdio, equipe, elenco e data exata de estreia ainda não foram revelados, e a produção promete divulgar mais detalhes depois."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Kuru-Hi-mo-Nekomewaku.webp",
+          "alt": "Kuru Hi mo Nekomewaku"
+        },
+        {
+          "type": "heading",
+          "text": "Gatos do futuro invocam uma universitária",
+          "runs": [
+            {
+              "text": "Gatos do futuro invocam uma universitária"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
+          "runs": [
+            {
+              "text": "Em um futuro distante, gatos que andam sobre duas patas e falam vivem de acordo com os costumes deixados pelos humanos. Por meio de um ritual, eles invocam a universitária Yuriko Murakami, que passa a lidar com o cotidiano estranho desses animais, cada um com sua própria personalidade.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Série de Izumi Takemoto começou em 1991",
+          "runs": [
+            {
+              "text": "Série de Izumi Takemoto começou em 1991"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira história de Nekomewaku saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista Nekotomo, dedicada a mangás sobre gatos. Os volumes saem pela editora Daitosha.",
+          "runs": [
+            {
+              "text": "A primeira história de "
+            },
+            {
+              "text": "Nekomewaku",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " saiu em 1991, e a série passou por diferentes revistas e editoras ao longo das décadas. A fase atual, Kuru Hi mo Nekomewaku, estreou em 2024 na revista "
+            },
+            {
+              "text": "Nekotomo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", dedicada a mangás sobre gatos. Os volumes saem pela editora "
+            },
+            {
+              "text": "Daitosha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante.",
+          "runs": [
+            {
+              "text": "Takemoto comentou que desenhou o primeiro volume há cerca de 35 anos, o que o deixa um pouco confuso. O autor também disse esperar que 2027 seja o ano da obra e prometeu trabalhar bastante."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Mantan Web",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Mantan Web",
+              "href": "https://mantan-web.jp/article/20261223dog00m200016000a.html"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Kuru Hi mo Nekome Waku ganha adaptação para anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
+              "href": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T05:10:00.000Z",
+      "updatedAt": "2026-12-23T05:10:00.000Z",
+      "expiresAt": "2026-12-30T05:10:00.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
+          "publishedAt": "2026-12-23T05:10:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 249,
+      "qualityScore": 0.971,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-d0c18bce",
       "slug": "uma-musume-volta-ao-ar-apos-16-dias-de-manutencao-animenew-d0c18bce",
