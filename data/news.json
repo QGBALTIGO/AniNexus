@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:21:26.247Z",
+  "generatedAt": "2026-12-23T10:26:52.910Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,620 @@
   ],
   "stats": {
     "collected": 43,
-    "grouped": 24,
-    "published": 24,
-    "newStories": 24,
-    "fullArticles": 24,
+    "grouped": 23,
+    "published": 23,
+    "newStories": 23,
+    "fullArticles": 23,
     "previewArticles": 0,
-    "avgWords": 404,
-    "withHeroImage": 22,
-    "withOrderedMedia": 23,
+    "avgWords": 359,
+    "withHeroImage": 20,
+    "withOrderedMedia": 21,
     "skippedTranslation": 0,
     "skippedQuality": 17,
-    "durationMs": 12543
+    "durationMs": 8414
   },
   "items": [
+    {
+      "id": "animenew-d0c18bce",
+      "slug": "uma-musume-volta-ao-ar-apos-16-dias-de-manutencao-animenew-d0c18bce",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "originalTitle": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "summary": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Games",
+        "Notícias",
+        "Cygames",
+        "Uma Musume Pretty Derby",
+        "Uma Musume: Cinderella Gray"
+      ],
+      "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+      "sourceUrl": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+      "image": "",
+      "mediaQuery": "Uma Musume volta ao ar após 16 dias de manutenção",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O jogo Uma Musume: Pretty Derby voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A Cygames havia iniciado uma manutenção de emergência em 7 de dezembro, depois de um acesso não autorizado aos servidores.",
+          "runs": [
+            {
+              "text": "O jogo "
+            },
+            {
+              "text": "Uma Musume: Pretty Derby",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " voltou a funcionar no Japão nesta quarta-feira (23), após 16 dias fora do ar. A "
+            },
+            {
+              "text": "Cygames",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " havia iniciado uma manutenção de emergência em "
+            },
+            {
+              "text": "7 de dezembro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", depois de um acesso não autorizado aos servidores."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Uma Musume ganha programa especial na rádio japonesa",
+              "runs": [
+                {
+                  "text": "Uma Musume ganha programa especial na rádio japonesa",
+                  "href": "https://animenew.com.br/uma-musume-all-night-nippon-gold-radio"
+                }
+              ]
+            },
+            {
+              "text": "Cygames compra estúdio de animação Griot Groove",
+              "runs": [
+                {
+                  "text": "Cygames compra estúdio de animação Griot Groove",
+                  "href": "https://animenew.com.br/cygames-compra-griot-groove-cg"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a Amazon Web Services, entre eles Granblue Fantasy e Princess Connect! Re:Dive.",
+          "runs": [
+            {
+              "text": "A invasão atingiu servidores administrados pela empresa NHN Techorus. Para retomar o serviço, a Cygames transferiu cinco jogos para a "
+            },
+            {
+              "text": "Amazon Web Services",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", entre eles "
+            },
+            {
+              "text": "Granblue Fantasy",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Princess Connect! Re:Dive",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados.",
+          "runs": [
+            {
+              "text": "No dia 10, a companhia confirmou o vazamento parcial de dados de uso em alguns dos títulos. Segundo ela, nomes, endereços, telefones e e-mails de contato dos jogadores não foram afetados."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jogadores recebem até 7.340 joias",
+          "runs": [
+            {
+              "text": "Jogadores recebem até 7.340 joias"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha 5.000 joias. Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens.",
+          "runs": [
+            {
+              "text": "Como compensação, quem começar a jogar até 7 de janeiro de 2027 ganha "
+            },
+            {
+              "text": "5.000 joias",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Usuários que já jogavam antes da parada podem receber outras 2.340, somando bônus de login e missões diárias. É preciso entrar no jogo até 23 de janeiro para resgatar os itens."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados.",
+          "runs": [
+            {
+              "text": "A empresa pediu desculpas pela espera e avisou que o acesso pode ficar instável nos primeiros momentos. Também será necessário baixar novamente até cerca de 2 GB de dados."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "O que é Uma Musume",
+          "runs": [
+            {
+              "text": "O que é Uma Musume"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do game, a série ganhou animes e o mangá Cinderella Gray.",
+          "runs": [
+            {
+              "text": "A franquia transforma cavalos de corrida famosos em garotas que competem nas pistas. Além do "
+            },
+            {
+              "text": "game",
+              "href": "https://animenew.com.br/games"
+            },
+            {
+              "text": ", a série ganhou "
+            },
+            {
+              "text": "animes",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " e o mangá "
+            },
+            {
+              "text": "Cinderella Gray",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: ITmedia NEWS",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "ITmedia NEWS",
+              "href": "https://www.itmedia.co.jp/news/article/2612/23/2000004332/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Uma Musume volta ao ar após 16 dias de manutenção.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Uma Musume volta ao ar após 16 dias de manutenção",
+              "href": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T04:40:00.000Z",
+      "updatedAt": "2026-12-23T04:40:00.000Z",
+      "expiresAt": "2026-12-30T04:40:00.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/uma-musume-volta-ao-ar-apos-manutencao",
+          "publishedAt": "2026-12-23T04:40:00.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 252,
+      "qualityScore": 0.832,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-a78b7011",
+      "slug": "ikki-tousen-novo-anime-de-estreia-em-2027-animenew-a78b7011",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Ikki Tousen: Novo anime de estreia em 2027",
+      "originalTitle": "Ikki Tousen: Novo anime de estreia em 2027",
+      "summary": "O novo anime de Ikki Tousen estreia em 2027 no Japão. Intitulada Ikki Tousen: Archetype Advent, a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O anime vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Ikki Tousen",
+        "Shin Ikki Tousen",
+        "Yuji Shiozaki"
+      ],
+      "url": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
+      "sourceUrl": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
+      "mediaQuery": "Ikki Tousen: Novo anime de estreia em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
+          "alt": "Pôster do novo anime de Ikki Tousen, Archetype Advent",
+          "caption": "©2026 塩崎雄二・少年画報社／一騎当千AAパートナーズ"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/STUvgOfnVFo"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O novo anime de Ikki Tousen estreia em 2027 no Japão. Intitulada Ikki Tousen: Archetype Advent, a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O anime vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "novo anime de Ikki Tousen",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em 2027 no Japão. Intitulada "
+            },
+            {
+              "text": "Ikki Tousen: Archetype Advent",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", a produção foi anunciada nesta quarta-feira (23) com teaser, visual e elenco principal. O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " vai recontar o arco de Toutaku, o primeiro da história, em quatro episódios."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Shin Ikki Tousen revela trailer e imagem promocional",
+              "runs": [
+                {
+                  "text": "Shin Ikki Tousen revela trailer e imagem promocional",
+                  "href": "https://animenew.com.br/shin-ikki-tousen-revela-trailer-e-imagem-promocional"
+                }
+              ]
+            },
+            {
+              "text": "Shin Ikki Tousen ganha imagem e previsão de estreia",
+              "runs": [
+                {
+                  "text": "Shin Ikki Tousen ganha imagem e previsão de estreia",
+                  "href": "https://animenew.com.br/shin-ikki-tousen-ganha-imagem-promocional-e-previsao-de-estreia"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=STUvgOfnVFo",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/STUvgOfnVFo"
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto celebra os 20 anos de Ikki Tousen: Dragon Destiny, exibido em 2007. Além disso, o autor Yuji Shiozaki acrescentou uma nova interpretação à trama. Segundo ele, é a nona adaptação da franquia para anime e a primeira em cinco anos.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "projeto celebra os 20 anos",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Ikki Tousen: Dragon Destiny",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", exibido em 2007. Além disso, o autor "
+            },
+            {
+              "text": "Yuji Shiozaki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " acrescentou uma nova interpretação à trama. Segundo ele, é a nona adaptação da franquia para anime e a primeira em cinco anos."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ikki-tousen-archetype-advent-visual.webp",
+          "alt": "Pôster do novo anime de Ikki Tousen, Archetype Advent",
+          "caption": "©2026 塩崎雄二・少年画報社／一騎当千AAパートナーズ"
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e equipe do novo anime de Ikki Tousen",
+          "runs": [
+            {
+              "text": "Elenco e equipe do novo anime de Ikki Tousen"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Masumi Asano interpreta Hakufu Sonsaku, enquanto Satoshi Hino dubla Koukin Shuuyu. O elenco também traz Yuko Kaida como Ryomou Shimei e Daisuke Namikawa como Toutaku.",
+          "runs": [
+            {
+              "text": "Masumi Asano interpreta Hakufu Sonsaku, enquanto Satoshi Hino dubla Koukin Shuuyu. O elenco também traz Yuko Kaida como Ryomou Shimei e Daisuke Namikawa como Toutaku."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rion Kujo, de Shin Ikki Tousen, volta à direção no estúdio Arms. Já Masaya Honda assina o roteiro, e Yasuharu Takanashi compõe a trilha sonora.",
+          "runs": [
+            {
+              "text": "Rion Kujo, de "
+            },
+            {
+              "text": "Shin Ikki Tousen",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", volta à direção no estúdio "
+            },
+            {
+              "text": "Arms",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Já Masaya Honda assina o roteiro, e Yasuharu Takanashi compõe a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Ikki Tousen",
+          "runs": [
+            {
+              "text": "História de Ikki Tousen"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Na região de Kanto, lutadores colegiais herdam a alma dos heróis dos Três Reinos por meio de joias sagradas. Toutaku, da escola Rakuyou, está prestes a dominar todos. Então Hakufu Sonsaku chega à academia Nanyou em busca de adversários fortes, e uma nova guerra começa.",
+          "runs": [
+            {
+              "text": "Na região de Kanto, lutadores colegiais herdam a alma dos heróis dos Três Reinos por meio de joias sagradas. Toutaku, da escola Rakuyou, está prestes a dominar todos. Então Hakufu Sonsaku chega à academia Nanyou em busca de adversários fortes, e uma nova guerra começa.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá de Ikki Tousen começou em 2000. A franquia também terá um jogo de navegador, Ikki Tousen: Rival Rumble, já em pré-registro.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de "
+            },
+            {
+              "text": "Ikki Tousen",
+              "href": "https://animenew.com.br/tag/ikki-tousen"
+            },
+            {
+              "text": " começou em 2000. A franquia também terá um "
+            },
+            {
+              "text": "jogo",
+              "href": "https://animenew.com.br/games"
+            },
+            {
+              "text": " de navegador, "
+            },
+            {
+              "text": "Ikki Tousen: Rival Rumble",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", já em pré-registro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://ikkitousen.com/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Ikki Tousen: Novo anime de estreia em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Ikki Tousen: Novo anime de estreia em 2027",
+              "href": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T03:32:44.000Z",
+      "updatedAt": "2026-12-23T03:32:44.000Z",
+      "expiresAt": "2026-12-30T03:32:44.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
+          "publishedAt": "2026-12-23T03:32:44.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 259,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-d7a74a7f",
       "slug": "tensei-slime-partes-4-e-5-ganham-previsao-de-estreia-animenew-d7a74a7f",
@@ -714,6 +1315,276 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 2,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-3e51b8d5",
+      "slug": "the-laid-off-cheat-granting-mage-tera-continuacao-animenew-3e51b8d5",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Laid-Off Cheat-Granting Mage terá continuação",
+      "originalTitle": "The Laid-Off Cheat-Granting Mage terá continuação",
+      "summary": "O anime The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "P.A. Works",
+        "The Exiled Cheating Magician Enjoys",
+        "Tsuihou sareta Cheat Fuyo Magishishi"
+      ],
+      "url": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
+      "sourceUrl": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
+      "mediaQuery": "The Laid-Off Cheat-Granting Mage terá continuação",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
+          "alt": "",
+          "caption": "©六志麻あさ・業務用餅・kisui・講談社／「チー付与」製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/hvcWx-8RfDQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá continuação. O anúncio saiu nesta quarta-feira (23), no Japão, logo após a exibição do episódio 12, que encerrou a primeira temporada."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Anime de The Laid-Off Mage ganha novo vídeo promocional",
+              "runs": [
+                {
+                  "text": "Anime de The Laid-Off Mage ganha novo vídeo promocional",
+                  "href": "https://animenew.com.br/the-laid-off-cheat-granting-mage-video-promocional"
+                }
+              ]
+            },
+            {
+              "text": "Tsuihou Sareta Cheat Fuyo ganha anime pelo estúdio P.A. Works",
+              "runs": [
+                {
+                  "text": "Tsuihou Sareta Cheat Fuyo ganha anime pelo estúdio P.A. Works",
+                  "href": "https://animenew.com.br/tsuihousareta-cheat-fuyo-ganha-anime-pelo-estudio-p-a-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A nova fase vai adaptar o arco Hangure, centrado em Hanbun e no grupo que ele lidera. Temidos na cidade, os integrantes deixaram a guilda Beast’s Fangs e mantêm forte lealdade entre si. O personagem é dublado por Nobuhiko Okamoto.",
+          "runs": [
+            {
+              "text": "A nova fase vai adaptar o "
+            },
+            {
+              "text": "arco Hangure",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", centrado em Hanbun e no grupo que ele lidera. Temidos na cidade, os integrantes deixaram a guilda Beast’s Fangs e mantêm forte lealdade entre si. O personagem é dublado por "
+            },
+            {
+              "text": "Nobuhiko Okamoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-Laid-Off-Cheat-Granting-Mage-segunda-temporada.webp",
+          "caption": "©六志麻あさ・業務用餅・kisui・講談社／「チー付与」製作委員会"
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo Gyomuyomochi, responsável pelo mangá, esse é o trecho mais elogiado da obra. O diretor Shū Honma comemorou a notícia, mas admitiu certa apreensão com o tom mais pesado da história. A data de estreia ainda não foi divulgada.",
+          "runs": [
+            {
+              "text": "Segundo Gyomuyomochi, responsável pelo mangá, esse é o trecho mais elogiado da obra. O diretor Shū Honma comemorou a notícia, mas admitiu certa apreensão com o tom mais pesado da história. A data de estreia ainda não foi divulgada."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=hvcWx-8RfDQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/hvcWx-8RfDQ"
+        },
+        {
+          "type": "heading",
+          "text": "História de The Laid-Off Mage",
+          "runs": [
+            {
+              "text": "História de The Laid-Off Mage"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O encantador Rein Garland é expulso de sua guilda depois de fortalecer todos os equipamentos do grupo. Ele então recupera os pontos de aprimoramento que havia aplicado nas armas, transfere tudo para seus próprios itens e recomeça a vida como aventureiro.",
+          "runs": [
+            {
+              "text": "O encantador Rein Garland é expulso de sua guilda depois de fortalecer todos os equipamentos do grupo. Ele então recupera os pontos de aprimoramento que havia aplicado nas armas, transfere tudo para seus próprios itens e recomeça a vida como aventureiro.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Anime tem produção da P.A. Works",
+          "runs": [
+            {
+              "text": "Anime tem produção da P.A. Works"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A primeira temporada estreou em outubro de 2026 na TV Tokyo, com animação do estúdio P.A. Works. Daiki Yamashita dubla o protagonista. A história nasceu como romance de Asa Rokushima no site Shōsetsuka ni Narō, e o mangá sai pela Kodansha, com 22 volumes lançados.",
+          "runs": [
+            {
+              "text": "A primeira temporada estreou em outubro de 2026 na TV Tokyo, com animação do estúdio "
+            },
+            {
+              "text": "P.A. Works",
+              "href": "https://animenew.com.br/tag/p-a-works"
+            },
+            {
+              "text": ". Daiki Yamashita dubla o protagonista. A história nasceu como romance de "
+            },
+            {
+              "text": "Asa Rokushima",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no site Shōsetsuka ni Narō, e o mangá sai pela "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com 22 volumes lançados."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Famitsu",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Famitsu",
+              "href": "https://www.famitsu.com/article/202612/98257"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Laid-Off Cheat-Granting Mage terá continuação.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Laid-Off Cheat-Granting Mage terá continuação",
+              "href": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-23T02:10:00.000Z",
+      "updatedAt": "2026-12-23T02:10:00.000Z",
+      "expiresAt": "2026-12-30T02:10:00.000Z",
+      "category": "Episódios",
+      "eventType": "EPISODE",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/the-laid-off-cheat-granting-mage-continuacao",
+          "publishedAt": "2026-12-23T02:10:00.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 250,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
@@ -2831,2123 +3702,6 @@
         "contentMode": "full",
         "mediaCount": 0,
         "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-67fcc8e7",
-      "slug": "os-7-melhores-casais-de-boruto-em-ranking-animenew-67fcc8e7",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Os 7 melhores casais de Boruto em ranking",
-      "originalTitle": "Os 7 melhores casais de Boruto em ranking",
-      "summary": "Família e romance sempre dividiram a torcida na franquia de Masashi Kishimoto. No ranking dos melhores casais de Boruto, entram os pares já formados e as duas possibilidades mais comentadas da nova geração.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Boruto",
-        "Melhores Animes",
-        "Sarada"
-      ],
-      "url": "https://animenew.com.br/melhores-casais-de-boruto",
-      "sourceUrl": "https://animenew.com.br/melhores-casais-de-boruto",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-      "mediaQuery": "Os 7 melhores casais de Boruto em ranking",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-          "alt": "Sarada Uchiha em ilustração de Boruto: Two Blue Vortex",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/02/Boruto-atinge-recorde-historico-de-buscas-no-Google.webp",
-          "alt": "Boruto Uzumaki em ilustração de Two Blue Vortex",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Família e romance sempre dividiram a torcida na franquia de Masashi Kishimoto. No ranking dos melhores casais de Boruto, entram os pares já formados e as duas possibilidades mais comentadas da nova geração.",
-          "runs": [
-            {
-              "text": "Família e romance sempre dividiram a torcida na franquia de "
-            },
-            {
-              "text": "Masashi Kishimoto",
-              "href": "https://animenew.com.br/tag/masashi-kishimoto"
-            },
-            {
-              "text": ". No ranking dos "
-            },
-            {
-              "text": "melhores casais de Boruto",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", entram os pares já formados e as duas possibilidades mais comentadas da nova geração."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Boruto Vortex 21: Sarada desperta o Sharingan",
-              "runs": [
-                {
-                  "text": "Boruto Vortex 21: Sarada desperta o Sharingan",
-                  "href": "https://animenew.com.br/boruto-two-blue-vortex-21-sarada-desperta-o-mangekyou-sharingan-contra-ryu"
-                }
-              ]
-            },
-            {
-              "text": "Boruto atinge recorde histórico de buscas no Google",
-              "runs": [
-                {
-                  "text": "Boruto atinge recorde histórico de buscas no Google",
-                  "href": "https://animenew.com.br/popularidade-boruto-recorde-historico-google"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O texto tem spoilers do mangá Boruto: Two Blue Vortex. A ordem é do AnimeNew e considera a história construída, a importância para a trama e o que as páginas já confirmaram.",
-          "runs": [
-            {
-              "text": "O texto tem spoilers do ",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "mangá",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " Boruto: Two Blue Vortex.",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " A ordem é do AnimeNew e considera a história construída, a importância para a trama e o que as páginas já confirmaram."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ranking dos melhores casais de Boruto",
-          "runs": [
-            {
-              "text": "Ranking dos melhores casais de Boruto"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "1. Naruto e Hinata",
-          "runs": [
-            {
-              "text": "1. Naruto e Hinata"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Hinata admirava Naruto desde a infância e se declarou durante a luta contra Pain. O romance começou de fato em The Last: Naruto the Movie, de 2014. A família dos dois é o ponto de partida de Boruto, por isso o casal lidera.",
-          "runs": [
-            {
-              "text": "Hinata admirava "
-            },
-            {
-              "text": "Naruto",
-              "href": "https://animenew.com.br/tag/naruto"
-            },
-            {
-              "text": " desde a infância e se declarou durante a luta contra Pain. O romance começou de fato em The Last: Naruto the Movie, de 2014. A família dos dois é o ponto de partida de Boruto, por isso o casal lidera."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "2. Boruto e Sarada",
-          "runs": [
-            {
-              "text": "2. Boruto e Sarada"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/08/Sarada-vai-despertar-o-Susanoo-Manga-indica-novo-poder-da-Uchiha.jpg",
-          "alt": "Sarada Uchiha em ilustração de Boruto: Two Blue Vortex"
-        },
-        {
-          "type": "paragraph",
-          "text": "Eles cresceram juntos, e a filha de Sasuke foi uma das poucas pessoas que não tiveram as memórias alteradas pela Onipotência. No capítulo 25 de Two Blue Vortex, ela admite que gosta do amigo e decide usar o sentimento para ficar mais forte.",
-          "runs": [
-            {
-              "text": "Eles cresceram juntos, e "
-            },
-            {
-              "text": "a filha de Sasuke",
-              "href": "https://animenew.com.br/tag/sarada-uchiha"
-            },
-            {
-              "text": " foi uma das poucas pessoas que não tiveram as memórias alteradas pela Onipotência. No capítulo 25 de Two Blue Vortex, ela admite que gosta do amigo e decide usar o sentimento para ficar mais forte."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "No capítulo 40, de dezembro de 2026, é Boruto quem desaba: ele abraça Sarada e conta que teve medo de perdê-la. A cena não é uma declaração, mas aproxima os dois mais do que qualquer outra até agora.",
-          "runs": [
-            {
-              "text": "No capítulo 40, de dezembro de 2026, é Boruto quem desaba: ele abraça Sarada e conta que teve medo de perdê-la. A cena não é uma declaração, mas aproxima os dois mais do que qualquer outra até agora."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "3. Shikamaru e Temari",
-          "runs": [
-            {
-              "text": "3. Shikamaru e Temari"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Começaram como adversários no Exame Chunin, em uma luta que ele venceria, mas da qual desistiu. A parceria cresceu em missões entre Konoha e Suna. Depois do casamento, continuou igual: ele reclama, ela manda e os dois se entendem.",
-          "runs": [
-            {
-              "text": "Começaram como adversários no Exame Chunin, em uma luta que ele venceria, mas da qual desistiu. A parceria cresceu em missões entre Konoha e Suna. Depois do casamento, continuou igual: ele reclama, ela manda e os dois se entendem."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "4. Sasuke e Sakura",
-          "runs": [
-            {
-              "text": "4. Sasuke e Sakura"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "É o casal que mais divide opiniões. Sakura esperou por anos, enquanto Sasuke passou boa parte da vida da filha em missão, longe de casa. O romance Sasuke Retsuden, também adaptado para o anime, mostra os dois trabalhando juntos e melhora essa imagem.",
-          "runs": [
-            {
-              "text": "É o casal que mais divide opiniões. Sakura esperou por anos, enquanto Sasuke passou boa parte da vida da filha em missão, longe de casa. O romance Sasuke Retsuden, também adaptado para o anime, mostra os dois trabalhando juntos e melhora essa imagem."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "5. Boruto e Sumire",
-          "runs": [
-            {
-              "text": "5. Boruto e Sumire"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/02/Boruto-atinge-recorde-historico-de-buscas-no-Google.webp",
-          "alt": "Boruto Uzumaki em ilustração de Two Blue Vortex"
-        },
-        {
-          "type": "paragraph",
-          "text": "A ex-representante de turma também lembra a verdade sobre Boruto e fala do que sente com mais clareza do que Sarada. As duas já conversaram com franqueza sobre isso. O ponto fraco é o tempo em cena: Sumire e Boruto dividem poucos momentos na fase atual.",
-          "runs": [
-            {
-              "text": "A ex-representante de turma também lembra a verdade sobre Boruto e fala do que sente com mais clareza do que Sarada. As duas já conversaram com franqueza sobre isso. O ponto fraco é o tempo em cena: Sumire e Boruto dividem poucos momentos na fase atual."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "6. Chouji e Karui",
-          "runs": [
-            {
-              "text": "6. Chouji e Karui"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A relação entre o ninja de Konoha e a kunoichi de Kumo quase não aparece no mangá original. O casal funciona melhor em Boruto, nas cenas de família com Chouchou, uma das personagens mais divertidas da nova geração.",
-          "runs": [
-            {
-              "text": "A relação entre o ninja de Konoha e a kunoichi de Kumo quase não aparece no mangá original. O casal funciona melhor em Boruto, nas cenas de família com Chouchou, uma das personagens mais divertidas da nova geração."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "7. Ino e Sai",
-          "runs": [
-            {
-              "text": "7. Ino e Sai"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Os dois se aproximaram depois da guerra e tiveram Inojin, que herdou as técnicas dos pais. Faltou espaço para mostrar o começo do namoro, e isso pesa na comparação com os outros.",
-          "runs": [
-            {
-              "text": "Os dois se aproximaram depois da guerra e tiveram Inojin, que herdou as técnicas dos pais. Faltou espaço para mostrar o começo do namoro, e isso pesa na comparação com os outros."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Boruto vai ficar com Sarada ou Sumire?",
-          "runs": [
-            {
-              "text": "Boruto vai ficar com Sarada ou Sumire?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Até agora, a história não formou nenhum casal na nova geração. O roteiro de Two Blue Vortex trata o assunto em segundo plano, atrás da ameaça das Shinju.",
-          "runs": [
-            {
-              "text": "Até agora, a história não formou nenhum casal na nova geração. O roteiro de "
-            },
-            {
-              "text": "Two Blue Vortex",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " trata o assunto em segundo plano, atrás da ameaça das Shinju."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "E para você, qual é o melhor par? Acompanhe as notícias do mangá e de outros animes no AnimeNew.",
-          "runs": [
-            {
-              "text": "E para você, qual é o melhor par? Acompanhe "
-            },
-            {
-              "text": "as notícias do mangá",
-              "href": "https://animenew.com.br/tag/boruto-two-blue-vortex"
-            },
-            {
-              "text": " e de outros "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no AnimeNew."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant, Kyodai",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/boruto-best-ships-ranked/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Kyodai",
-              "href": "https://kyodai.ghost.io/boruto-two-blue-vortex-chapter-40-review/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Os 7 melhores casais de Boruto em ranking.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Os 7 melhores casais de Boruto em ranking",
-              "href": "https://animenew.com.br/melhores-casais-de-boruto/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:59:49.000Z",
-      "updatedAt": "2026-12-22T23:59:49.000Z",
-      "expiresAt": "2026-12-29T23:59:49.000Z",
-      "category": "Em alta",
-      "eventType": "TRENDING",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/melhores-casais-de-boruto",
-          "publishedAt": "2026-12-22T23:59:49.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 513,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 26,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 2,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-d36d5880",
-      "slug": "as-6-habilidades-mais-fortes-do-yuji-adulto-em-modulo-animenew-d36d5880",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "originalTitle": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "summary": "O protagonista de Jujutsu Kaisen voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as habilidades do Yuji adulto, da mais destrutiva à mais discreta.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Jujutsu Kaisen",
-        "Melhores Animes",
-        "Yuji Itadori"
-      ],
-      "url": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-      "sourceUrl": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-      "mediaQuery": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-          "alt": "Yuji Itadori na terceira temporada de Jujutsu Kaisen",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/10/jujutsu-kaisen-anime-luta-de-yuji-e-choso-jpg.webp",
-          "alt": "Yuji Itadori enfrenta Choso em Jujutsu Kaisen",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/09/jujutsu-kaisen-mahito.jpg",
-          "alt": "Mahito em cena de Jujutsu Kaisen",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O protagonista de Jujutsu Kaisen voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as habilidades do Yuji adulto, da mais destrutiva à mais discreta.",
-          "runs": [
-            {
-              "text": "O protagonista de "
-            },
-            {
-              "text": "Jujutsu Kaisen",
-              "href": "https://animenew.com.br/tag/jujutsu-kaisen"
-            },
-            {
-              "text": " voltou muito diferente em Modulo, que se passa 68 anos depois da batalha contra Sukuna. A seguir, ordenamos as "
-            },
-            {
-              "text": "habilidades do Yuji",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " adulto, da mais destrutiva à mais discreta."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Yuji Itadori retorna oficialmente em Jujutsu Kaisen Modulo",
-              "runs": [
-                {
-                  "text": "Yuji Itadori retorna oficialmente em Jujutsu Kaisen Modulo",
-                  "href": "https://animenew.com.br/yuji-itadori-retorno-jujutsu-kaisen-modulo"
-                }
-              ]
-            },
-            {
-              "text": "Jujutsu Kaisen Modulo ganha vídeo animado pelo MAPPA",
-              "runs": [
-                {
-                  "text": "Jujutsu Kaisen Modulo ganha vídeo animado pelo MAPPA",
-                  "href": "https://animenew.com.br/jujutsu-kaisen-modulo-ganha-video-animado-pelo-mappa"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Atenção: há spoilers do final de Jujutsu Kaisen e de Modulo. O mangá tem roteiro de Gege Akutami e arte de Yuji Iwasaki. A ordem é uma avaliação do AnimeNew, com base no que o personagem mostrou nas duas obras.",
-          "runs": [
-            {
-              "text": "Atenção: há spoilers do final de Jujutsu Kaisen e de Modulo.",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " tem roteiro de "
-            },
-            {
-              "text": "Gege Akutami",
-              "href": "https://animenew.com.br/tag/gege-akutami"
-            },
-            {
-              "text": " e arte de Yuji Iwasaki. A ordem é uma avaliação do AnimeNew, com base no que o personagem mostrou nas duas obras."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ranking das habilidades do Yuji adulto",
-          "runs": [
-            {
-              "text": "Ranking das habilidades do Yuji adulto"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "1. Santuário",
-          "runs": [
-            {
-              "text": "1. Santuário"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/01/Yuji-e-Yuta.webp",
-          "alt": "Yuji Itadori na terceira temporada de Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "É a técnica herdada de Sukuna, despertada na luta final em Shinjuku. Na época, os cortes de Yuji funcionavam como uma tesoura e exigiam proximidade. No capítulo 20 de Modulo, ele usa o Desmantelar em escala muito maior e atinge uma área inteira da cidade.",
-          "runs": [
-            {
-              "text": "É a técnica herdada de "
-            },
-            {
-              "text": "Sukuna",
-              "href": "https://animenew.com.br/tag/sukuna"
-            },
-            {
-              "text": ", despertada na luta final em Shinjuku. Na época, os cortes de Yuji funcionavam como uma tesoura e exigiam proximidade. No capítulo 20 de Modulo, ele usa o Desmantelar em escala muito maior e atinge uma área inteira da cidade."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "2. Manipulação de Sangue",
-          "runs": [
-            {
-              "text": "2. Manipulação de Sangue"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/10/jujutsu-kaisen-anime-luta-de-yuji-e-choso-jpg.webp",
-          "alt": "Yuji Itadori enfrenta Choso em Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji ganhou a técnica ao consumir Pinturas da Morte, os irmãos de Choso. Em seu retorno, no capítulo 19, ele dispara várias flechas de Sangue Perfurante de uma vez e contém humanos e simurianos. O sangue também é tóxico e pode incapacitar feiticeiros experientes.",
-          "runs": [
-            {
-              "text": "Yuji ganhou a técnica ao "
-            },
-            {
-              "text": "consumir Pinturas da Morte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", os irmãos de Choso. Em seu retorno, no capítulo 19, ele dispara várias flechas de Sangue Perfurante de uma vez e contém humanos e simurianos. O sangue também é tóxico e pode incapacitar feiticeiros experientes."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "3. Kokusen",
-          "runs": [
-            {
-              "text": "3. Kokusen"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "O Kokusen acontece quando a energia amaldiçoada atinge o alvo quase no mesmo instante do soco. Para a maioria dos feiticeiros, depende de sorte e concentração. O Yuji adulto acerta um logo depois de reaparecer e dá a entender que controla o momento do golpe.",
-          "runs": [
-            {
-              "text": "O Kokusen acontece quando a energia amaldiçoada atinge o alvo quase no mesmo instante do soco. Para a maioria dos feiticeiros, depende de sorte e concentração. O Yuji adulto acerta um logo depois de reaparecer e dá a entender que controla o momento do golpe."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "4. Golpes na alma",
-          "runs": [
-            {
-              "text": "4. Golpes na alma"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/09/jujutsu-kaisen-mahito.jpg",
-          "alt": "Mahito em cena de Jujutsu Kaisen"
-        },
-        {
-          "type": "paragraph",
-          "text": "Por ter dividido o corpo com Sukuna, Yuji aprendeu a perceber o contorno das almas. Isso o tornou o pior adversário possível para Mahito e ajudou a separar Megumi do Rei das Maldições. Em Modulo, ele reencontra e derrota Mahito no caminho das almas.",
-          "runs": [
-            {
-              "text": "Por ter dividido o corpo com Sukuna, Yuji aprendeu a perceber o contorno das almas. Isso o tornou o pior adversário possível para Mahito e ajudou a separar Megumi do Rei das Maldições. Em Modulo, ele reencontra e derrota Mahito no caminho das almas."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "5. Energia Reversa",
-          "runs": [
-            {
-              "text": "5. Energia Reversa"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji aprendeu a curar o próprio corpo no mês de treino antes de Shinjuku. A técnica sustenta seu estilo, que troca golpes de perto e aceita danos. Modulo não detalha o quanto ela evoluiu, por isso fica na quinta posição.",
-          "runs": [
-            {
-              "text": "Yuji aprendeu a curar o próprio corpo no mês de treino antes de Shinjuku. A técnica sustenta seu estilo, que troca golpes de perto e aceita danos. Modulo não detalha o quanto ela evoluiu, por isso fica na quinta posição."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "6. Envelhecimento lento",
-          "runs": [
-            {
-              "text": "6. Envelhecimento lento"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "As Pinturas da Morte também desaceleraram o envelhecimento do personagem. Ele parece jovem décadas depois, enquanto os amigos envelhecem e morrem. É uma vantagem em combate, mas o mangá a trata como um peso: a culpa o levou a se esconder.",
-          "runs": [
-            {
-              "text": "As Pinturas da Morte também desaceleraram o envelhecimento do personagem. Ele parece jovem décadas depois, enquanto os amigos envelhecem e morrem. É uma vantagem em combate, mas o mangá a trata como um peso: a culpa o levou a se esconder."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "E a Expansão de Domínio?",
-          "runs": [
-            {
-              "text": "E a Expansão de Domínio?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Yuji usou seu domínio contra Sukuna, mas não o repetiu em Modulo. Sem uma demonstração na fase adulta, preferimos deixá-lo fora da lista.",
-          "runs": [
-            {
-              "text": "Yuji usou seu domínio contra Sukuna, mas não o repetiu em Modulo. Sem uma demonstração na fase adulta, preferimos deixá-lo fora da lista."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Qual habilidade você colocaria em primeiro? Comente e veja mais notícias de Yuji Itadori, do estúdio MAPPA e de outros animes no AnimeNew.",
-          "runs": [
-            {
-              "text": "Qual habilidade você colocaria em primeiro? Comente e veja mais notícias de "
-            },
-            {
-              "text": "Yuji Itadori",
-              "href": "https://animenew.com.br/tag/yuji-itadori"
-            },
-            {
-              "text": ", do estúdio "
-            },
-            {
-              "text": "MAPPA",
-              "href": "https://animenew.com.br/tag/mappa"
-            },
-            {
-              "text": " e de outros "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " no AnimeNew."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant, Wikipedia",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/jujutsu-kaisen-strongest-abilities-adult-yuji-itadori/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Wikipedia",
-              "href": "https://en.wikipedia.org/wiki/Yuji_Itadori"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em As 6 habilidades mais fortes do Yuji adulto em Modulo.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "As 6 habilidades mais fortes do Yuji adulto em Modulo",
-              "href": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:58:20.000Z",
-      "updatedAt": "2026-12-22T23:58:20.000Z",
-      "expiresAt": "2026-12-29T23:58:20.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/habilidades-do-yuji-adulto-modulo",
-          "publishedAt": "2026-12-22T23:58:20.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 449,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 24,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 3,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-a9a8ca25",
-      "slug": "8-animes-de-isekai-com-exercito-para-maratonar-animenew-a9a8ca25",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "8 animes de isekai com exército para maratonar",
-      "originalTitle": "8 animes de isekai com exército para maratonar",
-      "summary": "Nem todo protagonista enviado a outro mundo luta sozinho. Quem procura um isekai com exército encontra reis, generais e até um esqueleto no comando de tropas. Separamos oito animes em que a liderança pesa tanto quanto a força.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Isekai",
-        "Melhores Animes",
-        "Overlord"
-      ],
-      "url": "https://animenew.com.br/isekai-com-exercito-protagonista",
-      "sourceUrl": "https://animenew.com.br/isekai-com-exercito-protagonista",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/overlord-anime.webp",
-      "mediaQuery": "8 animes de isekai com exército para maratonar",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/overlord-anime.webp",
-          "alt": "Ainz Ooal Gown com os guardiões de Nazarick em Overlord",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/that-time-i-got-reincarnated-as-a-slime-anime.webp",
-          "alt": "Personagens de That Time I Got Reincarnated as a Slime",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/saga-of-tanya-the-evil-anime.webp",
-          "alt": "Tanya observa o campo de batalha em Saga of Tanya the Evil",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/how-a-realist-hero-rebuilt-the-kingdom-anime.webp",
-          "alt": "Kazuya Souma e aliados em How a Realist Hero Rebuilt the Kingdom",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/drifters-anime-1.webp",
-          "alt": "Toyohisa Shimazu em cena de Drifters",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/the-eminence-in-shadow-anime.webp",
-          "alt": "Cid Kagenou e a Shadow Garden em The Eminence in Shadow",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/tsukimichi-moonlit-fantasy-anime.webp",
-          "alt": "Makoto Misumi e Tomoe em Tsukimichi: Moonlit Fantasy",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Nem todo protagonista enviado a outro mundo luta sozinho. Quem procura um isekai com exército encontra reis, generais e até um esqueleto no comando de tropas. Separamos oito animes em que a liderança pesa tanto quanto a força.",
-          "runs": [
-            {
-              "text": "Nem todo protagonista enviado a outro mundo luta sozinho. Quem procura um "
-            },
-            {
-              "text": "isekai com exército",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " encontra reis, generais e até um esqueleto no comando de tropas. Separamos oito animes em que a liderança pesa tanto quanto a força."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Os 20 melhores animes isekai de 2026",
-              "runs": [
-                {
-                  "text": "Os 20 melhores animes isekai de 2026",
-                  "href": "https://animenew.com.br/melhores-animes-isekai-japoneses"
-                }
-              ]
-            },
-            {
-              "text": "Os 30 melhores animes com protagonista overpower",
-              "runs": [
-                {
-                  "text": "Os 30 melhores animes com protagonista overpower",
-                  "href": "https://animenew.com.br/animes-onde-protagonista-e-overpower"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A ordem deste ranking de isekai com exército é uma escolha do AnimeNew. Ela considera o tamanho das forças e o quanto o comando influencia a história. Outras sugestões estão na seção de animes.",
-          "runs": [
-            {
-              "text": "A ordem deste ranking de isekai com exército é uma escolha do AnimeNew. Ela considera o tamanho das forças e o quanto o comando influencia a história. Outras sugestões estão na seção de "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Qual isekai com exército assistir?",
-          "runs": [
-            {
-              "text": "Qual isekai com exército assistir?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "1. Overlord",
-          "runs": [
-            {
-              "text": "1. Overlord"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/overlord-anime.webp",
-          "alt": "Ainz Ooal Gown com os guardiões de Nazarick em Overlord"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2015 Estúdio: Madhouse",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2015 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Madhouse"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Um jogador fica preso no corpo de seu personagem, o esqueleto Ainz, quando o game Yggdrasil deveria ser desligado. Os guardiões da Grande Tumba de Nazarick ganham vida e juram lealdade a ele.",
-          "runs": [
-            {
-              "text": "Um jogador fica preso no corpo de seu personagem, o esqueleto Ainz, quando o game Yggdrasil deveria ser desligado. Os guardiões da Grande Tumba de Nazarick ganham vida e juram lealdade a ele.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ainz não é um herói. Seus subordinados interpretam cada frase como parte de um plano genial, e ele precisa manter a pose. O anime tem quatro temporadas e um filme de 2024.",
-          "runs": [
-            {
-              "text": "Ainz não é um herói. Seus subordinados interpretam cada frase como parte de um plano genial, e ele precisa manter a pose. "
-            },
-            {
-              "text": "O anime",
-              "href": "https://animenew.com.br/tag/overlord"
-            },
-            {
-              "text": " tem quatro temporadas e um filme de 2024."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "2. That Time I Got Reincarnated as a Slime",
-          "runs": [
-            {
-              "text": "2. That Time I Got Reincarnated as a Slime"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/that-time-i-got-reincarnated-as-a-slime-anime.webp",
-          "alt": "Personagens de That Time I Got Reincarnated as a Slime"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2018 Estúdio: 8bit",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2018 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 8bit"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Depois de morrer, um trabalhador japonês renasce como um slime capaz de absorver habilidades. Rimuru reúne goblins, ogros e outros povos e funda um país de monstros.",
-          "runs": [
-            {
-              "text": "Depois de morrer, um trabalhador japonês renasce como um slime capaz de absorver habilidades. Rimuru reúne goblins, ogros e outros povos e funda um país de monstros.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O exército nasce da diplomacia, com nomes como Benimaru à frente das tropas. A quarta temporada de Slime foi exibida em 2026.",
-          "runs": [
-            {
-              "text": "O exército nasce da diplomacia, com nomes como Benimaru à frente das tropas. A quarta temporada de "
-            },
-            {
-              "text": "Slime",
-              "href": "https://animenew.com.br/tag/tensei-shitara-slime-datta-ken"
-            },
-            {
-              "text": " foi exibida em 2026."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "3. Saga of Tanya the Evil",
-          "runs": [
-            {
-              "text": "3. Saga of Tanya the Evil"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/saga-of-tanya-the-evil-anime.webp",
-          "alt": "Tanya observa o campo de batalha em Saga of Tanya the Evil"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2017 Estúdio: NUT",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2017 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " NUT"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Um executivo cético renasce como uma menina órfã em um mundo parecido com a Europa das grandes guerras. Tanya entra para o exército em busca de um cargo seguro, mas acaba sempre na linha de frente.",
-          "runs": [
-            {
-              "text": "Um executivo cético renasce como uma menina órfã em um mundo parecido com a Europa das grandes guerras. Tanya entra para o exército em busca de um cargo seguro, mas acaba sempre na linha de frente.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Entre os títulos de isekai com exército, é o mais militar, com batalhões, suprimentos e ordens absurdas. A segunda temporada de Tanya estreou em julho de 2026.",
-          "runs": [
-            {
-              "text": "Entre os títulos de isekai com exército, é o mais militar, com batalhões, suprimentos e ordens absurdas. A segunda temporada de "
-            },
-            {
-              "text": "Tanya",
-              "href": "https://animenew.com.br/tag/saga-of-tanya-the-evil"
-            },
-            {
-              "text": " estreou em julho de 2026."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "4. How a Realist Hero Rebuilt the Kingdom",
-          "runs": [
-            {
-              "text": "4. How a Realist Hero Rebuilt the Kingdom"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/how-a-realist-hero-rebuilt-the-kingdom-anime.webp",
-          "alt": "Kazuya Souma e aliados em How a Realist Hero Rebuilt the Kingdom"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2021 Estúdio: J.C.Staff",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2021 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " J.C.Staff"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Invocado como herói, Kazuya Souma recebe a coroa de Elfrieden e usa conhecimentos de economia e administração para salvar o reino da crise.",
-          "runs": [
-            {
-              "text": "Invocado como herói, Kazuya Souma recebe a coroa de Elfrieden e usa conhecimentos de economia e administração para salvar o reino da crise.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Aqui, a guerra depende de comida, dinheiro e alianças. A série do J.C.Staff agrada mais a quem gosta de política do que de luta.",
-          "runs": [
-            {
-              "text": "Aqui, a guerra depende de comida, dinheiro e alianças. A série do "
-            },
-            {
-              "text": "J.C.Staff",
-              "href": "https://animenew.com.br/tag/j-c-staff"
-            },
-            {
-              "text": " agrada mais a quem gosta de política do que de luta."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "5. Drifters",
-          "runs": [
-            {
-              "text": "5. Drifters"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/drifters-anime-1.webp",
-          "alt": "Toyohisa Shimazu em cena de Drifters"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2016 Estúdio: Hoods Entertainment",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2016 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Hoods Entertainment"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O samurai Toyohisa Shimazu escapa da morte em Sekigahara e cai em um mundo de fantasia. Ao lado de Oda Nobunaga e Nasu no Yoichi, ele liberta elfos e começa uma campanha militar.",
-          "runs": [
-            {
-              "text": "O samurai Toyohisa Shimazu escapa da morte em Sekigahara e cai em um mundo de fantasia. Ao lado de Oda Nobunaga e Nasu no Yoichi, ele liberta elfos e começa uma campanha militar.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O mangá é de Kouta Hirano, autor de Hellsing. São 12 episódios violentos, com figuras históricas dos dois lados do conflito.",
-          "runs": [
-            {
-              "text": "O mangá é de Kouta Hirano, autor de Hellsing. São 12 episódios violentos, com figuras históricas dos dois lados do conflito."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "6. The Eminence in Shadow",
-          "runs": [
-            {
-              "text": "6. The Eminence in Shadow"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/the-eminence-in-shadow-anime.webp",
-          "alt": "Cid Kagenou e a Shadow Garden em The Eminence in Shadow"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2022 Estúdio: Nexus",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2022 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " Nexus"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Cid sonha em agir nas sombras e inventa uma organização secreta para combater um culto. O que ele não sabe é que o inimigo existe e que suas seguidoras levam tudo a sério.",
-          "runs": [
-            {
-              "text": "Cid sonha em agir nas sombras e inventa uma organização secreta para combater um culto. O que ele não sabe é que o inimigo existe e que suas seguidoras levam tudo a sério.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A Shadow Garden vira uma força real, com centenas de integrantes, sem que o líder perceba. A franquia terá um filme em 2027.",
-          "runs": [
-            {
-              "text": "A Shadow Garden vira uma força real, com centenas de integrantes, sem que o líder perceba. "
-            },
-            {
-              "text": "A franquia",
-              "href": "https://animenew.com.br/tag/the-eminence-in-shadow"
-            },
-            {
-              "text": " terá um filme em 2027."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "7. As a Reincarnated Aristocrat",
-          "runs": [
-            {
-              "text": "7. As a Reincarnated Aristocrat"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2024 Estúdio: studio MOTHER",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2024 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " studio MOTHER"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ars Louvent renasce como filho de um pequeno nobre e não tem talento para a luta. Em compensação, consegue enxergar o potencial das outras pessoas.",
-          "runs": [
-            {
-              "text": "Ars Louvent renasce como filho de um pequeno nobre e não tem talento para a luta. Em compensação, consegue enxergar o potencial das outras pessoas.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Ele monta sua equipe como um caçador de talentos, com estrategistas e magos ignorados pelos outros. O título completo é As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World.",
-          "runs": [
-            {
-              "text": "Ele monta sua equipe como um caçador de talentos, com estrategistas e magos ignorados pelos outros. O título completo é As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "8. Tsukimichi: Moonlit Fantasy",
-          "runs": [
-            {
-              "text": "8. Tsukimichi: Moonlit Fantasy"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/tsukimichi-moonlit-fantasy-anime.webp",
-          "alt": "Makoto Misumi e Tomoe em Tsukimichi: Moonlit Fantasy"
-        },
-        {
-          "type": "paragraph",
-          "text": "Estreia: 2021 Estúdio: C2C",
-          "runs": [
-            {
-              "text": "Estreia:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " 2021 "
-            },
-            {
-              "text": "Estúdio:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " C2C"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Rejeitado pela deusa que o invocou, Makoto Misumi é jogado nos confins do mundo. Ele faz contratos com seres poderosos e abriga povos em uma dimensão própria.",
-          "runs": [
-            {
-              "text": "Rejeitado pela deusa que o invocou, Makoto Misumi é jogado nos confins do mundo. Ele faz contratos com seres poderosos e abriga povos em uma dimensão própria.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O comando é menos formal, e por isso a série fecha a lista. A segunda temporada, de 2024, passou para o J.C.Staff.",
-          "runs": [
-            {
-              "text": "O comando é menos formal, e por isso "
-            },
-            {
-              "text": "a série",
-              "href": "https://animenew.com.br/tag/tsukimichi-moonlit-fantasy"
-            },
-            {
-              "text": " fecha a lista. A segunda temporada, de 2024, passou para o J.C.Staff."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Por onde começar?",
-          "runs": [
-            {
-              "text": "Por onde começar?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Overlord e Slime têm mais episódios e servem para maratonar. Para uma história curta, escolha Drifters. Se você quer um isekai com exército e guerra de verdade, vá de Tanya. Faltou algum? Conte nos comentários.",
-          "runs": [
-            {
-              "text": "Overlord e Slime têm mais episódios e servem para maratonar. Para uma história curta, escolha Drifters. Se você quer um isekai com exército e guerra de verdade, vá de Tanya. Faltou algum? Conte nos comentários."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant, AniList",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/best-isekai-anime-mc-commands-army/"
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "AniList",
-              "href": "https://anilist.co/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em 8 animes de isekai com exército para maratonar.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "8 animes de isekai com exército para maratonar",
-              "href": "https://animenew.com.br/isekai-com-exercito-protagonista/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:57:31.000Z",
-      "updatedAt": "2026-12-22T23:57:31.000Z",
-      "expiresAt": "2026-12-29T23:57:31.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/isekai-com-exercito-protagonista",
-          "publishedAt": "2026-12-22T23:57:31.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 4,
-      "wordCount": 669,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 47,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 7,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-7cceb647",
-      "slug": "7-filmes-de-anime-cyberpunk-para-ver-apos-ghost-in-the-shell-animenew-7cceb647",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "7 filmes de anime cyberpunk para ver após Ghost in the Shell",
-      "originalTitle": "7 filmes de anime cyberpunk para ver após Ghost in the Shell",
-      "summary": "Quem terminou a nova série The Ghost in the Shell tem um bom motivo para voltar aos clássicos. Reunimos sete filmes de anime cyberpunk que tratam de tecnologia, controle e identidade, de Akira, de 1988, a BLAME!, de 2017.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Otaku",
-        "Cyberpunk",
-        "Ghost in the Shell",
-        "Melhores Animes"
-      ],
-      "url": "https://animenew.com.br/filmes-de-anime-cyberpunk",
-      "sourceUrl": "https://animenew.com.br/filmes-de-anime-cyberpunk",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/06/The-Ghost-in-the-Shell-ganha-estreia-global-na-Prime-Video.webp",
-      "mediaQuery": "7 filmes de anime cyberpunk para ver após Ghost in the Shell",
-      "mediaType": "anime",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/06/The-Ghost-in-the-Shell-ganha-estreia-global-na-Prime-Video.webp",
-          "alt": "Motoko Kusanagi na série The Ghost in the Shell, de 2026",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/akira-anime.webp",
-          "alt": "Tetsuo em cena do filme Akira",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/01/Osamu-Tezukas-Metropolis.jpg",
-          "alt": "Tima em cena do filme Metropolis",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/09/Expelled-from-Paradise-sequencia-ganha-novo-video.webp",
-          "alt": "Angela Balzac, protagonista de Expelled from Paradise",
-          "caption": ""
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/05/Anime-BLAME.webp",
-          "alt": "Ilustração da cidade de BLAME!",
-          "caption": ""
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Quem terminou a nova série The Ghost in the Shell tem um bom motivo para voltar aos clássicos. Reunimos sete filmes de anime cyberpunk que tratam de tecnologia, controle e identidade, de Akira, de 1988, a BLAME!, de 2017.",
-          "runs": [
-            {
-              "text": "Quem terminou a nova série "
-            },
-            {
-              "text": "The Ghost in the Shell",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " tem um bom motivo para voltar aos clássicos. Reunimos sete "
-            },
-            {
-              "text": "filmes de anime cyberpunk",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " que tratam de tecnologia, controle e identidade, de Akira, de 1988, a BLAME!, de 2017."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "The Ghost in the Shell ganha estreia global na Prime Video",
-              "runs": [
-                {
-                  "text": "The Ghost in the Shell ganha estreia global na Prime Video",
-                  "href": "https://animenew.com.br/ghost-in-the-shell-prime-video-estreia-julho"
-                }
-              ]
-            },
-            {
-              "text": "Katsuhiro Otomo anuncia estúdio e pode lançar novo anime de Akira",
-              "runs": [
-                {
-                  "text": "Katsuhiro Otomo anuncia estúdio e pode lançar novo anime de Akira",
-                  "href": "https://animenew.com.br/novo-anime-akira-otomo-estudio"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A série estreou em 7 de julho de 2026, com produção do Science Saru e exibição pelo Prime Video. Os longas abaixo estão em ordem de lançamento, e não de qualidade. A seleção é do AnimeNew.",
-          "runs": [
-            {
-              "text": "A série estreou em 7 de julho de 2026, com produção do "
-            },
-            {
-              "text": "Science Saru",
-              "href": "https://animenew.com.br/tag/science-saru"
-            },
-            {
-              "text": " e exibição pelo Prime Video. Os longas abaixo estão em ordem de lançamento, e não de qualidade. A seleção é do AnimeNew."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/06/The-Ghost-in-the-Shell-ganha-estreia-global-na-Prime-Video.webp",
-          "alt": "Motoko Kusanagi na série The Ghost in the Shell, de 2026"
-        },
-        {
-          "type": "heading",
-          "text": "Lista de filmes de anime cyberpunk",
-          "runs": [
-            {
-              "text": "Lista de filmes de anime cyberpunk"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "heading",
-          "text": "Akira (1988)",
-          "runs": [
-            {
-              "text": "Akira (1988)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/akira-anime.webp",
-          "alt": "Tetsuo em cena do filme Akira"
-        },
-        {
-          "type": "paragraph",
-          "text": "Em Neo-Tóquio, o motoqueiro Kaneda tenta salvar o amigo Tetsuo, que desenvolve poderes psíquicos depois de um acidente e vira alvo de um projeto militar.",
-          "runs": [
-            {
-              "text": "Em Neo-Tóquio, o motoqueiro Kaneda tenta salvar o amigo Tetsuo, que desenvolve poderes psíquicos depois de um acidente e vira alvo de um projeto militar.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Katsuhiro Otomo adaptou o próprio mangá. O filme ajudou a popularizar a animação japonesa no Ocidente e é o melhor ponto de partida da lista.",
-          "runs": [
-            {
-              "text": "Katsuhiro Otomo",
-              "href": "https://animenew.com.br/tag/katsuhiro-otomo"
-            },
-            {
-              "text": " adaptou o próprio "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": ". O filme ajudou a popularizar a animação japonesa no Ocidente e é o melhor ponto de partida da lista."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Patlabor 2: The Movie (1993)",
-          "runs": [
-            {
-              "text": "Patlabor 2: The Movie (1993)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Um míssil destrói uma ponte de Yokohama, e o Japão entra em estado de alerta. A Seção de Veículos Especiais 2 investiga quem quer empurrar o país para uma guerra.",
-          "runs": [
-            {
-              "text": "Um míssil destrói uma ponte de Yokohama, e o Japão entra em estado de alerta. A Seção de Veículos Especiais 2 investiga quem quer empurrar o país para uma guerra.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Os robôs de Patlabor aparecem pouco. O foco está na política e na informação manipulada, temas que o diretor retomaria dois anos depois.",
-          "runs": [
-            {
-              "text": "Os robôs de "
-            },
-            {
-              "text": "Patlabor",
-              "href": "https://animenew.com.br/tag/patlabor"
-            },
-            {
-              "text": " aparecem pouco. O foco está na política e na informação manipulada, temas que o diretor retomaria dois anos depois."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ghost in the Shell (1995)",
-          "runs": [
-            {
-              "text": "Ghost in the Shell (1995)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "A major Motoko Kusanagi, agente com corpo quase todo cibernético, persegue um hacker conhecido como Mestre dos Fantoches. A investigação a leva a questionar a própria identidade.",
-          "runs": [
-            {
-              "text": "A major Motoko Kusanagi, agente com corpo quase todo cibernético, persegue um hacker conhecido como Mestre dos Fantoches. A investigação a leva a questionar a própria identidade.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O longa de Mamoru Oshii adapta o mangá de Masamune Shirow e foi uma das influências de Matrix. Para quem viu só a série nova, a mudança de tom chama a atenção.",
-          "runs": [
-            {
-              "text": "O longa de "
-            },
-            {
-              "text": "Mamoru Oshii",
-              "href": "https://animenew.com.br/tag/mamoru-oshii"
-            },
-            {
-              "text": " adapta o mangá de Masamune Shirow e foi uma das influências de Matrix. Para quem viu só a série nova, a mudança de tom chama a atenção."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Metropolis (2001)",
-          "runs": [
-            {
-              "text": "Metropolis (2001)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2023/01/Osamu-Tezukas-Metropolis.jpg",
-          "alt": "Tima em cena do filme Metropolis"
-        },
-        {
-          "type": "paragraph",
-          "text": "Em uma cidade dividida em níveis, humanos e robôs vivem em conflito. O jovem Kenichi conhece Tima, uma androide que não sabe o que é.",
-          "runs": [
-            {
-              "text": "Em uma cidade dividida em níveis, humanos e robôs vivem em conflito. O jovem Kenichi conhece Tima, uma androide que não sabe o que é.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O filme parte de um mangá de Osamu Tezuka e tem roteiro de Katsuhiro Otomo. O visual retrô e a trilha de jazz o separam dos outros títulos.",
-          "runs": [
-            {
-              "text": "O filme parte de um mangá de "
-            },
-            {
-              "text": "Osamu Tezuka",
-              "href": "https://animenew.com.br/tag/osamu-tezuka"
-            },
-            {
-              "text": " e tem roteiro de Katsuhiro Otomo. O visual retrô e a trilha de jazz o separam dos outros títulos."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Ghost in the Shell 2: Innocence (2004)",
-          "runs": [
-            {
-              "text": "Ghost in the Shell 2: Innocence (2004)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Batou investiga androides que mataram seus donos e descobre o que existe por trás da empresa que os fabrica.",
-          "runs": [
-            {
-              "text": "Batou investiga androides que mataram seus donos e descobre o que existe por trás da empresa que os fabrica.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A continuação disputou a Palma de Ouro no Festival de Cannes. É mais lenta e filosófica, então vale assistir logo depois do primeiro filme, também da Production I.G.",
-          "runs": [
-            {
-              "text": "A continuação disputou a Palma de Ouro no Festival de Cannes. É mais lenta e filosófica, então vale assistir logo depois do primeiro filme, também da "
-            },
-            {
-              "text": "Production I.G",
-              "href": "https://animenew.com.br/tag/production-i-g"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Expelled from Paradise (2014)",
-          "runs": [
-            {
-              "text": "Expelled from Paradise (2014)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/09/Expelled-from-Paradise-sequencia-ganha-novo-video.webp",
-          "alt": "Angela Balzac, protagonista de Expelled from Paradise"
-        },
-        {
-          "type": "paragraph",
-          "text": "A maior parte da humanidade vive como dados em um mundo virtual. A agente Angela Balzac recebe um corpo e desce à Terra para encontrar um invasor do sistema.",
-          "runs": [
-            {
-              "text": "A maior parte da humanidade vive como dados em um mundo virtual. A agente Angela Balzac recebe um corpo e desce à Terra para encontrar um invasor do sistema.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O roteiro é de Gen Urobuchi, de Psycho-Pass. Expelled from Paradise é o mais leve da lista e ganhou uma continuação, Resonance, lançada no Japão em 13 de novembro de 2026.",
-          "runs": [
-            {
-              "text": "O roteiro é de Gen Urobuchi, de Psycho-Pass. "
-            },
-            {
-              "text": "Expelled from Paradise",
-              "href": "https://animenew.com.br/tag/expelled-from-paradise"
-            },
-            {
-              "text": " é o mais leve da lista e ganhou uma continuação, Resonance, lançada no Japão em 13 de novembro de 2026."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "BLAME! (2017)",
-          "runs": [
-            {
-              "text": "BLAME! (2017)"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2025/05/Anime-BLAME.webp",
-          "alt": "Ilustração da cidade de BLAME!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Em uma cidade que cresce sem controle, máquinas caçam os humanos que restaram. Um grupo de sobreviventes encontra Killy, um andarilho em busca de um gene capaz de deter o sistema.",
-          "runs": [
-            {
-              "text": "Em uma cidade que cresce sem controle, máquinas caçam os humanos que restaram. Um grupo de sobreviventes encontra Killy, um andarilho em busca de um gene capaz de deter o sistema.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A Polygon Pictures levou o mangá de Tsutomu Nihei para a Netflix em computação gráfica. É a opção mais próxima da ação e do terror.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Polygon Pictures",
-              "href": "https://animenew.com.br/tag/polygon-pictures"
-            },
-            {
-              "text": " levou o mangá de Tsutomu Nihei para a "
-            },
-            {
-              "text": "Netflix",
-              "href": "https://animenew.com.br/tag/netflix"
-            },
-            {
-              "text": " em computação gráfica. É a opção mais próxima da ação e do terror."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Por onde começar?",
-          "runs": [
-            {
-              "text": "Por onde começar?"
-            }
-          ],
-          "level": 2
-        },
-        {
-          "type": "paragraph",
-          "text": "Para conhecer o gênero, comece por Akira e pelo primeiro Ghost in the Shell. Quem prefere ação pode ir direto a BLAME!. Mais sugestões estão nas seções de cinema e animes.",
-          "runs": [
-            {
-              "text": "Para conhecer o gênero, comece por Akira e pelo primeiro Ghost in the Shell. Quem prefere ação pode ir direto a BLAME!. Mais sugestões estão nas seções de "
-            },
-            {
-              "text": "cinema",
-              "href": "https://animenew.com.br/cinema"
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "animes",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: GameRant",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "GameRant",
-              "href": "https://gamerant.com/best-cyberpunk-anime-films-ghost-in-the-shell/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em 7 filmes de anime cyberpunk para ver após Ghost in the Shell.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "7 filmes de anime cyberpunk para ver após Ghost in the Shell",
-              "href": "https://animenew.com.br/filmes-de-anime-cyberpunk/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-22T23:55:50.000Z",
-      "updatedAt": "2026-12-22T23:55:50.000Z",
-      "expiresAt": "2026-12-29T23:55:50.000Z",
-      "category": "Notícias",
-      "eventType": "OTHER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/filmes-de-anime-cyberpunk",
-          "publishedAt": "2026-12-22T23:55:50.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 3,
-      "wordCount": 568,
-      "qualityScore": 1,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 34,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 5,
-        "embedCount": 0,
         "sourcePagesRead": 0
       }
     },
