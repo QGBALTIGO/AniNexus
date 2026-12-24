@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T09:12:40.011Z",
+  "generatedAt": "2026-12-24T16:33:03.681Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -37,13 +37,11 @@
     {
       "key": "ANIMENEW",
       "name": "AnimeNew",
-      "ok": false,
+      "ok": true,
       "enabled": true,
-      "count": 0,
-      "mode": "failed",
-      "errors": [
-        "This operation was aborted"
-      ]
+      "count": 10,
+      "mode": "rss-full",
+      "errors": []
     },
     {
       "key": "GNEWS",
@@ -56,20 +54,4083 @@
     }
   ],
   "stats": {
-    "collected": 34,
-    "grouped": 15,
-    "published": 15,
-    "newStories": 15,
-    "fullArticles": 15,
+    "collected": 44,
+    "grouped": 27,
+    "published": 27,
+    "newStories": 27,
+    "fullArticles": 27,
     "previewArticles": 0,
-    "avgWords": 405,
-    "withHeroImage": 15,
-    "withOrderedMedia": 13,
+    "avgWords": 350,
+    "withHeroImage": 24,
+    "withOrderedMedia": 25,
     "skippedTranslation": 0,
-    "skippedQuality": 18,
-    "durationMs": 18091
+    "skippedQuality": 16,
+    "durationMs": 10085
   },
   "items": [
+    {
+      "id": "jbox-1636ed70",
+      "slug": "anime-de-that-time-i-got-reincarnated-as-a-slime-clayman-s-revenge-estreia-em-abril-de-2027-jbox-1636ed70",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Animê de ‘That Time I Got Reincarnated as a Slime: Clayman’s Revenge’ estreia em abril de 2027",
+      "originalTitle": "Animê de ‘That Time I Got Reincarnated as a Slime: Clayman’s Revenge’ estreia em abril de 2027",
+      "summary": "Fãs de That Time I Got Reincarnated as a Slime seguem sem passar vontade. A Bandai Namco Filmworks anunciou que o mangá spin-off That Time I Got Reincarnated as a Slime: Clayman’s Revenge, focado em um dos vilões mais icônicos da série, será adaptado em animê, com estreia prevista já para a temporada de abril de 2027. O ator de voz Takehito Koyasu retorna como o personagem.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "4ª temporada de tensura",
+        "isekai do slime",
+        "spin-off do anime do slime",
+        "That Time I Got Reincarnated as a Slime",
+        "That Time I Got Reincarnated as a Slime: Clayman's Revenge",
+        "vilão do anime do slime"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/anime-de-that-time-i-got-reincarnated-as-a-slime-claymans-revenge-estreia-em-abril-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/anime-de-that-time-i-got-reincarnated-as-a-slime-claymans-revenge-estreia-em-abril-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/clayman-spin-off-destacada.jpg",
+      "mediaQuery": "Animê de ‘That Time I Got Reincarnated as a Slime: Clayman’s Revenge’ estreia em abril de 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-ClaymanRevenge-poster1.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime: Clayman's Revenge mostrando vários personagens.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-ClaymanRevenge-poster2.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime: Clayman's Revenge mostrando um homem de terno branco com uma taça de vinho olhando por uma janela.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-poster4temporada.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime contendo várias cartas de baralho, com uma com o protagonista (um rapaz de longos cabelos azuis usando um traje medieval) se destacando.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/ybBZKg8Mnk0"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Fãs de That Time I Got Reincarnated as a Slime seguem sem passar vontade. A Bandai Namco Filmworks anunciou que o mangá spin-off That Time I Got Reincarnated as a Slime: Clayman’s Revenge, focado em um dos vilões mais icônicos da série, será adaptado em animê, com estreia prevista já para a temporada de abril de 2027. O ator de voz Takehito Koyasu retorna como o personagem.",
+          "runs": [
+            {
+              "text": "Fãs de "
+            },
+            {
+              "text": "That Time I Got Reincarnated as a Slime",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " seguem sem passar vontade. A "
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " anunciou que o mangá "
+            },
+            {
+              "text": "spin-off",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "That Time I Got Reincarnated as a Slime: Clayman’s Revenge",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", focado em um dos vilões mais icônicos da série, será adaptado em animê, com estreia prevista já para a temporada de "
+            },
+            {
+              "text": "abril de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O ator de voz "
+            },
+            {
+              "text": "Takehito Koyasu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retorna como o personagem."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Confira o trailer e as duas imagens promocionais divulgadas:",
+          "runs": [
+            {
+              "text": "Confira o trailer e as duas imagens promocionais divulgadas:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=ybBZKg8Mnk0",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/ybBZKg8Mnk0"
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-ClaymanRevenge-poster1.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime: Clayman's Revenge mostrando vários personagens."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Bandai Namco Filmworks/Divulgação",
+          "runs": [
+            {
+              "text": "Imagem: Bandai Namco Filmworks/Divulgação"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-ClaymanRevenge-poster2.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime: Clayman's Revenge mostrando um homem de terno branco com uma taça de vinho olhando por uma janela."
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção é dirigida por Kentaro Sugimoto (de Blue Lock e Laid-Back Camp) e produzida no estúdio 8-Bit. O roteiro é de Yuji Haibara, que já havia sido responsável pelo design gráfico de trabalhos anteriores da franquia. Já Asumi Hashimoto e Hideki Sakai assinam o design dos personagens.",
+          "runs": [
+            {
+              "text": "A produção é dirigida por "
+            },
+            {
+              "text": "Kentaro Sugimoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (de "
+            },
+            {
+              "text": "Blue Lock",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Laid-Back Camp",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") e produzida no estúdio "
+            },
+            {
+              "text": "8-Bit",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O roteiro é de "
+            },
+            {
+              "text": "Yuji Haibara",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que já havia sido responsável pelo design gráfico de trabalhos anteriores da franquia. Já "
+            },
+            {
+              "text": "Asumi Hashimoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Hideki Sakai",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " assinam o design dos personagens."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Na trama, após os acontecimentos do Festival Walpurgis, o destino do Mestre das Marionetes parecia estar selado, mas uma reviravolta permite que sua história tenha mais um capítulo. A obra também conta com a participação de Fuse, criador da série original.",
+          "runs": [
+            {
+              "text": "Na trama, após os acontecimentos do Festival Walpurgis, o destino do Mestre das Marionetes parecia estar selado, mas uma reviravolta permite que sua história tenha mais um capítulo. A obra também conta com a participação de Fuse, criador da série original."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá também é escrito por Fuse e é ilustrado por Wataru Kajika, sendo publicado desde 2022 na revista Monthly Shonen Sirius, da editora Kodansha. Até então, já reúne 9 volumes compilados. Aqui no Brasil, ele ainda não foi publicado ou anunciado por nenhuma editora.",
+          "runs": [
+            {
+              "text": "O mangá também é escrito por "
+            },
+            {
+              "text": "Fuse",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e é ilustrado por "
+            },
+            {
+              "text": "Wataru Kajika",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", sendo publicado desde 2022 na revista "
+            },
+            {
+              "text": "Monthly Shonen Sirius",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da editora "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Até então, já reúne 9 volumes compilados. Aqui no Brasil, ele ainda não foi publicado ou anunciado por nenhuma editora."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/tensura-poster4temporada.jpg",
+          "alt": "Imagem: pôster do animê That Time I Got Reincarnated as a Slime contendo várias cartas de baralho, com uma com o protagonista (um rapaz de longos cabelos azuis usando um traje medieval) se destacando."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ainda dentro da franquia, também foram anunciadas datas para os próximos cours da quarta temporada. A Bandai Namco Filmworks divulgou um novo teaser visual do terceiro cour da série principal (a imagem acima) e confirmou que os episódios finais serão exibidos em julho de 2027 e abril de 2028, respectivamente. O terceiro e o quarto cours serão transmitidos em sequência a partir de julho de 2027, enquanto o quinto e último está previsto para abril de 2028.",
+          "runs": [
+            {
+              "text": "Ainda dentro da franquia, também foram anunciadas datas para os próximos "
+            },
+            {
+              "text": "cours",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " da quarta temporada. A Bandai Namco Filmworks divulgou um novo teaser visual do terceiro "
+            },
+            {
+              "text": "cour",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " da série principal (a imagem acima) e confirmou que os episódios finais serão exibidos em "
+            },
+            {
+              "text": "julho de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "abril de 2028",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", respectivamente. O terceiro e o quarto "
+            },
+            {
+              "text": "cours",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " serão transmitidos em sequência a partir de julho de 2027, enquanto o quinto e último está previsto para abril de 2028."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That Time I Got Reincarnated as a Slime (Tensei Shitara slime Datta Ken) é uma espécie de Game of Thrones dos animês isekai. Na trama, após ser assassinado, o japonês Satoru Mikami renasce em um mundo de fantasia medieval como Rimuru, uma slime com habilidades especiais que permitem absorver outras criaturas e adquirir seus poderes. Depois de fazer amizade com o dragão das tempestades Veldora e absorvê-lo, o protagonista passa a reunir diferentes raças de monstros sob sua liderança. Assim, começa a construir Tempest, uma nação onde goblins, onis, elfos, ogros, fadas e outras criaturas podem viver em comunidade, desenvolver suas habilidades e encontrar um lugar no mundo.",
+          "runs": [
+            {
+              "text": "That Time I Got Reincarnated as a Slime",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Tensei Shitara slime Datta Ken",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") é uma espécie de "
+            },
+            {
+              "text": "Game of Thrones",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " dos animês "
+            },
+            {
+              "text": "isekai",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Na trama, após ser assassinado, o japonês Satoru Mikami renasce em um mundo de fantasia medieval como Rimuru, uma slime com habilidades especiais que permitem absorver outras criaturas e adquirir seus poderes. Depois de fazer amizade com o dragão das tempestades Veldora e absorvê-lo, o protagonista passa a reunir diferentes raças de monstros sob sua liderança. Assim, começa a construir Tempest, uma nação onde goblins, onis, elfos, ogros, fadas e outras criaturas podem viver em comunidade, desenvolver suas habilidades e encontrar um lugar no mundo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Com o crescimento de Tempest, Rimuru e seus companheiros passam a chamar a atenção de figuras poderosas, incluindo reis, líderes religiosos e lordes demônios, que veem a expansão da nação como uma ameaça aos próprios interesses. Após os conflitos que marcaram a terceira temporada, o protagonista dá continuidade ao desenvolvimento de seu território, investindo em infraestrutura, comércio e atrações para visitantes. Na quarta temporada, esse avanço também atrai a oposição de uma influente família humana, que pretende manter o controle das nações e de suas atividades comerciais.",
+          "runs": [
+            {
+              "text": "Com o crescimento de Tempest, Rimuru e seus companheiros passam a chamar a atenção de figuras poderosas, incluindo reis, líderes religiosos e lordes demônios, que veem a expansão da nação como uma ameaça aos próprios interesses. Após os conflitos que marcaram a terceira temporada, o protagonista dá continuidade ao desenvolvimento de seu território, investindo em infraestrutura, comércio e atrações para visitantes. Na quarta temporada, esse avanço também atrai a oposição de uma influente família humana, que pretende manter o controle das nações e de suas atividades comerciais."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Originalmente, ele é uma web novel escrita por Fuse e publicada entre 2013 e 2016 no site Shosetsuka ni Naro. Mais tarde, ganhou uma light novel com ilustrações de Mitz Vah publicada pela Micro Magazine entre 2014 e 2025, com 23 volumes. O mangá, ilustrado por Taiki Kawakami, está em publicação desde 2015 na revista Monthly Shonen Sirius, da editora Kodansha, já tendo rendido 33 volumes (publicados por aqui pela editora JBC). Além desse mangá principal, já rolaram vários outros spin-offs. O animê e seus OVAs, produzido pelo estúdio 8-Bit, estreou em 2018 e já está em sua quarta temporada, exibido aqui com opção de dublagem em português na Crunchyroll. E dois filmes animados já foram lançados: That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond (2022) e That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea (2026).",
+          "runs": [
+            {
+              "text": "Originalmente, ele é uma "
+            },
+            {
+              "text": "web novel",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " escrita por Fuse e publicada entre 2013 e 2016 no site"
+            },
+            {
+              "text": " Shosetsuka ni Naro",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". Mais tarde, ganhou uma "
+            },
+            {
+              "text": "light novel",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " com ilustrações de Mitz Vah publicada pela Micro Magazine entre 2014 e 2025, com 23 volumes. O mangá, ilustrado por Taiki Kawakami, está em publicação desde 2015 na revista"
+            },
+            {
+              "text": " Monthly Shonen Sirius",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da editora Kodansha, já tendo rendido 33 volumes (publicados por aqui pela editora JBC). Além desse mangá principal, já rolaram vários outros "
+            },
+            {
+              "text": "spin-offs",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". O animê e seus OVAs, produzido pelo estúdio 8-Bit, estreou em 2018 e já está em sua quarta temporada, exibido aqui com opção de dublagem em português na Crunchyroll. E dois filmes animados já foram lançados: "
+            },
+            {
+              "text": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " (2022) e "
+            },
+            {
+              "text": "That Time I Got Reincarnated as a Slime the Movie: Tears of the Azure Sea",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " (2026)."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial de That Time I Got Reincarnated as a Slime",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Site oficial de That Time I Got Reincarnated as a Slime",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.ten-sura.com/news/anime/clayman-anime/news/post/12173"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T16:01:33.000Z",
+      "updatedAt": "2026-12-24T16:04:40.000Z",
+      "expiresAt": "2026-12-31T16:01:33.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/anime-de-that-time-i-got-reincarnated-as-a-slime-claymans-revenge-estreia-em-abril-de-2027",
+          "publishedAt": "2026-12-24T16:01:33.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 4,
+      "wordCount": 662,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 17,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 3,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-678a589d",
+      "slug": "dan-da-dan-3-temporada-ganha-data-e-filme-e-anunciado-jbox-678a589d",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Dan Da Dan: 3ª temporada ganha data e filme é anunciado",
+      "originalTitle": "Dan Da Dan: 3ª temporada ganha data e filme é anunciado",
+      "summary": "Foi anunciado durante a Jump Festa 2027 que a terceira temporada de Dan Da Dan estreia em julho de 2027. Além da nova fase do animê, um filme também foi anunciado no evento.",
+      "author": "Teke",
+      "tags": [
+        "Anime",
+        "Cinema",
+        "3ª temporada de Dandadan",
+        "dan da dan",
+        "Dandadan",
+        "filme de dandadan"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/dan-da-dan-3a-temporada-ganha-data-e-filme-e-anunciado",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/dan-da-dan-3a-temporada-ganha-data-e-filme-e-anunciado",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2025/10/dandadanoque-destacada.jpg",
+      "mediaQuery": "Dan Da Dan: 3ª temporada ganha data e filme é anunciado",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/dandadan-3a-temporada-poster.jpg",
+          "alt": "imagem: pôster da 3ª temporada de 'Dan Da Dan'. Os protagonistas Momo e Okarun aparecem juntos às personagens Vamola, uma garota usando roupa de kaiju, e Reiko, que representa a lenda urbana da mulher da boca cortada.",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/dandadan-filme-poster.jpg",
+          "alt": "imagem: Okarun, Momo e Zuma juntos no pôster do filme de 'Dan Da Dan'.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi anunciado durante a Jump Festa 2027 que a terceira temporada de Dan Da Dan estreia em julho de 2027. Além da nova fase do animê, um filme também foi anunciado no evento.",
+          "runs": [
+            {
+              "text": "Foi anunciado durante a Jump Festa 2027 que a terceira temporada de "
+            },
+            {
+              "text": "Dan Da Dan",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " estreia em "
+            },
+            {
+              "text": "julho de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Além da nova fase do animê, um filme também foi anunciado no evento."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuya Wakano (filmes de Donten ni Warau) assume a direção da nova temporada, substituindo Fuuga Yamashiro e Abel Gongora, responsáveis por ambas as fases anteriores. Masamichi Ishiyama (SANDA) agora cuida do design de personagens no lugar de Naoyuki Onda. Hiroshi Seko retorna para coordenação do roteiro e kensuke ushio é responsável mais uma vez pela trilha sonora. O estúdio Science SARU continua na produção da animação.",
+          "runs": [
+            {
+              "text": "Tetsuya Wakano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (filmes de "
+            },
+            {
+              "text": "Donten ni Warau",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") assume a direção da nova temporada, substituindo Fuuga Yamashiro e Abel Gongora, responsáveis por ambas as fases anteriores. "
+            },
+            {
+              "text": "Masamichi Ishiyama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "SANDA",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") agora cuida do design de personagens no lugar de Naoyuki Onda. "
+            },
+            {
+              "text": "Hiroshi Seko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " retorna para coordenação do roteiro e "
+            },
+            {
+              "text": "kensuke ushio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " é responsável mais uma vez pela trilha sonora. O estúdio "
+            },
+            {
+              "text": "Science SARU",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " continua na produção da animação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Dois novos nomes foram confirmados para o elenco da temporada, sendo eles:",
+          "runs": [
+            {
+              "text": "Dois novos nomes foram confirmados para o elenco da temporada, sendo eles:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Konomi Kohara (Chika em Kaguya-sama: Love is War) como Vamola",
+              "runs": [
+                {
+                  "text": "Konomi Kohara ",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": "(Chika em "
+                },
+                {
+                  "text": "Kaguya-sama: Love is War",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Vamola",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Yuu Kobayashi (Noi em Dorohedoro) como Reiko Kawashima",
+              "runs": [
+                {
+                  "text": "Yuu Kobayashi",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " (Noi em "
+                },
+                {
+                  "text": "Dorohedoro",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ") como "
+                },
+                {
+                  "text": "Reiko Kawashima",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/dandadan-3a-temporada-poster.jpg",
+          "alt": "imagem: pôster da 3ª temporada de 'Dan Da Dan'. Os protagonistas Momo e Okarun aparecem juntos às personagens Vamola, uma garota usando roupa de kaiju, e Reiko, que representa a lenda urbana da mulher da boca cortada."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Shueisha/Comitê de produção do animê",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Shueisha/Comitê de produção do animê"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Já o filme de Dan Da Dan tem estreia prevista para 2028 e vai adaptar o Arco de Zuma. Fuuga Yamashiro sai da série de TV, mas está responsável pela direção do longa-metragem, produção que também conta com Masamichi Ishiyama no design de personagens e o estúdio Science SARU sendo responsável pela animação.",
+          "runs": [
+            {
+              "text": "Já o filme de "
+            },
+            {
+              "text": "Dan Da Dan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " tem estreia prevista para "
+            },
+            {
+              "text": "2028",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e vai adaptar o "
+            },
+            {
+              "text": "Arco de Zuma",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". "
+            },
+            {
+              "text": "Fuuga Yamashiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " sai da série de TV, mas está responsável pela direção do longa-metragem, produção que também conta com Masamichi Ishiyama no design de personagens e o estúdio Science SARU sendo responsável pela animação."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/dandadan-filme-poster.jpg",
+          "alt": "imagem: Okarun, Momo e Zuma juntos no pôster do filme de 'Dan Da Dan'."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dan Da Dan segue a história de Momo Ayase, uma estudante que acredita em fantasmas, mas não em alienígenas. Já seu amigo, Okarun, acredita em aliens, mas não em fantasmas. Para descobrir quem está certo, eles visitam lugares associados a fenômenos sobrenaturais, e descobrem que ambas as entidades existem. A publicação foi iniciada em 6 de abril de 2021, na Shonen Jump+ (em japonês), e conta até o momento com 27 volumes lançados em formato compilado. A Panini publica a obra no Brasil",
+          "runs": [
+            {
+              "text": "Dan Da Dan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " segue a história de Momo Ayase, uma estudante que acredita em fantasmas, mas não em alienígenas. Já seu amigo, Okarun, acredita em aliens, mas não em fantasmas. Para descobrir quem está certo, eles visitam lugares associados a fenômenos sobrenaturais, e descobrem que ambas as entidades existem. A publicação foi iniciada em 6 de abril de 2021, na"
+            },
+            {
+              "text": " Shonen Jump+ ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "(em japonês), e conta até o momento com 27 volumes lançados em formato compilado. A "
+            },
+            {
+              "text": "Panini",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publica a obra no Brasil"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O animê começou a ser lançado em 2024, e atualmente contra com duas temporadas disponíveis. No Brasil, os episódios podem ser conferidos na Netflix e Crunchyroll, com dublagens diferentes em cada plataforma, além do HBO Max e pelo canal Adult Swim (nesses é a mesma dublagem da Netflix).",
+          "runs": [
+            {
+              "text": "O animê começou a ser lançado em 2024, e atualmente contra com duas temporadas disponíveis. No Brasil, os episódios podem ser conferidos na "
+            },
+            {
+              "text": "Netflix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com dublagens diferentes em cada plataforma, além do "
+            },
+            {
+              "text": "HBO Max",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e pelo canal"
+            },
+            {
+              "text": " Adult Swim",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (nesses é a mesma dublagem da Netflix)."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Dan Da Dan (site oficial)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Dan Da Dan (site oficial)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://anime-dandadan.com/en/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T15:18:11.000Z",
+      "updatedAt": "2026-12-24T15:22:21.000Z",
+      "expiresAt": "2026-12-31T15:18:11.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/dan-da-dan-3a-temporada-ganha-data-e-filme-e-anunciado",
+          "publishedAt": "2026-12-24T15:18:11.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 342,
+      "qualityScore": 0.984,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-b270bca3",
+      "slug": "the-demons-are-planning-something-good-ganha-lancamento-animenew-b270bca3",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "The Demons Are Planning Something Good ganha lançamento",
+      "originalTitle": "The Demons Are Planning Something Good ganha lançamento",
+      "summary": "The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru) estreia em abril de 2027. A Kadokawa confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do anime.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Ma no Mono-tachi wa Kuwadateru",
+        "The Demons Are Planning Something Good",
+        "TNK"
+      ],
+      "url": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
+      "sourceUrl": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
+      "image": "",
+      "mediaQuery": "The Demons Are Planning Something Good ganha lançamento",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru) estreia em abril de 2027. A Kadokawa confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do anime.",
+          "runs": [
+            {
+              "text": "The Demons Are Planning Something Good",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Ma no Mono-tachi wa Kuwadater",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "u) estreia em abril de 2027. A "
+            },
+            {
+              "text": "Kadokawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Anime The Demons Are Planning Something Good estreia em 2027",
+              "runs": [
+                {
+                  "text": "Anime The Demons Are Planning Something Good estreia em 2027",
+                  "href": "https://animenew.com.br/the-demons-are-planning-something-good-anime-2027"
+                }
+              ]
+            },
+            {
+              "text": "Ma no Mono-tachi wa Kuwadateru ganha anime",
+              "runs": [
+                {
+                  "text": "Ma no Mono-tachi wa Kuwadateru ganha anime",
+                  "href": "https://animenew.com.br/ma-no-mono-tachi-wa-kuwadateru-ganha-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=N6N8QLyu6v4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hiroyuki Yoshino dubla Hypnoeye, Shūichirō Umeda interpreta Metamoworm e Hikaru Tōno dá voz a Shirley. Junichi Suwabe, Wakana Kuramochi e Haruka Shiraishi já estavam confirmados como Lord Mercy-Snare, Letze e Melisha.",
+          "runs": [
+            {
+              "text": "Hiroyuki Yoshino",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dubla "
+            },
+            {
+              "text": "Hypnoeye",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Shūichirō Umeda",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta "
+            },
+            {
+              "text": "Metamoworm",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Hikaru Tōno",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dá voz a Shirley. "
+            },
+            {
+              "text": "Junichi Suwabe",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Wakana Kuramochi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Haruka Shiraishi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " já estavam confirmados como Lord "
+            },
+            {
+              "text": "Mercy-Snare",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Letze e Melisha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História da comédia",
+          "runs": [
+            {
+              "text": "História da comédia"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Manter um exército das trevas dá trabalho. Para impedir que os heróis cheguem ao chefe final sem dificuldades, os subordinados do Rei Demônio pesquisam armadilhas e criaturas cada vez mais inusitadas. Entre os projetos estão tentáculos e uma gosma que derrete apenas roupas.",
+          "runs": [
+            {
+              "text": "Manter um exército das trevas dá trabalho. Para impedir que os heróis cheguem ao chefe final sem dificuldades, os subordinados do Rei Demônio pesquisam armadilhas e criaturas cada vez mais inusitadas. Entre os projetos estão tentáculos e uma gosma que derrete apenas roupas.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Produção do anime",
+          "runs": [
+            {
+              "text": "Produção do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuya Asaoka dirige a série no estúdio TNK, com composição de Kazuyuki Fudeyasu e design de personagens de Hiraku Kaneko. Os três trabalharam juntos em Immoral Guild.",
+          "runs": [
+            {
+              "text": "Takuya Asaoka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige a série no estúdio "
+            },
+            {
+              "text": "TNK",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com composição de Kazuyuki Fudeyasu e design de personagens de "
+            },
+            {
+              "text": "Hiraku Kaneko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Os três trabalharam juntos em Immoral Guild."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Takuji Katō começou a publicar a história no Twitter em 2022. O mangá, com ilustrações de Gashigashi, é serializado desde março de 2023 no DraDra Sharp#, da Kadokawa, e chegou ao quarto volume em julho.",
+          "runs": [
+            {
+              "text": "Takuji Katō",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " começou a publicar a história no Twitter em 2022. O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": ", com ilustrações de "
+            },
+            {
+              "text": "Gashigashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", é serializado desde março de 2023 no "
+            },
+            {
+              "text": "DraDra Sharp#",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da "
+            },
+            {
+              "text": "Kadokawa",
+              "href": "https://animenew.com.br/tag/kadokawa/"
+            },
+            {
+              "text": ", e chegou ao quarto volume em julho."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://manomono-anime.com/news/20261224/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Demons Are Planning Something Good ganha lançamento.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "The Demons Are Planning Something Good ganha lançamento",
+              "href": "https://animenew.com.br/the-demons-are-planning-something-good-abril/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T14:17:23.000Z",
+      "updatedAt": "2026-12-24T14:17:23.000Z",
+      "expiresAt": "2026-12-31T14:17:23.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
+          "publishedAt": "2026-12-24T14:17:23.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 218,
+      "qualityScore": 0.828,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-f2bed16f",
+      "slug": "arcanadea-revela-musicas-tema-do-novo-anime-animenew-f2bed16f",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Arcanadea revela músicas-tema do novo anime",
+      "originalTitle": "Arcanadea revela músicas-tema do novo anime",
+      "summary": "Arcanadea teve o trailer principal divulgado nesta quinta-feira (24). O vídeo do anime apresenta a abertura “Dear You”, cantada por Sou, e o encerramento “Aimuchi”, da banda SILENT SIREN.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Arcanadea",
+        "Crunchyroll",
+        "Yokohama Animation Lab"
+      ],
+      "url": "https://animenew.com.br/arcanadea-trailer-principal-musicas-tema",
+      "sourceUrl": "https://animenew.com.br/arcanadea-trailer-principal-musicas-tema",
+      "image": "",
+      "mediaQuery": "Arcanadea revela músicas-tema do novo anime",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/x5BeCkbyLWs"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Arcanadea teve o trailer principal divulgado nesta quinta-feira (24). O vídeo do anime apresenta a abertura “Dear You”, cantada por Sou, e o encerramento “Aimuchi”, da banda SILENT SIREN.",
+          "runs": [
+            {
+              "text": "Arcanadea",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " teve o trailer principal divulgado nesta quinta-feira (24). O vídeo do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " apresenta a abertura “Dear You”, cantada por "
+            },
+            {
+              "text": "Sou",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", e o encerramento “Aimuchi”, da banda "
+            },
+            {
+              "text": "SILENT SIREN",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Arcanadea revela elenco e estreia para janeiro de 2027",
+              "runs": [
+                {
+                  "text": "Arcanadea revela elenco e estreia para janeiro de 2027",
+                  "href": "https://animenew.com.br/arcanadea-anime-estreia-janeiro-2027"
+                }
+              ]
+            },
+            {
+              "text": "Isshiki-san: Novo trailer revela tema de encerramento",
+              "runs": [
+                {
+                  "text": "Isshiki-san: Novo trailer revela tema de encerramento",
+                  "href": "https://animenew.com.br/novo-trailer-de-isshiki-san-tema-de-encerramento"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=x5BeCkbyLWs",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/x5BeCkbyLWs"
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção se baseia na linha de garotas em plástico para montar da Kotobukiya, lançada em dezembro de 2021. A franquia já havia passado de 500 mil unidades distribuídas em junho de 2025.",
+          "runs": [
+            {
+              "text": "A produção se baseia na linha de garotas em plástico para montar da "
+            },
+            {
+              "text": "Kotobukiya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", lançada em dezembro de 2021. A franquia já havia passado de 500 mil unidades distribuídas em junho de 2025."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Arcanadea",
+          "runs": [
+            {
+              "text": "História de Arcanadea"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Em um futuro próximo, a descoberta das Partículas Arcana pela Eden Industries acelera o avanço da tecnologia. Entre as novidades está o servidor virtual Eden, onde funciona o VRMMO de fantasia ARCANADEA. Após uma explosão na empresa, o mundo passa a registrar clima anormal, falhas de comunicação, desaparecimentos e pessoas com capacidades físicas ampliadas.",
+          "runs": [
+            {
+              "text": "Em um futuro próximo, a descoberta das Partículas Arcana pela Eden Industries acelera o avanço da tecnologia. Entre as novidades está o servidor virtual Eden, onde funciona o VRMMO de fantasia ARCANADEA. Após uma explosão na empresa, o mundo passa a registrar clima anormal, falhas de comunicação, desaparecimentos e pessoas com capacidades físicas ampliadas.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Estreia e equipe do anime",
+          "runs": [
+            {
+              "text": "Estreia e equipe do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A série chega em 9 de janeiro à TV Asahi e a outras emissoras do bloco NUMAnimation, que soma 24 canais no Japão. A Crunchyroll exibirá os episódios simultaneamente.",
+          "runs": [
+            {
+              "text": "A série chega em 9 de janeiro à TV Asahi e a outras emissoras do "
+            },
+            {
+              "text": "bloco NUMAnimation",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", que soma 24 canais no Japão. A "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll"
+            },
+            {
+              "text": " exibirá os episódios simultaneamente."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Keiichirō Kawaguchi, de Spy Classroom, dirige a animação no Yokohama Animation Lab. Nobunaga Shimazaki dubla Shōgo Kuga, e Kaede Hondo interpreta Lumitea.",
+          "runs": [
+            {
+              "text": "Keiichirō Kawaguchi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de Spy Classroom, dirige a animação no "
+            },
+            {
+              "text": "Yokohama Animation Lab",
+              "href": "https://animenew.com.br/tag/yokohama-animation-lab"
+            },
+            {
+              "text": ". Nobunaga Shimazaki dubla Shōgo Kuga, e Kaede Hondo interpreta "
+            },
+            {
+              "text": "Lumitea",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site oficial",
+              "href": "https://www.arcanadea-anime.com/news/detail/?id=18"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Arcanadea revela músicas-tema do novo anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Arcanadea revela músicas-tema do novo anime",
+              "href": "https://animenew.com.br/arcanadea-trailer-principal-musicas-tema/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T13:56:59.000Z",
+      "updatedAt": "2026-12-24T13:56:59.000Z",
+      "expiresAt": "2026-12-31T13:56:59.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/arcanadea-trailer-principal-musicas-tema",
+          "publishedAt": "2026-12-24T13:56:59.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 213,
+      "qualityScore": 0.827,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-2b7713ab",
+      "slug": "ghibli-park-tera-area-de-nausicaa-a-partir-de-2030-animenew-2b7713ab",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Ghibli Park terá área de Nausicaä a partir de 2030",
+      "originalTitle": "Ghibli Park terá área de Nausicaä a partir de 2030",
+      "summary": "O Ghibli Park terá uma área dedicada a Nausicaä of the Valley of the Wind, obra de Hayao Miyazaki. As imagens conceituais do espaço, que será coberto, foram apresentadas nesta quinta-feira (24), no Japão.",
+      "author": "AnimeNew",
+      "tags": [
+        "Notícias",
+        "Otaku",
+        "Ghibli Park",
+        "Hayao Miyazaki",
+        "Studio Ghibli"
+      ],
+      "url": "https://animenew.com.br/ghibli-park-area-nausicaa-2030",
+      "sourceUrl": "https://animenew.com.br/ghibli-park-area-nausicaa-2030",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-god-warrior.webp",
+      "mediaQuery": "Ghibli Park terá área de Nausicaä a partir de 2030",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-god-warrior.webp",
+          "alt": "",
+          "caption": "© Studio Ghibli"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-ohmu.webp",
+          "alt": "Arte conceitual da casca de Ohmu e do Mar da Corrupção no Ghibli Park",
+          "caption": "© Studio Ghibli"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-fachada.webp",
+          "alt": "Arte conceitual do prédio da área de Nausicaä no Ghibli Park",
+          "caption": "© Studio Ghibli"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O Ghibli Park terá uma área dedicada a Nausicaä of the Valley of the Wind, obra de Hayao Miyazaki. As imagens conceituais do espaço, que será coberto, foram apresentadas nesta quinta-feira (24), no Japão.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "Ghibli Park",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma área dedicada a "
+            },
+            {
+              "text": "Nausicaä of the Valley of the Wind",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", obra de Hayao Miyazaki. As imagens conceituais do espaço, que será coberto, foram apresentadas nesta quinta-feira (24), no Japão."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Studio Ghibli anuncia novo curta exclusivo do Ghibli Park",
+              "runs": [
+                {
+                  "text": "Studio Ghibli anuncia novo curta exclusivo do Ghibli Park",
+                  "href": "https://animenew.com.br/studio-ghibli-curta-ghibli-park-majo-no-tani"
+                }
+              ]
+            },
+            {
+              "text": "Studio Ghibli: Confira 6 indicações de filmes para os fãs",
+              "runs": [
+                {
+                  "text": "Studio Ghibli: Confira 6 indicações de filmes para os fãs",
+                  "href": "https://animenew.com.br/studio-ghibli-confira-6-indicacoes-de-filmes-para-os-fas"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade marca a terceira fase de expansão do parque, localizado na província de Aichi. O projeto entra em desenvolvimento no ano fiscal de 2027, e as obras devem começar no seguinte. A abertura está prevista para o ano fiscal de 2030 ou depois.",
+          "runs": [
+            {
+              "text": "A novidade marca a terceira fase de expansão do parque, localizado na província de Aichi. O projeto entra em desenvolvimento no ano fiscal de 2027, e as obras devem começar no seguinte. A abertura está prevista para o ano fiscal de 2030 ou depois."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-god-warrior.webp",
+          "caption": "© Studio Ghibli"
+        },
+        {
+          "type": "heading",
+          "text": "O que a área vai mostrar",
+          "runs": [
+            {
+              "text": "O que a área vai mostrar"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O prédio principal recriará a casca abandonada de um Ohmu, inseto gigante da história, e o Mar da Corrupção, floresta tóxica que cobre o mundo de Nausicaä. Os visitantes verão ainda um God Warrior escavado, como aparece no mangá, além de materiais de produção do quadrinho e do filme.",
+          "runs": [
+            {
+              "text": "O prédio principal recriará a casca abandonada de um Ohmu, inseto gigante da história, e o Mar da Corrupção, floresta tóxica que cobre o mundo de Nausicaä. Os visitantes verão ainda um God Warrior escavado, como aparece no "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": ", além de materiais de produção do quadrinho e do filme."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-ohmu.webp",
+          "alt": "Arte conceitual da casca de Ohmu e do Mar da Corrupção no Ghibli Park",
+          "caption": "© Studio Ghibli"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma grande cobertura em frente ao edifício protegerá o público da chuva e do sol. Sob ela, uma construção separada abrigará um café.",
+          "runs": [
+            {
+              "text": "Uma grande cobertura em frente ao edifício protegerá o público da chuva e do sol. Sob ela, uma construção separada abrigará um café."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-fachada.webp",
+          "alt": "Arte conceitual do prédio da área de Nausicaä no Ghibli Park",
+          "caption": "© Studio Ghibli"
+        },
+        {
+          "type": "heading",
+          "text": "Como é o parque do Ghibli hoje",
+          "runs": [
+            {
+              "text": "Como é o parque do Ghibli hoje"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Inaugurado em 1º de novembro de 2022, o espaço do Studio Ghibli ocupa cerca de 7,1 hectares do Aichi Expo Memorial Park, sede da Expo 2005. A segunda fase acrescentou a Mononoke Village, em novembro de 2023, e o Valley of Witches, em março de 2024.",
+          "runs": [
+            {
+              "text": "Inaugurado em 1º de novembro de 2022, o espaço do "
+            },
+            {
+              "text": "Studio Ghibli",
+              "href": "https://animenew.com.br/tag/studio-ghibli"
+            },
+            {
+              "text": " ocupa cerca de 7,1 hectares do Aichi Expo Memorial Park, sede da Expo 2005. A segunda fase acrescentou a Mononoke Village, em novembro de 2023, e o Valley of Witches, em março de 2024."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Eiga Natalie, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Eiga Natalie",
+              "href": "https://natalie.mu/eiga/news/704633"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Ghibli Park terá área de Nausicaä a partir de 2030.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Ghibli Park terá área de Nausicaä a partir de 2030",
+              "href": "https://animenew.com.br/ghibli-park-area-nausicaa-2030/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T13:53:45.000Z",
+      "updatedAt": "2026-12-24T13:53:45.000Z",
+      "expiresAt": "2026-12-31T13:53:45.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/ghibli-park-area-nausicaa-2030",
+          "publishedAt": "2026-12-24T13:53:45.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 263,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 3,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-fca4ac2e",
+      "slug": "otherworldly-munchkin-anuncia-novos-dubladores-animenew-fca4ac2e",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Otherworldly Munchkin anuncia novos dubladores",
+      "originalTitle": "Otherworldly Munchkin anuncia novos dubladores",
+      "summary": "Otherworldly Munchkin (Isekai Munchkin: HP 1 no Mama de Saikyō) terá Ruriko Aoki e Makoto Furukawa no elenco. A Bandai Namco Filmworks apresentou os dois nomes nesta quinta-feira (24), a duas semanas da estreia do anime na TV japonesa.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Crunchyroll",
+        "Isekai Munchkin",
+        "Otherworldly Munchkin"
+      ],
+      "url": "https://animenew.com.br/otherworldly-munchkin-novos-dubladores-janeiro",
+      "sourceUrl": "https://animenew.com.br/otherworldly-munchkin-novos-dubladores-janeiro",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ruriko-Aoki.webp",
+      "mediaQuery": "Otherworldly Munchkin anuncia novos dubladores",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ruriko-Aoki.webp",
+          "alt": "Ruriko Aoki",
+          "caption": "Ruriko Aoki – Selena Sherwood"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Makoto-Furukawa.webp",
+          "alt": "Makoto Furukawa",
+          "caption": "Makoto Furukawa – Clérigo"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/xQ6qdEHfIaQ"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Otherworldly Munchkin (Isekai Munchkin: HP 1 no Mama de Saikyō) terá Ruriko Aoki e Makoto Furukawa no elenco. A Bandai Namco Filmworks apresentou os dois nomes nesta quinta-feira (24), a duas semanas da estreia do anime na TV japonesa.",
+          "runs": [
+            {
+              "text": "Otherworldly Munchkin",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Isekai Munchkin: HP 1 no Mama de Saikyō",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") terá "
+            },
+            {
+              "text": "Ruriko Aoki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Makoto Furukawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " no elenco. A "
+            },
+            {
+              "text": "Bandai Namco Filmworks",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " apresentou os dois nomes nesta quinta-feira (24), a duas semanas da estreia do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " na TV japonesa."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Isekai Munchkin é adiado para garantir melhor animação",
+              "runs": [
+                {
+                  "text": "Isekai Munchkin é adiado para garantir melhor animação",
+                  "href": "https://animenew.com.br/anime-isekai-munchkin-estreia-adiada"
+                }
+              ]
+            },
+            {
+              "text": "Isekai Munchkin ganha primeiro trailer e visual promocional",
+              "runs": [
+                {
+                  "text": "Isekai Munchkin ganha primeiro trailer e visual promocional",
+                  "href": "https://animenew.com.br/isekai-munchkin-ganha-primeiro-trailer-e-visual-promocional"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ruriko Aoki dubla Selena Sherwood, uma elfa patrulheira, enquanto Makoto Furukawa dá voz a Lang, um clérigo humano. Eles se juntam a Kazuki Ura, intérprete do protagonista Yukito, e a Kana Yūki, que faz Charlotte.",
+          "runs": [
+            {
+              "text": "Ruriko Aoki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dubla "
+            },
+            {
+              "text": "Selena Sherwood",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", uma elfa patrulheira, enquanto "
+            },
+            {
+              "text": "Makoto Furukawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dá voz a Lang, um "
+            },
+            {
+              "text": "clérigo humano",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Eles se juntam a "
+            },
+            {
+              "text": "Kazuki Ura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", intérprete do protagonista "
+            },
+            {
+              "text": "Yukito",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", e a "
+            },
+            {
+              "text": "Kana Yūki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que faz "
+            },
+            {
+              "text": "Charlotte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Ruriko-Aoki.webp",
+          "alt": "Ruriko Aoki",
+          "caption": "Ruriko Aoki – Selena Sherwood"
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Makoto-Furukawa.webp",
+          "alt": "Makoto Furukawa",
+          "caption": "Makoto Furukawa – Clérigo"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=xQ6qdEHfIaQ",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/xQ6qdEHfIaQ"
+        },
+        {
+          "type": "heading",
+          "text": "História de Otherworldly Munchkin",
+          "runs": [
+            {
+              "text": "História de Otherworldly Munchkin"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Yukito Kirihara, de 16 anos, morre ao proteger a irmã mais nova, Sana, do ataque de um ogro. Uma mulher misteriosa lhe oferece a chance de reencarnar e entrega um livro com fichas de personagem. Ao ver que Sana também aparece ali, ele parte para encontrá-la e salvar os dois, mesmo com apenas 1 ponto de vida.",
+          "runs": [
+            {
+              "text": "Yukito Kirihara, de 16 anos, morre ao proteger a irmã mais nova, Sana, do ataque de um ogro. Uma mulher misteriosa lhe oferece a chance de reencarnar e entrega um livro com fichas de personagem. Ao ver que Sana também aparece ali, ele parte para encontrá-la e salvar os dois, mesmo com apenas 1 ponto de vida.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Quando estreia o anime?",
+          "runs": [
+            {
+              "text": "Quando estreia o anime?"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A série começa na madrugada de 8 de janeiro, no horário japonês, na TOKYO MX e na BS11. A Crunchyroll fará a transmissão por streaming. A equipe adiou o lançamento, inicialmente previsto para outubro de 2025, para aprimorar a qualidade da animação.",
+          "runs": [
+            {
+              "text": "A série começa na madrugada de 8 de janeiro, no horário japonês, na TOKYO MX e na BS11. A "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll"
+            },
+            {
+              "text": " fará a transmissão por streaming. A equipe adiou o lançamento, inicialmente previsto para outubro de 2025, para aprimorar a qualidade da animação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Naoya Fukushi agora assina sozinho a direção, no estúdio Durandal. O mangá de Yū Shimizu e Makoto Aogiri é publicado pela Kodansha e chegou ao 14º volume em agosto.",
+          "runs": [
+            {
+              "text": "Naoya Fukushi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " agora assina sozinho a direção, no estúdio Durandal. O "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " de Yū Shimizu e Makoto Aogiri é publicado pela "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e chegou ao 14º volume em agosto."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site Oficial",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site Oficial",
+              "href": "https://www.isekai-munchkin.com/news/topics.php?id=30335"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Otherworldly Munchkin anuncia novos dubladores.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Otherworldly Munchkin anuncia novos dubladores",
+              "href": "https://animenew.com.br/otherworldly-munchkin-novos-dubladores-janeiro/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T13:42:31.000Z",
+      "updatedAt": "2026-12-24T13:42:31.000Z",
+      "expiresAt": "2026-12-31T13:42:31.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/otherworldly-munchkin-novos-dubladores-janeiro",
+          "publishedAt": "2026-12-24T13:42:31.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 255,
+      "qualityScore": 0.975,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 13,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-236b9c59",
+      "slug": "mera-death-ganha-3-trailer-pouco-antes-da-estreia-animenew-236b9c59",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Mera×Death ganha 3º trailer pouco antes da estreia",
+      "originalTitle": "Mera×Death ganha 3º trailer pouco antes da estreia",
+      "summary": "Mera×Death, novo anime da franquia Monster Strike, teve o terceiro trailer divulgado nesta quinta-feira (24). A série estreia em 5 de janeiro de 2027 na TOKYO MX e em outras dez emissoras japonesas.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Mera×Death",
+        "Mera×Death: The Unusual Love Between Me and the Grim Reaper",
+        "Monster Strike"
+      ],
+      "url": "https://animenew.com.br/mera-death-terceiro-trailer-estreia-janeiro",
+      "sourceUrl": "https://animenew.com.br/mera-death-terceiro-trailer-estreia-janeiro",
+      "image": "",
+      "mediaQuery": "Mera×Death ganha 3º trailer pouco antes da estreia",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/viFbNCcP2hM"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Mera×Death, novo anime da franquia Monster Strike, teve o terceiro trailer divulgado nesta quinta-feira (24). A série estreia em 5 de janeiro de 2027 na TOKYO MX e em outras dez emissoras japonesas.",
+          "runs": [
+            {
+              "text": "Mera×Death",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", novo "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " da franquia "
+            },
+            {
+              "text": "Monster Strike",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", teve o terceiro trailer divulgado nesta quinta-feira (24). A série estreia em 5 de janeiro de 2027 na TOKYO MX e em outras dez emissoras japonesas."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Monster Strike revela elenco de novo anime Mera×Death",
+              "runs": [
+                {
+                  "text": "Monster Strike revela elenco de novo anime Mera×Death",
+                  "href": "https://animenew.com.br/mera-death-anime-revela-elenco-e-trailer"
+                }
+              ]
+            },
+            {
+              "text": "Monster Strike Dead Birth Reloaded ganha teaser dos personagens",
+              "runs": [
+                {
+                  "text": "Monster Strike Dead Birth Reloaded ganha teaser dos personagens",
+                  "href": "https://animenew.com.br/anime-monster-strike-dead-birth-reloaded"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo traz trechos da música de encerramento, “Shinu Kurai ni”, de Kvi Baba. A abertura, “Zer0 Grav1ty”, é do Midnight Grand Orchestra, projeto da VTuber Suisei Hoshimachi com o produtor TAKU INOUE. A faixa terá ainda um artista convidado, que será revelado mais tarde.",
+          "runs": [
+            {
+              "text": "O vídeo traz trechos da música de encerramento, “Shinu Kurai ni”, de "
+            },
+            {
+              "text": "Kvi Baba",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A abertura, “Zer0 Grav1ty”, é do "
+            },
+            {
+              "text": "Midnight Grand Orchestra",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", projeto da VTuber Suisei Hoshimachi com o produtor TAKU INOUE. A faixa terá ainda um artista convidado, que será revelado mais tarde."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=viFbNCcP2hM",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/viFbNCcP2hM"
+        },
+        {
+          "type": "heading",
+          "text": "História de Mera×Death",
+          "runs": [
+            {
+              "text": "História de Mera×Death"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Mera Kagari leva uma vida sem novidades até conhecer Thirteen, uma bela shinigami que aparece de repente e o chama para um encontro. Ele se apaixona, mas ela tem outro objetivo: matá-lo.",
+          "runs": [
+            {
+              "text": "Mera Kagari leva uma vida sem novidades até conhecer Thirteen, uma bela shinigami que aparece de repente e o chama para um encontro. Ele se apaixona, mas ela tem outro objetivo: matá-lo.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Elenco e produção",
+          "runs": [
+            {
+              "text": "Elenco e produção"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Kaito Ishikawa dubla Mera, e Shion Wakayama interpreta Thirteen. Kenta Kushitani dirige a série nos estúdios Qzil.la e studio keel, com roteiros supervisionados por Daisuke Ōhigashi.",
+          "runs": [
+            {
+              "text": "Kaito Ishikawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dubla Mera, e "
+            },
+            {
+              "text": "Shion Wakayama",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " interpreta Thirteen. "
+            },
+            {
+              "text": "Kenta Kushitani",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige a série nos estúdios Qzil.la e studio keel, com roteiros supervisionados por Daisuke Ōhigashi."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O trabalho dá sequência às produções baseadas no jogo para celular que a MIXI lançou em 2013. A primeira série da franquia na TV, Monster Strike: Deadverse Reloaded, estreou em outubro de 2025.",
+          "runs": [
+            {
+              "text": "O trabalho dá sequência às produções baseadas no jogo para celular que a "
+            },
+            {
+              "text": "MIXI",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " lançou em 2013. A primeira série da franquia na TV, "
+            },
+            {
+              "text": "Monster Strike: Deadverse Reloaded",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", estreou em outubro de 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Gamer, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Gamer",
+              "href": "https://www.gamer.ne.jp/news/202612240031/"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Mera×Death ganha 3º trailer pouco antes da estreia.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Mera×Death ganha 3º trailer pouco antes da estreia",
+              "href": "https://animenew.com.br/mera-death-terceiro-trailer-estreia-janeiro/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T13:01:24.000Z",
+      "updatedAt": "2026-12-24T13:01:24.000Z",
+      "expiresAt": "2026-12-31T13:01:24.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/mera-death-terceiro-trailer-estreia-janeiro",
+          "publishedAt": "2026-12-24T13:01:24.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 215,
+      "qualityScore": 0.828,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-71beeca0",
+      "slug": "fall-in-love-you-false-angels-ganha-previsao-de-estreia-animenew-71beeca0",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Fall in Love, You False Angels ganha previsão de estreia",
+      "originalTitle": "Fall in Love, You False Angels ganha previsão de estreia",
+      "summary": "Fall in Love, You False Angels vai estrear em abril de 2027 na TV japonesa. O site oficial do anime confirmou o mês nesta quinta-feira (24), junto com um visual inédito de Natal.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Fall in Love You False Angels",
+        "Koiseyo Mayakashi Tenshi-domo",
+        "MAPPA"
+      ],
+      "url": "https://animenew.com.br/fall-in-love-you-false-angels-estreia-abril",
+      "sourceUrl": "https://animenew.com.br/fall-in-love-you-false-angels-estreia-abril",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Fall-in-Love-You-False-Angels.webp",
+      "mediaQuery": "Fall in Love, You False Angels ganha previsão de estreia",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Fall-in-Love-You-False-Angels.webp",
+          "alt": "Fall in Love, You False Angels",
+          "caption": "©卯月ココ・講談社／「恋せよまやかし天使ども」製作委員会"
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/YwfMd7KW8ac"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Fall in Love, You False Angels vai estrear em abril de 2027 na TV japonesa. O site oficial do anime confirmou o mês nesta quinta-feira (24), junto com um visual inédito de Natal.",
+          "runs": [
+            {
+              "text": "Fall in Love, You False Angels",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " vai estrear em abril de 2027 na TV japonesa. O site oficial do "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " confirmou o mês nesta quinta-feira (24), junto com um visual inédito de Natal."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Shiritsu Para no Maru Koko ganha anime",
+              "runs": [
+                {
+                  "text": "Shiritsu Para no Maru Koko ganha anime",
+                  "href": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027"
+                }
+              ]
+            },
+            {
+              "text": "MAPPA anuncia anime Fall in Love, You False Angels para 2027",
+              "runs": [
+                {
+                  "text": "MAPPA anuncia anime Fall in Love, You False Angels para 2027",
+                  "href": "https://animenew.com.br/fall-in-love-you-false-angels-anime-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A exibição passará por oito emissoras, entre elas TOKYO MX, MBS e BS11. A série também chegará à Netflix e a outros serviços de streaming, mas a data nas plataformas e a disponibilidade fora do Japão ainda não foram informadas.",
+          "runs": [
+            {
+              "text": "A exibição passará por oito emissoras, entre elas "
+            },
+            {
+              "text": "TOKYO MX",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "MBS",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "BS11",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A série também chegará à "
+            },
+            {
+              "text": "Netflix",
+              "href": "https://animenew.com.br/tag/netflix"
+            },
+            {
+              "text": " e a outros serviços de streaming, mas a data nas plataformas e a disponibilidade fora do Japão ainda não foram informadas."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Fall-in-Love-You-False-Angels.webp",
+          "alt": "Fall in Love, You False Angels",
+          "caption": "©卯月ココ・講談社／「恋せよまやかし天使ども」製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "História de Fall in Love",
+          "runs": [
+            {
+              "text": "História de Fall in Love"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "A turma considera Otogi Katsura, presidente de classe, um anjo, embora ela seja direta e não aceite desaforos. Contudo o vice, Toki Ninomae, descobre esse lado ao vê-la enfrentar um grupo de rapazes em uma estação de trem. Ele também esconde quem realmente é, e os dois passam a guardar o segredo um do outro.",
+          "runs": [
+            {
+              "text": "A turma considera Otogi Katsura, presidente de classe, um anjo, embora ela seja direta e não aceite desaforos. Contudo o vice, Toki Ninomae, descobre esse lado ao vê-la enfrentar um grupo de rapazes em uma estação de trem. Ele também esconde quem realmente é, e os dois passam a guardar o segredo um do outro.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=YwfMd7KW8ac",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/YwfMd7KW8ac"
+        },
+        {
+          "type": "heading",
+          "text": "Produção do anime",
+          "runs": [
+            {
+              "text": "Produção do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Yasutomo Okamoto dirige a adaptação no estúdio MAPPA, com Nao Ojika na voz de Otogi e Taito Ban como Toki. kensuke ushio produz a trilha sonora.",
+          "runs": [
+            {
+              "text": "Yasutomo Okamoto",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " dirige a adaptação no estúdio "
+            },
+            {
+              "text": "MAPPA",
+              "href": "https://animenew.com.br/tag/mappa"
+            },
+            {
+              "text": ", com "
+            },
+            {
+              "text": "Nao Ojika",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " na voz de "
+            },
+            {
+              "text": "Otogi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Taito Ban",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " como "
+            },
+            {
+              "text": "Toki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". "
+            },
+            {
+              "text": "kensuke ushio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " produz a trilha sonora."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Coco Uzuki publica o mangá desde abril de 2023 na revista Dessert, da Kodansha, e conquistou o Kodansha Manga Awards em 2025.",
+          "runs": [
+            {
+              "text": "Coco Uzuki",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publica o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " desde abril de 2023 na revista Dessert, da "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", e conquistou o Kodansha Manga Awards em 2025."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Site oficial",
+              "href": "https://koidomo-anime.com/news/?id=71998"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Fall in Love, You False Angels ganha previsão de estreia.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Fall in Love, You False Angels ganha previsão de estreia",
+              "href": "https://animenew.com.br/fall-in-love-you-false-angels-estreia-abril/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T12:57:04.000Z",
+      "updatedAt": "2026-12-24T12:57:04.000Z",
+      "expiresAt": "2026-12-31T12:57:04.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/fall-in-love-you-false-angels-estreia-abril",
+          "publishedAt": "2026-12-24T12:57:04.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 229,
+      "qualityScore": 0.97,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-13d92198",
+      "slug": "shiritsu-para-no-maru-koko-ganha-anime-animenew-13d92198",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Shiritsu Para no Maru Koko ganha anime",
+      "originalTitle": "Shiritsu Para no Maru Koko ganha anime",
+      "summary": "Shiritsu Para no Maru Koko, série de curtas em anime exibida no YouTube, chegará à televisão japonesa em 2027. O estúdio Plott divulgou a novidade na quarta-feira (23), no canal oficial da produção.",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Plott",
+        "Shiritsu Para no Maru Koko",
+        "Tonari no Young Jump"
+      ],
+      "url": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027",
+      "sourceUrl": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shiritsu-Para-no-Maru-Koko.webp",
+      "mediaQuery": "Shiritsu Para no Maru Koko ganha anime",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shiritsu-Para-no-Maru-Koko.webp",
+          "alt": "Shiritsu Para no Maru Koko",
+          "caption": "© Plott Inc."
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/r1gQWb8MxTY"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Shiritsu Para no Maru Koko, série de curtas em anime exibida no YouTube, chegará à televisão japonesa em 2027. O estúdio Plott divulgou a novidade na quarta-feira (23), no canal oficial da produção.",
+          "runs": [
+            {
+              "text": "Shiritsu Para no Maru Koko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", série de curtas em "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " exibida no YouTube, chegará à televisão japonesa em 2027. O estúdio "
+            },
+            {
+              "text": "Plott",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou a novidade na quarta-feira (23), no canal oficial da produção."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Star Tripper ganhará anime previsto para 2027",
+              "runs": [
+                {
+                  "text": "Star Tripper ganhará anime previsto para 2027",
+                  "href": "https://animenew.com.br/star-tripper-anime-estreia-2027"
+                }
+              ]
+            },
+            {
+              "text": "Doom Breaker ganhará anime previsto para 2027",
+              "runs": [
+                {
+                  "text": "Doom Breaker ganhará anime previsto para 2027",
+                  "href": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O formato continuará sendo o de curtas. O anúncio, porém, não esclarece se a TV receberá episódios inéditos ou os vídeos já lançados na internet. A emissora e a data de estreia serão informadas mais adiante.",
+          "runs": [
+            {
+              "text": "O formato continuará sendo o de curtas. O anúncio, porém, não esclarece se a TV receberá episódios inéditos ou os vídeos já lançados na internet. A emissora e a data de estreia serão informadas mais adiante."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=r1gQWb8MxTY",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/r1gQWb8MxTY"
+        },
+        {
+          "type": "paragraph",
+          "text": "Criado em maio de 2022, o canal tem 1,37 milhão de inscritos e soma 2,74 bilhões de visualizações, segundo dados da Plott de dezembro de 2026.",
+          "runs": [
+            {
+              "text": "Criado em maio de 2022, o canal tem 1,37 milhão de inscritos e soma 2,74 bilhões de visualizações, segundo dados da Plott de dezembro de 2026."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shiritsu-Para-no-Maru-Koko.webp",
+          "alt": "Shiritsu Para no Maru Koko",
+          "caption": "© Plott Inc."
+        },
+        {
+          "type": "heading",
+          "text": "História de Para no Maru",
+          "runs": [
+            {
+              "text": "História de Para no Maru"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Em um mundo onde pessoas com habilidades paranormais levam vidas comuns, quatro estudantes convivem no mesmo colégio. Hikaru controla a luz e se move na velocidade dela. Masayoshi cria pequenos buracos negros, mas paga por isso publicando poemas constrangedores nas redes sociais. Mirai enxerga o futuro, e Heeko viaja entre universos paralelos.",
+          "runs": [
+            {
+              "text": "Em um mundo onde pessoas com habilidades paranormais levam vidas comuns, quatro estudantes convivem no mesmo colégio. Hikaru controla a luz e se move na velocidade dela. Masayoshi cria pequenos buracos negros, mas paga por isso publicando poemas constrangedores nas redes sociais. Mirai enxerga o futuro, e Heeko viaja entre universos paralelos.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Mangá volta no início de 2027",
+          "runs": [
+            {
+              "text": "Mangá volta no início de 2027"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Mirai e Heeko também protagonizam o mangá Shiretto Sugee koto Itteru Gal, de Taichi Matsuura e Otsuji, publicado pela Shueisha desde novembro de 2023. A obra está em pausa e retorna em fevereiro ou março. O sexto volume saiu em 18 de novembro.",
+          "runs": [
+            {
+              "text": "Mirai",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Heeko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " também protagonizam o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Shiretto Sugee koto Itteru Gal",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", de "
+            },
+            {
+              "text": "Taichi Matsuura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Otsuji",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", publicado pela "
+            },
+            {
+              "text": "Shueisha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " desde novembro de 2023. A obra está em pausa e retorna em fevereiro ou março. O sexto volume saiu em 18 de novembro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Ota-Suke, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Ota-Suke",
+              "href": "https://www.ota-suke.jp/news/293415"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Shiritsu Para no Maru Koko ganha anime.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Shiritsu Para no Maru Koko ganha anime",
+              "href": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T12:48:41.000Z",
+      "updatedAt": "2026-12-24T12:48:41.000Z",
+      "expiresAt": "2026-12-31T12:48:41.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027",
+          "publishedAt": "2026-12-24T12:48:41.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 240,
+      "qualityScore": 0.972,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 12,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-e7b26126",
+      "slug": "shinigami-san-wa-yomei-hantoshi-ganha-anime-em-2027-animenew-e7b26126",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Shinigami-san wa Yomei Hantoshi ganha anime em 2027",
+      "originalTitle": "Shinigami-san wa Yomei Hantoshi ganha anime em 2027",
+      "summary": "Shinigami-san wa Yomei Hantoshi (The Shinigami Dies in Half a Year) ganhará anime de TV em abril de 2027, pela emissora japonesa Kansai TV. O aplicativo Comico anunciou a adaptação nesta quinta-feira (24).",
+      "author": "AnimeNew",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Comico",
+        "Shinigami-san wa Yomei Hantoshi",
+        "WEBTOON"
+      ],
+      "url": "https://animenew.com.br/shinigami-san-wa-yomei-hantoshi-anime-2027",
+      "sourceUrl": "https://animenew.com.br/shinigami-san-wa-yomei-hantoshi-anime-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shinigami-san-wa-Yomei-Hantoshi.webp",
+      "mediaQuery": "Shinigami-san wa Yomei Hantoshi ganha anime em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shinigami-san-wa-Yomei-Hantoshi.webp",
+          "alt": "Shinigami-san wa Yomei Hantoshi",
+          "caption": "©栗みや／comico／「死神さんは余命半年」製作委員会"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Shinigami-san wa Yomei Hantoshi (The Shinigami Dies in Half a Year) ganhará anime de TV em abril de 2027, pela emissora japonesa Kansai TV. O aplicativo Comico anunciou a adaptação nesta quinta-feira (24).",
+          "runs": [
+            {
+              "text": "Shinigami-san wa Yomei Hantoshi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "The Shinigami Dies in Half a Year",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") ganhará "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " de TV em abril de 2027, pela emissora japonesa "
+            },
+            {
+              "text": "Kansai TV",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O aplicativo Comico anunciou a adaptação nesta quinta-feira (24)."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Comico: serviço de mangá no Japão chega ao fim após 13 anos",
+              "runs": [
+                {
+                  "text": "Comico: serviço de mangá no Japão chega ao fim após 13 anos",
+                  "href": "https://animenew.com.br/comico-encerra-servico-japao-2027"
+                }
+              ]
+            },
+            {
+              "text": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
+              "runs": [
+                {
+                  "text": "My Bias Is Obsessed with Me ganha anime em abril de 2027",
+                  "href": "https://animenew.com.br/my-bias-is-obsessed-with-me-anime"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O webtoon de Kurumiya foi publicado no Comico entre abril de 2018 e março de 2022 e teve 183 episódios. Segundo a empresa, a obra soma mais de 38 milhões de visualizações nas plataformas em que está disponível.",
+          "runs": [
+            {
+              "text": "O webtoon de "
+            },
+            {
+              "text": "Kurumiya",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " foi publicado no Comico entre abril de 2018 e março de 2022 e teve 183 episódios. Segundo a empresa, a obra soma mais de 38 milhões de visualizações nas plataformas em que está disponível."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/Shinigami-san-wa-Yomei-Hantoshi.webp",
+          "alt": "Shinigami-san wa Yomei Hantoshi",
+          "caption": "©栗みや／comico／「死神さんは余命半年」製作委員会"
+        },
+        {
+          "type": "heading",
+          "text": "Qual é a história?",
+          "runs": [
+            {
+              "text": "Qual é a história?"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Uma shinigami, espírito responsável por recolher as almas dos mortos, exerce a função há 300 anos. Um dia, ela descobre que tem apenas mais seis meses de vida. Enquanto encara o próprio fim, passa a olhar de outra forma para a rotina e para os laços com a família, os amigos e os colegas de trabalho.",
+          "runs": [
+            {
+              "text": "Uma shinigami, espírito responsável por recolher as almas dos mortos, exerce a função há 300 anos. Um dia, ela descobre que tem apenas mais seis meses de vida. Enquanto encara o próprio fim, passa a olhar de outra forma para a rotina e para os laços com a família, os amigos e os colegas de trabalho.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Equipe do anime",
+          "runs": [
+            {
+              "text": "Equipe do anime"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Tetsuya Tatamitani, de Thermae Romae Novae e Africa Salaryman, dirige a série no estúdio IMAGICA Infos/Imageworks Studio. A trilha sonora é de bermei.inazawa, e Ryoka Mizuno assume a direção de som.",
+          "runs": [
+            {
+              "text": "Tetsuya Tatamitani",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", de Thermae Romae Novae e Africa Salaryman, dirige a série no estúdio IMAGICA Infos/Imageworks Studio. A trilha sonora é de bermei.inazawa, e Ryoka Mizuno assume a direção de som."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kurumiya também é responsável por Hebigami-kun wa Samui to Henshin Shichau kara, mangá publicado desde abril de 2025 no Gangan Online, da Square Enix.",
+          "runs": [
+            {
+              "text": "Kurumiya também é responsável por "
+            },
+            {
+              "text": "Hebigami-kun wa Samui to Henshin Shichau kara",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " publicado desde abril de 2025 no Gangan Online, da "
+            },
+            {
+              "text": "Square Enix",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: PR Times, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "PR Times",
+              "href": "https://prtimes.com/main/html/rd/p/000000051.000091246.html"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Shinigami-san wa Yomei Hantoshi ganha anime em 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Shinigami-san wa Yomei Hantoshi ganha anime em 2027",
+              "href": "https://animenew.com.br/shinigami-san-wa-yomei-hantoshi-anime-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T12:43:24.000Z",
+      "updatedAt": "2026-12-24T12:43:24.000Z",
+      "expiresAt": "2026-12-31T12:43:24.000Z",
+      "category": "Animes",
+      "eventType": "SEASON",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/shinigami-san-wa-yomei-hantoshi-anime-2027",
+          "publishedAt": "2026-12-24T12:43:24.000Z",
+          "author": "AnimeNew"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 238,
+      "qualityScore": 0.97,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-e91c865b",
+      "slug": "gattaishin-series-tera-2-temporada-prevista-para-2027-animenew-e91c865b",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "originalTitle": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "summary": "O anime Gattaishin Series terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de Jyuo Mujin Dandivine.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Animes",
+        "Notícias",
+        "Dandivine",
+        "Gattaishin Series",
+        "Good Smile Company"
+      ],
+      "url": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+      "sourceUrl": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+      "mediaQuery": "Gattaishin Series terá 2ª temporada prevista para 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+          "alt": "The God of Combined Series",
+          "caption": "© グッドスマイルカンパニー・ライデンフィルム／DANDIVINE Project"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O anime Gattaishin Series terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de Jyuo Mujin Dandivine.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Gattaishin Series",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " terá uma segunda temporada prevista para 2027. A novidade saiu em um teaser nesta quinta-feira (24), no Japão, após a exibição do episódio final de "
+            },
+            {
+              "text": "Jyuo Mujin Dandivine",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Snowball Earth: Anime confirma 2ª temporada",
+              "runs": [
+                {
+                  "text": "Snowball Earth: Anime confirma 2ª temporada",
+                  "href": "https://animenew.com.br/snowball-earth-anime-2-temporada-anunciada"
+                }
+              ]
+            },
+            {
+              "text": "Votoms: novos filmes revelam elenco em trailer",
+              "runs": [
+                {
+                  "text": "Votoms: novos filmes revelam elenco em trailer",
+                  "href": "https://animenew.com.br/armoured-trooper-votoms-grey-witch-trailer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/The-God-of-Combined-Series.webp",
+          "alt": "The God of Combined Series",
+          "caption": "© グッドスマイルカンパニー・ライデンフィルム／DANDIVINE Project"
+        },
+        {
+          "type": "paragraph",
+          "text": "O projeto reúne animes originais sobre robôs gigantes que se combinam e celebra os 25 anos da Good Smile Company, fabricante japonesa de figures. Dandivine foi a primeira produção da linha.",
+          "runs": [
+            {
+              "text": "O projeto reúne animes originais sobre robôs gigantes que se combinam e celebra os 25 anos da "
+            },
+            {
+              "text": "Good Smile Company",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", fabricante japonesa de figures. Dandivine foi a primeira produção da linha."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Dandivine",
+          "runs": [
+            {
+              "text": "História de Dandivine"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Vinte anos depois de o robô Dandivine derrotar os misteriosos Aposdoll, o mundo vive em paz. Já a Kasuga, fabricante que dependia dos brinquedos do herói, entrou em decadência. O presidente Genjuro Shijima reza pela volta do robô, e os inimigos reaparecem. O estudante Gekiha Shijima é então convidado pelo tio, Yusaku Kuroiwa, antigo piloto principal, a assumir o comando da máquina.",
+          "runs": [
+            {
+              "text": "Vinte anos depois de o robô Dandivine derrotar os misteriosos Aposdoll, o mundo vive em paz. Já a Kasuga, fabricante que dependia dos brinquedos do herói, entrou em decadência. O presidente Genjuro Shijima reza pela volta do robô, e os inimigos reaparecem. O estudante Gekiha Shijima é então convidado pelo tio, Yusaku Kuroiwa, antigo piloto principal, a assumir o comando da máquina.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Produção e mangá",
+          "runs": [
+            {
+              "text": "Produção e mangá"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "O anime estreou na madrugada de 8 de outubro, em emissoras como TOKYO MX e BS11. A animação é dos estúdios LIDEN FILMS e Kayac Animation, com direção de Cao Yi e roteiro de Toshiki Inoue.",
+          "runs": [
+            {
+              "text": "O anime estreou na madrugada de 8 de outubro, em emissoras como TOKYO MX e BS11. A animação é dos estúdios "
+            },
+            {
+              "text": "LIDEN FILMS",
+              "href": "https://animenew.com.br/tag/liden-films"
+            },
+            {
+              "text": " e Kayac Animation, com direção de Cao Yi e roteiro de "
+            },
+            {
+              "text": "Toshiki Inoue",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A história também ganhou uma versão em mangá, desenhada por TOGUCHI na revista Monthly Comic Dengeki Daioh, da Kadokawa.",
+          "runs": [
+            {
+              "text": "A história também ganhou uma versão em "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": ", desenhada por TOGUCHI na revista "
+            },
+            {
+              "text": "Monthly Comic Dengeki Daioh",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da "
+            },
+            {
+              "text": "Kadokawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: X @gattaishin",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "X",
+              "href": "https://x.com/gattaishin/status/2135767890422894748"
+            },
+            {
+              "text": " @gattaishin"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Gattaishin Series terá 2ª temporada prevista para 2027.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Gattaishin Series terá 2ª temporada prevista para 2027",
+              "href": "https://animenew.com.br/gattaishin-series-segundo-anime-2027/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T01:32:15.000Z",
+      "updatedAt": "2026-12-24T01:32:15.000Z",
+      "expiresAt": "2026-12-31T01:32:15.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/gattaishin-series-segundo-anime-2027",
+          "publishedAt": "2026-12-24T01:32:15.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 225,
+      "qualityScore": 0.969,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "animenew-009f4d18",
+      "slug": "manga-de-my-deer-friend-nokotan-termina-no-proximo-capitulo-animenew-009f4d18",
+      "source": "AnimeNew",
+      "sourceType": "ANIMENEW",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "originalTitle": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "summary": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
+      "author": "Rafael Shinzo",
+      "tags": [
+        "Mangás",
+        "Notícias",
+        "My Deer Friend Nokotan",
+        "Oshioshio",
+        "Shikanoko Nokonoko Koshitantan"
+      ],
+      "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+      "sourceUrl": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+      "mediaQuery": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+          "alt": "",
+          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
+          "runs": [
+            {
+              "text": "O "
+            },
+            {
+              "text": "mangá de My Deer Friend Nokotan",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ". A comédia de Oshioshio, conhecida no Japão como "
+            },
+            {
+              "text": "Shikanoko Nokonoko Koshitantan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", encerra uma trajetória de sete anos."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
+              "runs": [
+                {
+                  "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
+                  "href": "https://animenew.com.br/manga-lycoris-recoil-terminara-dois-capitulos"
+                }
+              ]
+            },
+            {
+              "text": "Nokotan é destaque em nova arte inspirada em Rambo",
+              "runs": [
+                {
+                  "text": "Nokotan é destaque em nova arte inspirada em Rambo",
+                  "href": "https://animenew.com.br/nokotan-e-destaque-em-nova-arte-inspirada-em-rambo"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário.",
+          "runs": [
+            {
+              "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
+          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
+        },
+        {
+          "type": "heading",
+          "text": "Trajetória do mangá de My Deer Friend Nokotan",
+          "runs": [
+            {
+              "text": "Trajetória do mangá de My Deer Friend Nokotan"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Oshioshio lançou o mangá em novembro de 2019, na revista Shōnen Magazine Edge, da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o Magazine Pocket em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro.",
+          "runs": [
+            {
+              "text": "Oshioshio lançou o "
+            },
+            {
+              "text": "mangá",
+              "href": "https://animenew.com.br/mangas"
+            },
+            {
+              "text": " em novembro de 2019, na revista "
+            },
+            {
+              "text": "Shōnen Magazine Edge",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Além disso, a história ganhou um anime em julho de 2024, pelo WIT Studio. A série tem 12 episódios e foi exibida pela Crunchyroll.",
+          "runs": [
+            {
+              "text": "Além disso, a história ganhou um "
+            },
+            {
+              "text": "anime",
+              "href": "https://animenew.com.br/animes"
+            },
+            {
+              "text": " em julho de 2024, pelo "
+            },
+            {
+              "text": "WIT Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A série tem 12 episódios e foi exibida pela "
+            },
+            {
+              "text": "Crunchyroll",
+              "href": "https://animenew.com.br/tag/crunchyroll/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "História de Nokotan",
+          "runs": [
+            {
+              "text": "História de Nokotan"
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
+          "runs": [
+            {
+              "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Magazine Pocket, ANN",
+          "runs": [
+            {
+              "text": "Fonte: "
+            },
+            {
+              "text": "Magazine Pocket",
+              "href": "https://pocket.shonenmagazine.com/episode/14079602755462276050"
+            },
+            {
+              "text": ", ANN"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Mangá de My Deer Friend Nokotan termina no próximo capítulo.",
+          "runs": [
+            {
+              "text": "Este artigo foi publicado originalmente no "
+            },
+            {
+              "text": "AnimeNew",
+              "href": "https://animenew.com.br/"
+            },
+            {
+              "text": ".  Leia a versão completa em "
+            },
+            {
+              "text": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
+              "href": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina/"
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T01:21:41.000Z",
+      "updatedAt": "2026-12-24T01:21:41.000Z",
+      "expiresAt": "2026-12-31T01:21:41.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "AnimeNew",
+          "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
+          "publishedAt": "2026-12-24T01:21:41.000Z",
+          "author": "Rafael Shinzo"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 264,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 11,
+        "sourceCount": 1,
+        "ingestMode": "rss-full",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-6bd4b5ac",
       "slug": "politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal-jbox-6bd4b5ac",
@@ -3613,7 +7674,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 211,
-      "qualityScore": 0.968,
+      "qualityScore": 0.908,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
