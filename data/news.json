@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:33:03.681Z",
+  "generatedAt": "2026-12-24T21:25:24.955Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -55,19 +55,1296 @@
   ],
   "stats": {
     "collected": 44,
-    "grouped": 27,
-    "published": 27,
-    "newStories": 27,
-    "fullArticles": 27,
+    "grouped": 29,
+    "published": 29,
+    "newStories": 29,
+    "fullArticles": 29,
     "previewArticles": 0,
-    "avgWords": 350,
-    "withHeroImage": 24,
-    "withOrderedMedia": 25,
+    "avgWords": 346,
+    "withHeroImage": 27,
+    "withOrderedMedia": 27,
     "skippedTranslation": 0,
-    "skippedQuality": 16,
-    "durationMs": 10085
+    "skippedQuality": 11,
+    "durationMs": 8107
   },
   "items": [
+    {
+      "id": "jbox-47c69b98",
+      "slug": "bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027-jbox-47c69b98",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Bocchi the Rock!’ vai ganhar novo mangá spin-off em janeiro de 2027",
+      "originalTitle": "‘Bocchi the Rock!’ vai ganhar novo mangá spin-off em janeiro de 2027",
+      "summary": "O mangá Bocchi the Rock! ganhará um spin-off intitulado Bocchi the Rock! Another Story SIDEROS RISING. A obra será escrita e ilustrada por Ryuichi Sadamatsu e começa a ser publicada em 22 de janeiro, na edição de março da revista Manga Time Kirara Max, da editora Houbunsha. A sinopse oficial ainda não foi divulgada. Em 2023, um mangá derivado foi anunciado, mas não foi confirmado se esse é o mesmo projeto daquela época.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Mangá",
+        "Bocchi the Rock!",
+        "Bocchi the Rock! Another Story SIDEROS RISING",
+        "mangá de bocchi the rock",
+        "spin-off de bocchi the rock"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/bicchitherockmanga-destacada.jpg",
+      "mediaQuery": "‘Bocchi the Rock!’ vai ganhar novo mangá spin-off em janeiro de 2027",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/bocchitherock-mangacapajp1.jpg",
+          "alt": "imagem: capa japonesa de Bocchi The Rock",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá Bocchi the Rock! ganhará um spin-off intitulado Bocchi the Rock! Another Story SIDEROS RISING. A obra será escrita e ilustrada por Ryuichi Sadamatsu e começa a ser publicada em 22 de janeiro, na edição de março da revista Manga Time Kirara Max, da editora Houbunsha. A sinopse oficial ainda não foi divulgada. Em 2023, um mangá derivado foi anunciado, mas não foi confirmado se esse é o mesmo projeto daquela época.",
+          "runs": [
+            {
+              "text": "O mangá "
+            },
+            {
+              "text": "Bocchi the Rock!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ganhará um "
+            },
+            {
+              "text": "spin-off",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " intitulado "
+            },
+            {
+              "text": "Bocchi the Rock! Another Story SIDEROS RISING",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". A obra será escrita e ilustrada por "
+            },
+            {
+              "text": "Ryuichi Sadamatsu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e começa a ser publicada em"
+            },
+            {
+              "text": " 22 de janeiro",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", na edição de março da revista"
+            },
+            {
+              "text": " Manga Time Kirara Max",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", da editora "
+            },
+            {
+              "text": "Houbunsha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A sinopse oficial ainda não foi divulgada. Em 2023, "
+            },
+            {
+              "text": "um mangá derivado foi anunciado",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2023/04/03/bocchi-the-rock-manga-spin-off-e-anunciado/"
+            },
+            {
+              "text": ", mas não foi confirmado se esse é o mesmo projeto daquela época."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A novidade chega após o retorno do mangá original, que estava em hiato desde dezembro de 2025. A pausa foi estendida para que a autora Aki Hamaji pudesse se recuperar de um problema de saúde não especificado. Na ocasião, ela explicou que enfrentava dificuldades físicas havia vários meses e fez questão de esclarecer que sua condição não estava relacionada à saúde mental. A publicação chegou a planejar o retorno da série para maio, mas a previsão foi alterada. O mangá voltou a ser publicado em junho.",
+          "runs": [
+            {
+              "text": "A novidade chega após o "
+            },
+            {
+              "text": "retorno do mangá original",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", que estava em hiato desde dezembro de 2025. A pausa foi estendida para que a autora "
+            },
+            {
+              "text": "Aki Hamaji",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " pudesse se recuperar de um problema de saúde não especificado. Na ocasião, ela explicou que enfrentava dificuldades físicas havia vários meses e fez questão de esclarecer que sua condição não estava relacionada à saúde mental. A publicação chegou a planejar o retorno da série para maio, mas a previsão foi alterada. O mangá voltou a ser publicado em junho."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/bocchitherock-mangacapajp1.jpg",
+          "alt": "imagem: capa japonesa de Bocchi The Rock"
+        },
+        {
+          "type": "paragraph",
+          "text": "Capa da série principal. | Imagem: Reprodução/Houbunsha",
+          "runs": [
+            {
+              "text": "Capa da série principal. | Imagem: Reprodução/Houbunsha"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bocchi the Rock! acompanha Hitori Goto, uma garota extremamente tímida que deseja fazer amigos, mas tem tanta dificuldade para se aproximar de outras pessoas que passa os anos do ensino fundamental aprendendo a tocar guitarra. Sua esperança é se tornar boa o suficiente para que alguém a convide para uma banda. A oportunidade aparece quando Nijika Ijichi a encontra e pede que ela substitua o guitarrista de seu grupo durante a primeira apresentação ao vivo da formação.",
+          "runs": [
+            {
+              "text": "Bocchi the Rock!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " acompanha Hitori Goto, uma garota extremamente tímida que deseja fazer amigos, mas tem tanta dificuldade para se aproximar de outras pessoas que passa os anos do ensino fundamental aprendendo a tocar guitarra. Sua esperança é se tornar boa o suficiente para que alguém a convide para uma banda. A oportunidade aparece quando Nijika Ijichi a encontra e pede que ela substitua o guitarrista de seu grupo durante a primeira apresentação ao vivo da formação."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A série começou a ser publicada em dezembro de 2017 na já mencionada revista Manga Time Kirara Max e continua em andamento, já com oito volumes compilados. Aqui no Brasil, o mangá ainda não é publicado por nenhuma editora. Contudo, a adaptação em animê, lançada em 2022, está disponível na Crunchyroll.",
+          "runs": [
+            {
+              "text": "A série começou a ser publicada em dezembro de 2017 na já mencionada revista "
+            },
+            {
+              "text": "Manga Time Kirara Max",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e continua em andamento, já com oito volumes compilados. Aqui no Brasil, o mangá ainda não é publicado por nenhuma editora. Contudo, a adaptação em animê, lançada em 2022, está disponível na Crunchyroll."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Recentemente, também foi anunciado um filme prelúdio sobre Seika, irmã mais velha de Nijika, com estreia prevista para 2027 (leia clicando aqui).",
+          "runs": [
+            {
+              "text": "Recentemente, também foi anunciado um filme prelúdio sobre Seika, irmã mais velha de Nijika, com estreia prevista para 2027 (leia "
+            },
+            {
+              "text": "clicando aqui",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2026/11/03/bocchi-the-rock-tera-filme-preludio-sobre-seika-irma-mais-velha-de-nijika/"
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Manga Time Kirara Max via Anime News Network",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Manga Time Kirara Max ",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.dokidokivisual.com/magazine/kirara-forward/2027/02/13935/"
+            },
+            {
+              "text": "via",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Anime News Network",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T18:10:07.000Z",
+      "updatedAt": "2026-12-24T18:10:50.000Z",
+      "expiresAt": "2026-12-31T18:10:07.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027",
+          "publishedAt": "2026-12-24T18:10:07.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 342,
+      "qualityScore": 0.98,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-0ff23db6",
+      "slug": "anime-the-demons-are-planning-something-good-ganha-video-promocional-jbox-0ff23db6",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Animê ‘The Demons Are Planning Something Good’ ganha vídeo promocional",
+      "originalTitle": "Animê ‘The Demons Are Planning Something Good’ ganha vídeo promocional",
+      "summary": "O mangá de comédia The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru), de Takuji Kato, ganhará uma adaptação em animê em abril de 2027.",
+      "author": "Igor Lunei",
+      "tags": [
+        "Anime",
+        "animê de The Demons Are Planning Something Good",
+        "Ma no Mono-tachi wa Kuwadateru",
+        "The Demons Are Planning Something Good"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/anime-the-demons-are-planning-something-good-ganha-video-promocional",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/anime-the-demons-are-planning-something-good-ganha-video-promocional",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/the-demons-are-planning-something-good-destacada.jpg",
+      "mediaQuery": "Animê ‘The Demons Are Planning Something Good’ ganha vídeo promocional",
+      "mediaType": "anime",
+      "mediaGallery": [],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "O mangá de comédia The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru), de Takuji Kato, ganhará uma adaptação em animê em abril de 2027.",
+          "runs": [
+            {
+              "text": "O mangá de comédia "
+            },
+            {
+              "text": "The Demons Are Planning Something Good",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Ma no Mono-tachi wa Kuwadateru",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), de "
+            },
+            {
+              "text": "Takuji Kato",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", ganhará uma adaptação em animê em "
+            },
+            {
+              "text": "abril de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A Kadokawa divulgou o primeiro vídeo promocional da série. Confira:",
+          "runs": [
+            {
+              "text": "A "
+            },
+            {
+              "text": "Kadokawa",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " divulgou o primeiro vídeo promocional da série. Confira:"
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=N6N8QLyu6v4",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
+        },
+        {
+          "type": "paragraph",
+          "text": "A história acompanha os subordinados do Lorde Demônio responsáveis por desenvolver novas estratégias para enfrentar os heróis que tentam derrotar seu exército das trevas. O trabalho envolve uma série de tarefas de pesquisa e logística, desde manter armadilhas em funcionamento até inventar métodos cada vez mais criativos para atormentar, ferir e humilhar os humanos. Entre as experiências estão slimes que dissolvem apenas as roupas das vítimas e tentáculos capazes de imobilizar aventureiros.",
+          "runs": [
+            {
+              "text": "A história acompanha os subordinados do Lorde Demônio responsáveis por desenvolver novas estratégias para enfrentar os heróis que tentam derrotar seu exército das trevas. O trabalho envolve uma série de tarefas de pesquisa e logística, desde manter armadilhas em funcionamento até inventar métodos cada vez mais criativos para atormentar, ferir e humilhar os humanos. Entre as experiências estão slimes que dissolvem apenas as roupas das vítimas e tentáculos capazes de imobilizar aventureiros."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A produção é do estúdio TNK, com direção de Takuya Asaoka (Redo of Healer, Immoral Guild e VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream), composição de série de Kazuyuki Fudeyasu (Redo of Healer e Immoral Guild) e design de personagens de Hiraku Kaneko (Valkyrie Drive: Mermaid e Immoral Guild).",
+          "runs": [
+            {
+              "text": "A produção é do estúdio "
+            },
+            {
+              "text": "TNK",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", com direção de "
+            },
+            {
+              "text": "Takuya Asaoka",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Redo of Healer",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Immoral Guild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "VTuber Legend: How I Went Viral after Forgetting to Turn Off My Stream",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "), composição de série de "
+            },
+            {
+              "text": "Kazuyuki Fudeyasu",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Redo of Healer",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Immoral Guild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") e design de personagens de "
+            },
+            {
+              "text": "Hiraku Kaneko",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Valkyrie Drive: Mermaid",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "Immoral Guild",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kato começou a publicar a história em 2022 através de sua conta no Twitter/X. A serialização oficial teve início em março de 2023, no serviço de mangás digitais DraDra Sharp#, da Kadokawa, com ilustrações de Gashigashi. O quarto volume compilado foi lançado em 9 de julho.",
+          "runs": [
+            {
+              "text": "Kato começou a publicar a história em 2022 através de sua conta no Twitter/X. A serialização oficial teve início em março de 2023, no serviço de mangás digitais "
+            },
+            {
+              "text": "DraDra Sharp#",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", da Kadokawa, com ilustrações de "
+            },
+            {
+              "text": "Gashigashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". O quarto volume compilado foi lançado em 9 de julho."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Site oficial de The Demons Are Planning Something Good",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "Site oficial de The Demons Are Planning Something Good",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://manomono-anime.com/news/20261224/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T17:35:55.000Z",
+      "updatedAt": "2026-12-24T17:36:34.000Z",
+      "expiresAt": "2026-12-31T17:35:55.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/anime-the-demons-are-planning-something-good-ganha-video-promocional",
+          "publishedAt": "2026-12-24T17:35:55.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 237,
+      "qualityScore": 0.968,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 9,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 0,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-cba9db1e",
+      "slug": "homem-que-se-casou-com-hatsune-miku-recebe-condecoracao-do-imperador-do-japao-jbox-cba9db1e",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Homem que se “casou” com Hatsune Miku recebe condecoração do imperador do Japão",
+      "originalTitle": "Homem que se “casou” com Hatsune Miku recebe condecoração do imperador do Japão",
+      "summary": "Akihiko Kondo, japonês conhecido por realizar em 2018 uma cerimônia de “casamento” com a vocaloid Hatsune Miku (relembre o caso clicando aqui), recebeu a Medalha de Honra com Fita Azul-Escura do imperador do Japão após doar 5.000.039 ienes (cerca de R$175 mil) à cidade de Sapporo. A informação foi divulgada pelo próprio Kondo no sábado (19), em uma série de publicações na rede social X (antigo Twitter).",
+      "author": "Igor Lunei",
+      "tags": [
+        "Cotidiano",
+        "Música",
+        "Akihiko Kondo",
+        "Hatsune Miku",
+        "homem que se casou com hatsune miku"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/homem-que-se-casou-com-hatsune-miku-recebe-condecoracao-do-imperador-do-japao",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/homem-que-se-casou-com-hatsune-miku-recebe-condecoracao-do-imperador-do-japao",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/akihiko-kondo-2026-destacada.jpg",
+      "mediaQuery": "Homem que se “casou” com Hatsune Miku recebe condecoração do imperador do Japão",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/X2Twitter.com_HZ4R8kXbIAAE31_.jpg",
+          "alt": "Imagem: Akihiko Kondo segurando um certificado do governo japonês",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Akihiko Kondo, japonês conhecido por realizar em 2018 uma cerimônia de “casamento” com a vocaloid Hatsune Miku (relembre o caso clicando aqui), recebeu a Medalha de Honra com Fita Azul-Escura do imperador do Japão após doar 5.000.039 ienes (cerca de R$175 mil) à cidade de Sapporo. A informação foi divulgada pelo próprio Kondo no sábado (19), em uma série de publicações na rede social X (antigo Twitter).",
+          "runs": [
+            {
+              "text": "Akihiko Kondo",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", japonês conhecido por realizar em 2018 uma cerimônia de “casamento” com a vocaloid "
+            },
+            {
+              "text": "Hatsune Miku",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " (relembre o caso "
+            },
+            {
+              "text": "clicando aqui",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.jbox.com.br/2018/11/13/japones-de-35-anos-se-casa-com-a-personagem-hatsune-miku/"
+            },
+            {
+              "text": "), recebeu a"
+            },
+            {
+              "text": " Medalha de Honra com Fita Azul-Escura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " do imperador do Japão após doar 5.000.039 ienes (cerca de R$175 mil) à cidade de Sapporo. A informação foi divulgada pelo próprio Kondo no sábado (19), em uma série de publicações na rede social X (antigo Twitter)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Segundo ele, a contribuição foi destinada ao turismo de Sapporo, onde fica a sede da Crypton Future Media, empresa responsável pela criação da personagem virtual. O dinheiro foi utilizado para ajudar a financiar o Festival de Neve de Sapporo de 2026. Kondo realizou a doação em 4 de novembro de 2025, data do seu aniversário de 8 anos do seu “casamento” com Miku. A condecoração foi entregue em 26 de agosto.",
+          "runs": [
+            {
+              "text": "Segundo ele, a contribuição foi destinada ao turismo de Sapporo, onde fica a sede da Crypton Future Media, empresa responsável pela criação da personagem virtual. O dinheiro foi utilizado para ajudar a financiar o Festival de Neve de Sapporo de 2026. Kondo realizou a doação em 4 de novembro de 2025, data do seu aniversário de 8 anos do seu “casamento” com Miku. A condecoração foi entregue em 26 de agosto."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/X2Twitter.com_HZ4R8kXbIAAE31_.jpg",
+          "alt": "Imagem: Akihiko Kondo segurando um certificado do governo japonês"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: @akihikokondosk no X/Reprodução",
+          "runs": [
+            {
+              "text": "Imagem: @akihikokondosk no X/Reprodução"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Kondo realizou a cerimônia com a personagem Vocaloid em novembro de 2018, embora a união não tenha reconhecimento legal. O evento contou com 39 convidados, número escolhido como referência à pronúncia do nome Miku em japonês, que pode ser associada aos números três (mi) e nove (ku). A mãe e a irmã de Kondo não compareceram à celebração.",
+          "runs": [
+            {
+              "text": "Kondo realizou a cerimônia com a personagem Vocaloid em novembro de 2018, embora a união não tenha reconhecimento legal. O evento contou com 39 convidados, número escolhido como referência à pronúncia do nome Miku em japonês, que pode ser associada aos números três (mi) e nove (ku). A mãe e a irmã de Kondo não compareceram à celebração."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: @akihikokondosk no X",
+          "runs": [
+            {
+              "text": "Fonte: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "@akihikokondosk no X",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://x.com/akihikokondosk/status/2134165380197445882"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T16:47:14.000Z",
+      "updatedAt": "2026-12-24T16:49:27.000Z",
+      "expiresAt": "2026-12-31T16:47:14.000Z",
+      "category": "Notícias",
+      "eventType": "OTHER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/homem-que-se-casou-com-hatsune-miku-recebe-condecoracao-do-imperador-do-japao",
+          "publishedAt": "2026-12-24T16:47:14.000Z",
+          "author": "Igor Lunei"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 221,
+      "qualityScore": 0.965,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 8,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
+    {
+      "id": "jbox-766843c5",
+      "slug": "minha-amiga-nokotan-e-um-cervo-chega-ao-fim-no-proximo-capitulo-jbox-766843c5",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "‘Minha Amiga Nokotan é um Cervo’ chega ao fim no próximo capítulo",
+      "originalTitle": "‘Minha Amiga Nokotan é um Cervo’ chega ao fim no próximo capítulo",
+      "summary": "Foi divulgado pela autora Oshioshio que o mangá Minha Amiga Nokotan é um Cervo (Shikanoko Nokonoko Koshitantan) vai chegar ao fim no próximo capítulo, previsto para janeiro. A versão encadernada vai ser encerrada com um total de 10 volumes e 64 capítulos.",
+      "author": "Teke",
+      "tags": [
+        "Mangá",
+        "Minha Amiga Nokotan é um Cervo",
+        "My Deer Friend Nokotan",
+        "Nokotan final",
+        "Oshioshio",
+        "Shikanoko Nokonoko Koshitantan"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/24/minha-amiga-nokotan-e-um-cervo-chega-ao-fim-no-proximo-capitulo",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/24/minha-amiga-nokotan-e-um-cervo-chega-ao-fim-no-proximo-capitulo",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/Minha-Amiga-Nokotan-e-um-Cervo-manga-destacada.jpg",
+      "mediaQuery": "‘Minha Amiga Nokotan é um Cervo’ chega ao fim no próximo capítulo",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/minha-amiga-nokotan-e-um-cervo-volume-1.jpg",
+          "alt": "imagem: capa do volume 1 'Minha Amiga Nokotan é um Cervo'. A personagem titular, uma garota com chifres de cervo, aparece comendo um biscoito ao lado de cervos de verdade.",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Foi divulgado pela autora Oshioshio que o mangá Minha Amiga Nokotan é um Cervo (Shikanoko Nokonoko Koshitantan) vai chegar ao fim no próximo capítulo, previsto para janeiro. A versão encadernada vai ser encerrada com um total de 10 volumes e 64 capítulos.",
+          "runs": [
+            {
+              "text": "Foi divulgado pela autora "
+            },
+            {
+              "text": "Oshioshio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " que o mangá "
+            },
+            {
+              "text": "Minha Amiga Nokotan é um Cervo",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Shikanoko Nokonoko Koshitantan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ") vai chegar ao fim no próximo capítulo, previsto para janeiro. A versão encadernada vai ser encerrada com um total de 10 volumes e 64 capítulos."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A autora aproveitou a oportunidade para agradecer ao público internacional e todos os responsáveis pelas traduções da série fora do Japão.",
+          "runs": [
+            {
+              "text": "A autora aproveitou a oportunidade para "
+            },
+            {
+              "text": "agradecer ao público internacional e todos os responsáveis pelas traduções da série fora do Japão",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://x.com/oshioshio_info/status/2135984804466471257"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/minha-amiga-nokotan-e-um-cervo-volume-1.jpg",
+          "alt": "imagem: capa do volume 1 'Minha Amiga Nokotan é um Cervo'. A personagem titular, uma garota com chifres de cervo, aparece comendo um biscoito ao lado de cervos de verdade."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Divulgação/Kodansha",
+          "runs": [
+            {
+              "text": "Imagem: Divulgação/Kodansha"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Minha Amiga Nokotan é um Cervo começou a ser publicado em 2019 na Shonen Magazine Edge, passando a ser lançado depois no Magazine Pocket, ambos da Kodansha. A história é uma comédia do absurdo, onde acompanhamos Torako Koshi, uma colegial que esconde um passado como ex-delinquente e tem sua vida transformada em um caos após encontrar uma menina presa no poste… por conta de seus chifres de cervo.",
+          "runs": [
+            {
+              "text": "Minha Amiga Nokotan é um Cervo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " começou a ser publicado em 2019 na "
+            },
+            {
+              "text": "Shonen Magazine Edge",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", passando a ser lançado depois no "
+            },
+            {
+              "text": "Magazine Pocket",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", ambos da "
+            },
+            {
+              "text": "Kodansha",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". A história é uma comédia do absurdo, onde acompanhamos Torako Koshi, uma colegial que esconde um passado como ex-delinquente e tem sua vida transformada em um caos após encontrar uma menina presa no poste… por conta de seus chifres de cervo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá ganhou uma adaptação para animê em 2024, tendo contado com 12 episódios ao todo. A série teve produção do WIT Studio, sendo dirigida por Masahiko Oota (Himouto! Umaru-chan). No Brasil, passou por tudo quanto é canto: licenciado originalmente pela REMOW, foi exibido dublado no já extinto Anime Onegai, versão disponível atualmente no Prime Video, PlutoTV, Band Play e no canal de YouTube da própria distribuidora. A Crunchyroll e o Mercado Play disponibilizam o animê apenas legendado. Ainda houve uma passagem também pelo +SBT.",
+          "runs": [
+            {
+              "text": "O mangá ganhou uma adaptação para animê em 2024, tendo contado com 12 episódios ao todo. A série teve produção do "
+            },
+            {
+              "text": "WIT Studio",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", sendo dirigida por "
+            },
+            {
+              "text": "Masahiko Oota",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " ("
+            },
+            {
+              "text": "Himouto! Umaru-chan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "). No Brasil, passou por tudo quanto é canto: licenciado originalmente pela REMOW, foi exibido dublado no já extinto "
+            },
+            {
+              "text": "Anime Onegai",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", versão disponível atualmente no "
+            },
+            {
+              "text": "Prime Video",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "PlutoTV,",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " "
+            },
+            {
+              "text": "Band Play ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "e no "
+            },
+            {
+              "text": "canal de YouTube",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.youtube.com/watch?v=vJMhT9bZlMU"
+            },
+            {
+              "text": " da própria distribuidora. A "
+            },
+            {
+              "text": "Crunchyroll",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e o "
+            },
+            {
+              "text": "Mercado Play",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " disponibilizam o animê apenas legendado. Ainda houve uma passagem também pelo +SBT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nokotan chegou até mesmo a ser exibido na TV brasileira em dois canais, tendo passagens pela TV Cultura e PlayTV. Apesar da exibição prolífica do animê, o mangá ainda é inédito no Brasil.",
+          "runs": [
+            {
+              "text": "Nokotan",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " chegou até mesmo a ser exibido na TV brasileira em dois canais, tendo passagens pela"
+            },
+            {
+              "text": " TV Cultura",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " e "
+            },
+            {
+              "text": "PlayTV",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Apesar da exibição prolífica do animê, o mangá ainda é inédito no Brasil."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: Oshioshio (X/Twitter)",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "Oshioshio (X/Twitter)",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://x.com/oshioshio_info/status/2135639631656087897"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-24T16:33:50.000Z",
+      "updatedAt": "2026-12-24T18:19:05.000Z",
+      "expiresAt": "2026-12-31T16:33:50.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/24/minha-amiga-nokotan-e-um-cervo-chega-ao-fim-no-proximo-capitulo",
+          "publishedAt": "2026-12-24T16:33:50.000Z",
+          "author": "Teke"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 271,
+      "qualityScore": 0.973,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 10,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-1636ed70",
       "slug": "anime-de-that-time-i-got-reincarnated-as-a-slime-clayman-s-revenge-estreia-em-abril-de-2027-jbox-1636ed70",
@@ -1089,385 +2366,6 @@
         "contentMode": "full",
         "mediaCount": 2,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "animenew-b270bca3",
-      "slug": "the-demons-are-planning-something-good-ganha-lancamento-animenew-b270bca3",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "The Demons Are Planning Something Good ganha lançamento",
-      "originalTitle": "The Demons Are Planning Something Good ganha lançamento",
-      "summary": "The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru) estreia em abril de 2027. A Kadokawa confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do anime.",
-      "author": "AnimeNew",
-      "tags": [
-        "Animes",
-        "Notícias",
-        "Ma no Mono-tachi wa Kuwadateru",
-        "The Demons Are Planning Something Good",
-        "TNK"
-      ],
-      "url": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
-      "sourceUrl": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
-      "image": "",
-      "mediaQuery": "The Demons Are Planning Something Good ganha lançamento",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "The Demons Are Planning Something Good (Ma no Mono-tachi wa Kuwadateru) estreia em abril de 2027. A Kadokawa confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do anime.",
-          "runs": [
-            {
-              "text": "The Demons Are Planning Something Good",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Ma no Mono-tachi wa Kuwadater",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "u) estreia em abril de 2027. A "
-            },
-            {
-              "text": "Kadokawa",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " confirmou o mês nesta quinta-feira (24), com um teaser que também apresenta novos integrantes do elenco do "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Anime The Demons Are Planning Something Good estreia em 2027",
-              "runs": [
-                {
-                  "text": "Anime The Demons Are Planning Something Good estreia em 2027",
-                  "href": "https://animenew.com.br/the-demons-are-planning-something-good-anime-2027"
-                }
-              ]
-            },
-            {
-              "text": "Ma no Mono-tachi wa Kuwadateru ganha anime",
-              "runs": [
-                {
-                  "text": "Ma no Mono-tachi wa Kuwadateru ganha anime",
-                  "href": "https://animenew.com.br/ma-no-mono-tachi-wa-kuwadateru-ganha-anime"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=N6N8QLyu6v4",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/N6N8QLyu6v4"
-        },
-        {
-          "type": "paragraph",
-          "text": "Hiroyuki Yoshino dubla Hypnoeye, Shūichirō Umeda interpreta Metamoworm e Hikaru Tōno dá voz a Shirley. Junichi Suwabe, Wakana Kuramochi e Haruka Shiraishi já estavam confirmados como Lord Mercy-Snare, Letze e Melisha.",
-          "runs": [
-            {
-              "text": "Hiroyuki Yoshino",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dubla "
-            },
-            {
-              "text": "Hypnoeye",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Shūichirō Umeda",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " interpreta "
-            },
-            {
-              "text": "Metamoworm",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Hikaru Tōno",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dá voz a Shirley. "
-            },
-            {
-              "text": "Junichi Suwabe",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Wakana Kuramochi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " e "
-            },
-            {
-              "text": "Haruka Shiraishi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " já estavam confirmados como Lord "
-            },
-            {
-              "text": "Mercy-Snare",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", "
-            },
-            {
-              "text": "Letze e Melisha",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História da comédia",
-          "runs": [
-            {
-              "text": "História da comédia"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Manter um exército das trevas dá trabalho. Para impedir que os heróis cheguem ao chefe final sem dificuldades, os subordinados do Rei Demônio pesquisam armadilhas e criaturas cada vez mais inusitadas. Entre os projetos estão tentáculos e uma gosma que derrete apenas roupas.",
-          "runs": [
-            {
-              "text": "Manter um exército das trevas dá trabalho. Para impedir que os heróis cheguem ao chefe final sem dificuldades, os subordinados do Rei Demônio pesquisam armadilhas e criaturas cada vez mais inusitadas. Entre os projetos estão tentáculos e uma gosma que derrete apenas roupas.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "Produção do anime",
-          "runs": [
-            {
-              "text": "Produção do anime"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Takuya Asaoka dirige a série no estúdio TNK, com composição de Kazuyuki Fudeyasu e design de personagens de Hiraku Kaneko. Os três trabalharam juntos em Immoral Guild.",
-          "runs": [
-            {
-              "text": "Takuya Asaoka",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " dirige a série no estúdio "
-            },
-            {
-              "text": "TNK",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", com composição de Kazuyuki Fudeyasu e design de personagens de "
-            },
-            {
-              "text": "Hiraku Kaneko",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". Os três trabalharam juntos em Immoral Guild."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Takuji Katō começou a publicar a história no Twitter em 2022. O mangá, com ilustrações de Gashigashi, é serializado desde março de 2023 no DraDra Sharp#, da Kadokawa, e chegou ao quarto volume em julho.",
-          "runs": [
-            {
-              "text": "Takuji Katō",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " começou a publicar a história no Twitter em 2022. O "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": ", com ilustrações de "
-            },
-            {
-              "text": "Gashigashi",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", é serializado desde março de 2023 no "
-            },
-            {
-              "text": "DraDra Sharp#",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", da "
-            },
-            {
-              "text": "Kadokawa",
-              "href": "https://animenew.com.br/tag/kadokawa/"
-            },
-            {
-              "text": ", e chegou ao quarto volume em julho."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Site Oficial",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Site Oficial",
-              "href": "https://manomono-anime.com/news/20261224/"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em The Demons Are Planning Something Good ganha lançamento.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "The Demons Are Planning Something Good ganha lançamento",
-              "href": "https://animenew.com.br/the-demons-are-planning-something-good-abril/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-24T14:17:23.000Z",
-      "updatedAt": "2026-12-24T14:17:23.000Z",
-      "expiresAt": "2026-12-31T14:17:23.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/the-demons-are-planning-something-good-abril",
-          "publishedAt": "2026-12-24T14:17:23.000Z",
-          "author": "AnimeNew"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 218,
-      "qualityScore": 0.828,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     },
@@ -3854,284 +4752,6 @@
       }
     },
     {
-      "id": "animenew-009f4d18",
-      "slug": "manga-de-my-deer-friend-nokotan-termina-no-proximo-capitulo-animenew-009f4d18",
-      "source": "AnimeNew",
-      "sourceType": "ANIMENEW",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
-      "originalTitle": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
-      "summary": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
-      "author": "Rafael Shinzo",
-      "tags": [
-        "Mangás",
-        "Notícias",
-        "My Deer Friend Nokotan",
-        "Oshioshio",
-        "Shikanoko Nokonoko Koshitantan"
-      ],
-      "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
-      "sourceUrl": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
-      "image": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
-      "mediaQuery": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
-      "mediaType": "manga",
-      "mediaGallery": [
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
-          "alt": "",
-          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
-        }
-      ],
-      "mediaEmbeds": [],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "O mangá de My Deer Friend Nokotan vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês Magazine Pocket. A comédia de Oshioshio, conhecida no Japão como Shikanoko Nokonoko Koshitantan, encerra uma trajetória de sete anos.",
-          "runs": [
-            {
-              "text": "O "
-            },
-            {
-              "text": "mangá de My Deer Friend Nokotan",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " vai terminar no próximo capítulo. O aviso apareceu no capítulo 63, publicado nesta quarta-feira (23) no aplicativo japonês "
-            },
-            {
-              "text": "Magazine Pocket",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". A comédia de Oshioshio, conhecida no Japão como "
-            },
-            {
-              "text": "Shikanoko Nokonoko Koshitantan",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", encerra uma trajetória de sete anos."
-            }
-          ]
-        },
-        {
-          "type": "list",
-          "ordered": false,
-          "items": [
-            {
-              "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
-              "runs": [
-                {
-                  "text": "Mangá de Lycoris Recoil chega ao fim em dois capítulos",
-                  "href": "https://animenew.com.br/manga-lycoris-recoil-terminara-dois-capitulos"
-                }
-              ]
-            },
-            {
-              "text": "Nokotan é destaque em nova arte inspirada em Rambo",
-              "runs": [
-                {
-                  "text": "Nokotan é destaque em nova arte inspirada em Rambo",
-                  "href": "https://animenew.com.br/nokotan-e-destaque-em-nova-arte-inspirada-em-rambo"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário.",
-          "runs": [
-            {
-              "text": "A página oficial da série prevê a próxima atualização para 20 de janeiro. Portanto, o capítulo final deve sair nessa data, se não houver mudança no calendário."
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "url": "https://wp.animenew.com.br/wp-content/uploads/2026/12/My-Deer-Friend-Nokotan-Vol.-1.webp",
-          "caption": "© Nokotan, Kodansha, Seven Seas Entertainment"
-        },
-        {
-          "type": "heading",
-          "text": "Trajetória do mangá de My Deer Friend Nokotan",
-          "runs": [
-            {
-              "text": "Trajetória do mangá de My Deer Friend Nokotan"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Oshioshio lançou o mangá em novembro de 2019, na revista Shōnen Magazine Edge, da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o Magazine Pocket em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro.",
-          "runs": [
-            {
-              "text": "Oshioshio lançou o "
-            },
-            {
-              "text": "mangá",
-              "href": "https://animenew.com.br/mangas"
-            },
-            {
-              "text": " em novembro de 2019, na revista "
-            },
-            {
-              "text": "Shōnen Magazine Edge",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", da Kodansha. Com o fim da publicação em outubro de 2023, a obra passou para o "
-            },
-            {
-              "text": "Magazine Pocket",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " em dezembro. O nono volume chegou às lojas japonesas em 9 de novembro."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Além disso, a história ganhou um anime em julho de 2024, pelo WIT Studio. A série tem 12 episódios e foi exibida pela Crunchyroll.",
-          "runs": [
-            {
-              "text": "Além disso, a história ganhou um "
-            },
-            {
-              "text": "anime",
-              "href": "https://animenew.com.br/animes"
-            },
-            {
-              "text": " em julho de 2024, pelo "
-            },
-            {
-              "text": "WIT Studio",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ". A série tem 12 episódios e foi exibida pela "
-            },
-            {
-              "text": "Crunchyroll",
-              "href": "https://animenew.com.br/tag/crunchyroll/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "text": "História de Nokotan",
-          "runs": [
-            {
-              "text": "História de Nokotan"
-            }
-          ],
-          "level": 3
-        },
-        {
-          "type": "paragraph",
-          "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
-          "runs": [
-            {
-              "text": "Torako esconde de todos que já foi delinquente e mantém a imagem de aluna perfeita. Porém, tudo muda com a chegada de Nokotan, uma estudante transferida que tem chifres de cervo e fareja o seu segredo. A partir daí, o caos acompanha as duas na escola, e Torako tenta entender se a colega é um cervo, uma garota ou algo entre os dois.",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: Magazine Pocket, ANN",
-          "runs": [
-            {
-              "text": "Fonte: "
-            },
-            {
-              "text": "Magazine Pocket",
-              "href": "https://pocket.shonenmagazine.com/episode/14079602755462276050"
-            },
-            {
-              "text": ", ANN"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Este artigo foi publicado originalmente no AnimeNew. Leia a versão completa em Mangá de My Deer Friend Nokotan termina no próximo capítulo.",
-          "runs": [
-            {
-              "text": "Este artigo foi publicado originalmente no "
-            },
-            {
-              "text": "AnimeNew",
-              "href": "https://animenew.com.br/"
-            },
-            {
-              "text": ".  Leia a versão completa em "
-            },
-            {
-              "text": "Mangá de My Deer Friend Nokotan termina no próximo capítulo",
-              "href": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina/"
-            },
-            {
-              "text": "."
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-24T01:21:41.000Z",
-      "updatedAt": "2026-12-24T01:21:41.000Z",
-      "expiresAt": "2026-12-31T01:21:41.000Z",
-      "category": "Mangás & novels",
-      "eventType": "MANGA",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "AnimeNew",
-          "url": "https://animenew.com.br/manga-de-my-deer-friend-nokotan-termina",
-          "publishedAt": "2026-12-24T01:21:41.000Z",
-          "author": "Rafael Shinzo"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 264,
-      "qualityScore": 0.973,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "rss-full",
-        "contentMode": "full",
-        "mediaCount": 1,
-        "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
       "id": "jbox-6bd4b5ac",
       "slug": "politicas-de-direitos-autorais-da-bandai-namco-proibem-uso-e-criacao-pessoal-jbox-6bd4b5ac",
       "source": "JBox",
@@ -5019,6 +5639,7 @@
       "summary": "No dia 15 de janeiro, a partir das 19h, o projeto Anime Voices Brasil retorna para apresentar o especial O Legado de Anísio Mello Júnior & Toninho Ghizzi, no Teatro FECAP. A apresentação nasce como um tributo a Anísio Mello Júnior e Toninho Ghizzi, duas figuras marcantes da música de animês e tokusatsu no país, falecidas em 2025.",
       "author": "Equipe JBox",
       "tags": [
+        "Anime",
         "Eventos",
         "Música",
         "anime voices brasil",
@@ -5643,7 +6264,7 @@
       ],
       "contentMode": "full",
       "publishedAt": "2026-12-23T17:03:36.000Z",
-      "updatedAt": "2026-12-23T17:11:30.000Z",
+      "updatedAt": "2026-12-24T16:46:26.000Z",
       "expiresAt": "2026-12-30T17:03:36.000Z",
       "category": "Notícias",
       "eventType": "OTHER",
