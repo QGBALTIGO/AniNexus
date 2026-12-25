@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:45:46.932Z",
+  "generatedAt": "2026-12-25T20:54:48.284Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 34,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,370 @@
     }
   ],
   "stats": {
-    "collected": 44,
-    "grouped": 25,
-    "published": 25,
-    "newStories": 25,
-    "fullArticles": 25,
+    "collected": 45,
+    "grouped": 24,
+    "published": 24,
+    "newStories": 24,
+    "fullArticles": 24,
     "previewArticles": 0,
-    "avgWords": 333,
-    "withHeroImage": 23,
-    "withOrderedMedia": 24,
+    "avgWords": 340,
+    "withHeroImage": 22,
+    "withOrderedMedia": 23,
     "skippedTranslation": 0,
-    "skippedQuality": 16,
-    "durationMs": 6947
+    "skippedQuality": 18,
+    "durationMs": 16419
   },
   "items": [
+    {
+      "id": "jbox-1cf9a294",
+      "slug": "manga-de-yu-gi-oh-ganha-nova-publicacao-pela-jbc-em-2027-jbox-1cf9a294",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Mangá de ‘Yu-Gi-Oh!’ ganha nova publicação pela JBC em 2027",
+      "originalTitle": "Mangá de ‘Yu-Gi-Oh!’ ganha nova publicação pela JBC em 2027",
+      "summary": "Enquanto muitos por aí se preparavam para cear, a JBC anunciou que o mangá de Yu-Gi-Oh! enfim terá uma nova publicação, retornando ao catálogo da editora. O anúncio foi feito durante um vídeo de retrospectiva dos lançamentos e novos títulos prometidos em 2026.",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Mangá",
+        "mangás jbc 2027",
+        "quando sai o mangá do yugioh",
+        "yugioh jbc",
+        "yugioh mangá"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/25/manga-de-yu-gi-oh-ganha-nova-publicacao-pela-jbc-em-2027",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/25/manga-de-yu-gi-oh-ganha-nova-publicacao-pela-jbc-em-2027",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/YUGIOH-MANGA-DESTACADA.jpg",
+      "mediaQuery": "Mangá de ‘Yu-Gi-Oh!’ ganha nova publicação pela JBC em 2027",
+      "mediaType": "anime",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/yugiohmillenium-capajp1.jpg",
+          "alt": "imagem: capa do volume 1 japonês de Yu-Gi-Oh! bunkoban",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/yugiohjbc2006-2010.png",
+          "alt": "imagem: capas dos volume 1 e 38 da primeira edição de Yu-Gi-Oh! pela JBC",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [
+        {
+          "type": "youtube",
+          "url": "https://www.youtube-nocookie.com/embed/j4UozruTA6Q"
+        }
+      ],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Enquanto muitos por aí se preparavam para cear, a JBC anunciou que o mangá de Yu-Gi-Oh! enfim terá uma nova publicação, retornando ao catálogo da editora. O anúncio foi feito durante um vídeo de retrospectiva dos lançamentos e novos títulos prometidos em 2026.",
+          "runs": [
+            {
+              "text": "Enquanto muitos por aí se preparavam para cear, a "
+            },
+            {
+              "text": "JBC",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " anunciou que o mangá de "
+            },
+            {
+              "text": "Yu-Gi-Oh!",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "enfim terá uma nova publicação, retornando ao catálogo da editora. O anúncio foi feito durante um vídeo de retrospectiva dos lançamentos e novos títulos prometidos em 2026."
+            }
+          ]
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "url": "https://www.youtube.com/watch?v=j4UozruTA6Q",
+          "embedUrl": "https://www.youtube-nocookie.com/embed/j4UozruTA6Q"
+        },
+        {
+          "type": "heading",
+          "text": "Edição do Milênio",
+          "runs": [
+            {
+              "text": "Edição do Milênio",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 3
+        },
+        {
+          "type": "paragraph",
+          "text": "Como Marcelo Del Greco mostrou, a republicação da obra vai ter como base a chamada “Edição do Milênio”, que reduz os 38 tomos da versão tradicional para 22 volumes, apresentando também novas artes de capa. No Japão, essa versão saiu entre 2007 e 2008, no formato conhecido como bunkoban, um encadernado menorzinho, tamanho de bolso. Ainda assim, isso não significa que o mangá no Brasil terá esse tamanho.",
+          "runs": [
+            {
+              "text": "Como Marcelo Del Greco mostrou, a republicação da obra vai ter como base a chamada "
+            },
+            {
+              "text": "“Edição do Milênio”",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", que reduz os 38 tomos da versão tradicional para"
+            },
+            {
+              "text": " 22 volumes",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", apresentando também novas artes de capa. No Japão, essa versão saiu entre 2007 e 2008, no formato conhecido como "
+            },
+            {
+              "text": "bunkoban",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", um encadernado menorzinho, tamanho de bolso. Ainda assim, isso não significa que o mangá no Brasil terá esse tamanho."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Por enquanto, não temos mais nenhum detalhe de como funcionará essa publicação, há tempos bastante pedida pelo público da editora. A previsão, de acordo com as palavras do publisher Cassius Medauar, é de que o 1º volume esteja nas lojas no 1º semestre de 2027.",
+          "runs": [
+            {
+              "text": "Por enquanto, não temos mais nenhum detalhe de como funcionará essa publicação, há tempos bastante pedida pelo público da editora. A previsão, de acordo com as palavras do publisher Cassius Medauar, é de que o 1º volume esteja nas lojas no"
+            },
+            {
+              "text": " 1º semestre de 2027",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/yugiohmillenium-capajp1.jpg",
+          "alt": "imagem: capa do volume 1 japonês de Yu-Gi-Oh! bunkoban"
+        },
+        {
+          "type": "paragraph",
+          "text": "Capa japonesa. | Imagem: Reprodução/Kazuki Takahashi/Shueisha",
+          "runs": [
+            {
+              "text": "Capa japonesa. | Imagem: Reprodução/Kazuki Takahashi/Shueisha"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fenômeno multimídia, Yu-Gi-Oh! é uma criação do já falecido Kazuki Takahashi, nascendo nas páginas da Shonen Jump em 1996 e chegando ao fim em 2004. A história começa envolvendo o protagonista em uma série de jogos variados, mas posteriormente deriva para o jogo de cartas que é até hoje um enorme sucesso, com múltiplos spin-offs, títulos para videogames e filmes.",
+          "runs": [
+            {
+              "text": "Fenômeno multimídia, "
+            },
+            {
+              "text": "Yu-Gi-Oh!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " é uma criação do já falecido"
+            },
+            {
+              "text": " Kazuki Takahashi",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", nascendo nas páginas da "
+            },
+            {
+              "text": "Shonen Jump",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " em 1996 e chegando ao fim em 2004. A história começa envolvendo o protagonista em uma série de jogos variados, mas posteriormente deriva para o jogo de cartas que é até hoje um enorme sucesso, com múltiplos spin-offs, títulos para videogames e filmes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O mangá nos apresenta ao pequeno amante de jogos Yugi Muto, que mora com seu avô, convenientemente dono de uma loja de jogos. O cotidiano escolar do garoto é complicado, com uma série de encrenqueiros querendo causar de graça com o coitado. Mas o destino muda após Yugi completar um antigo quebra-cabeças conhecido como o Enigma do Milênio, pro qual deseja pedir um amigo leal. Ao lado de um espírito misterioso, Yugi agora trava uma série de jogos das trevas, enquanto outras figuras surgem para cobiçar o seu tesouro.",
+          "runs": [
+            {
+              "text": "O mangá nos apresenta ao pequeno amante de jogos Yugi Muto, que mora com seu avô, convenientemente dono de uma loja de jogos. O cotidiano escolar do garoto é complicado, com uma série de encrenqueiros querendo causar de graça com o coitado. Mas o destino muda após Yugi completar um antigo quebra-cabeças conhecido como o Enigma do Milênio, pro qual deseja pedir um amigo leal. Ao lado de um espírito misterioso, Yugi agora trava uma série de jogos das trevas, enquanto outras figuras surgem para cobiçar o seu tesouro."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/yugiohjbc2006-2010.png",
+          "alt": "imagem: capas dos volume 1 e 38 da primeira edição de Yu-Gi-Oh! pela JBC"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/JBC",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/JBC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A JBC publicou Yu-Gi-Oh! por aqui entre 2006 e 2010. Ainda que tenha chegado um pouco tarde em relação ao sucesso da série animada exibida na Globo e na Nick anos antes, a editora concluiu todos os 38 volumes do formato original. Contudo, à época optou-se por usar os nomes adaptados da dublagem do animê (herdada da localização estadunidense da 4Kids), e espera-se que dessa vez sejam usados os nomes japoneses dos personagens (porém, vale frisar, isso é só uma especulação no momento).",
+          "runs": [
+            {
+              "text": "A JBC publicou "
+            },
+            {
+              "text": "Yu-Gi-Oh!",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " por aqui entre 2006 e 2010. Ainda que tenha chegado um pouco tarde em relação ao sucesso da série animada exibida na Globo e na Nick anos antes, a editora concluiu todos os 38 volumes do formato original. Contudo, à época optou-se por usar os nomes adaptados da dublagem do animê (herdada da localização estadunidense da 4Kids), e espera-se que dessa vez sejam usados os nomes japoneses dos personagens (porém, vale frisar, isso é só uma especulação no momento)."
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fonte: JBC no YouTube",
+          "runs": [
+            {
+              "text": "Fonte",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ": "
+            },
+            {
+              "text": "JBC no YouTube",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://www.youtube.com/watch?v=j4UozruTA6Q"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-25T20:49:36.000Z",
+      "updatedAt": "2026-12-25T20:50:09.000Z",
+      "expiresAt": "2027-01-01T20:49:36.000Z",
+      "category": "Trailers",
+      "eventType": "TRAILER",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/25/manga-de-yu-gi-oh-ganha-nova-publicacao-pela-jbc-em-2027",
+          "publishedAt": "2026-12-25T20:49:36.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 2,
+      "wordCount": 420,
+      "qualityScore": 0.995,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 15,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 2,
+        "embedCount": 1,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "jbox-47c69b98",
       "slug": "bocchi-the-rock-vai-ganhar-novo-manga-spin-off-em-janeiro-de-2027-jbox-47c69b98",
@@ -7740,7 +8090,7 @@
       "sourceCount": 1,
       "readingMinutes": 3,
       "wordCount": 500,
-      "qualityScore": 1,
+      "qualityScore": 0.941,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -7994,7 +8344,7 @@
       "sourceCount": 1,
       "readingMinutes": 2,
       "wordCount": 287,
-      "qualityScore": 0.976,
+      "qualityScore": 0.916,
       "contentVersion": 2,
       "coverage": {
         "facts": 0,
@@ -8855,623 +9205,6 @@
         "contentMode": "full",
         "mediaCount": 5,
         "embedCount": 0,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-6659c16d",
-      "slug": "diarios-de-uma-apotecaria-retorno-da-3-temporada-ganha-data-jbox-6659c16d",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
-      "originalTitle": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
-      "summary": "Após o fim do mais recente episódio de Diários de uma Apotecária (Kusuriya no Hitorigoto), foi divulgado que a terceira temporada do animê retorna agora apenas no dia 2 de abril de 2027. A divisão em duas partes já estava confirmada anteriormente.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "3ª temporada de Apotecária",
-        "Diários de uma Apotecária",
-        "Kusuriya no Hitorigoto"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-3a-temporada-destacada.jpg",
-      "mediaQuery": "Diários de uma Apotecária: Retorno da 3ª temporada ganha data",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/xz4oxoJD0JQ"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Após o fim do mais recente episódio de Diários de uma Apotecária (Kusuriya no Hitorigoto), foi divulgado que a terceira temporada do animê retorna agora apenas no dia 2 de abril de 2027. A divisão em duas partes já estava confirmada anteriormente.",
-          "runs": [
-            {
-              "text": "Após o fim do mais recente episódio de "
-            },
-            {
-              "text": "Diários de uma Apotecária",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ("
-            },
-            {
-              "text": "Kusuriya no Hitorigoto",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "), foi divulgado que a terceira temporada do animê retorna agora apenas no dia "
-            },
-            {
-              "text": "2 de abril de 2027.",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " A divisão em duas partes já estava confirmada anteriormente."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira a prévia divulgada:",
-          "runs": [
-            {
-              "text": "Confira a prévia divulgada:"
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=xz4oxoJD0JQ",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/xz4oxoJD0JQ"
-        },
-        {
-          "type": "paragraph",
-          "text": "A temporada atual de Apotecária foi iniciada no último dia 2 de outubro. A primeira parte contou ao todo com 12 episódios, que vão se somar a outros 12 na continuação que chega no ano que vem. Assim como as fases anteriores, a série foi exibida semanalmente na Crunchyroll, que continua lançando também a versão dublada.",
-          "runs": [
-            {
-              "text": "A temporada atual de "
-            },
-            {
-              "text": "Apotecária",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " foi iniciada no último dia 2 de outubro. A primeira parte contou ao todo com 12 episódios, que vão se somar a outros 12 na continuação que chega no ano que vem. Assim como as fases anteriores, a série foi exibida semanalmente na "
-            },
-            {
-              "text": "Crunchyroll",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", que continua lançando também a versão dublada."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Na história da terceira temporada, Jinshi recebe uma mensagem apontando que a nação está prestes a sofrer por causa de um desastre iminente e começa a pedir a ajuda de Maomao para investigar a possível causa. Enquanto isso, uma sacerdotisa misteriosa surge e começa a espalhar sua influência no país como uma suposta criatura divina com poderes mágicos.",
-          "runs": [
-            {
-              "text": "Na história da terceira temporada, Jinshi recebe uma mensagem apontando que a nação está prestes a sofrer por causa de um desastre iminente e começa a pedir a ajuda de Maomao para investigar a possível causa. Enquanto isso, uma sacerdotisa misteriosa surge e começa a espalhar sua influência no país como uma suposta criatura divina com poderes mágicos."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Apesar da pausa no animê, ainda teremos um gostinho de novidade da série antes da nova temporada. O filme Diários de uma Apotecária: O Tesouro da Falecida Dama chega aos cinemas brasileiros no dia 25 de março do ano que vem. O longa-metragem é uma história original escrita pela própria autora das light novels, Hyuganatsu.",
-          "runs": [
-            {
-              "text": "Apesar da pausa no animê, ainda teremos um gostinho de novidade da série antes da nova temporada. O filme "
-            },
-            {
-              "text": "Diários de uma Apotecária: O Tesouro da Falecida Dama",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "chega aos cinemas brasileiros no dia 25 de março do ano que vem",
-              "marks": [
-                "strong"
-              ],
-              "href": "https://www.jbox.com.br/2026/12/09/diarios-de-uma-apotecaria-filme-tem-datas-de-lancamento-fora-do-japao-divulgadas/"
-            },
-            {
-              "text": ". O longa-metragem é uma história original escrita pela própria autora das light novels, "
-            },
-            {
-              "text": "Hyuganatsu",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: TOHO Animation (YouTube)",
-          "runs": [
-            {
-              "text": "Fonte",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ": "
-            },
-            {
-              "text": "TOHO Animation (YouTube)",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://youtu.be/xz4oxoJD0JQ"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-18T20:03:35.000Z",
-      "updatedAt": "2026-12-18T20:05:17.000Z",
-      "expiresAt": "2026-12-25T20:03:35.000Z",
-      "category": "Episódios",
-      "eventType": "EPISODE",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/18/diarios-de-uma-apotecaria-retorno-da-3a-temporada-ganha-data",
-          "publishedAt": "2026-12-18T20:03:35.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 236,
-      "qualityScore": 0.907,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 9,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
-        "sourcePagesRead": 0
-      }
-    },
-    {
-      "id": "jbox-437abb08",
-      "slug": "pokemon-continuacao-de-horizontes-tem-trailer-divulgado-jbox-437abb08",
-      "source": "JBox",
-      "sourceType": "JBOX",
-      "sourceLanguage": "pt-BR",
-      "language": "pt-BR",
-      "title": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
-      "originalTitle": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
-      "summary": "Foi lançado nas redes oficiais de Pokémon um trailer para a próxima temporada do animê, que vai ser uma continuação de Horizontes. O vídeo foi divulgado após a exibição do último episódio da temporada atual, o 162.",
-      "author": "Teke",
-      "tags": [
-        "Anime",
-        "novo anime de pokemon",
-        "Pokémon 10ª geração",
-        "Pokémon Ventos e Ondas",
-        "Pokémon: Horizontes"
-      ],
-      "url": "https://www.jbox.com.br/2026/12/18/pokemon-continuacao-de-horizontes-tem-trailer-divulgado",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/18/pokemon-continuacao-de-horizontes-tem-trailer-divulgado",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/anipokemon2027-pv-destacada.jpg",
-      "mediaQuery": "Pokémon: Continuação de ‘Horizontes’ tem trailer divulgado",
-      "mediaType": "anime",
-      "mediaGallery": [],
-      "mediaEmbeds": [
-        {
-          "type": "youtube",
-          "url": "https://www.youtube-nocookie.com/embed/upjK7lOq3Y4"
-        }
-      ],
-      "sourceContent": [
-        {
-          "type": "paragraph",
-          "text": "Foi lançado nas redes oficiais de Pokémon um trailer para a próxima temporada do animê, que vai ser uma continuação de Horizontes. O vídeo foi divulgado após a exibição do último episódio da temporada atual, o 162.",
-          "runs": [
-            {
-              "text": "Foi lançado nas redes oficiais de "
-            },
-            {
-              "text": "Pokémon",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "um trailer para a próxima temporada do animê, que vai ser uma continuação de "
-            },
-            {
-              "text": "Horizontes",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ". O vídeo foi divulgado após a exibição do último episódio da temporada atual, o 162."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Confira:",
-          "runs": [
-            {
-              "text": "Confira:"
-            }
-          ]
-        },
-        {
-          "type": "blockquote",
-          "text": "アニポケ新シーズンの特別映像が公開！ 2027年10月に放送開始予定だよ。 続報も楽しみにしていてね！ https://t.co/RO2ehzEwCr #アニポケ #リコロイ https://t.co/xSjFb4f8xR — ポケモン公式 (@Pokemon_cojp) December 18, 2026",
-          "runs": [
-            {
-              "text": "アニポケ新シーズンの特別映像が公開！ 2027年10月に放送開始予定だよ。 続報も楽しみにしていてね！ https://t.co/RO2ehzEwCr #アニポケ #リコロイ https://t.co/xSjFb4f8xR — ポケモン公式 (@Pokemon_cojp) "
-            },
-            {
-              "text": "December 18, 2026",
-              "href": "https://x.com/Pokemon_cojp/status/2133871168788508805?ref_src=twsrc%5Etfw"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "O vídeo não dá detalhes do que vem por aí. Apenas mostra os personagens principais atuais reunidos e alguns Pokémon já conhecidos pelo público — nenhum sendo da futura 10ª geração. O animê retorna agora apenas em outubro de 2027, algo feito provavelmente feito para coincidir com o lançamento de Pokémon Ventos e Ondas, que estão previstos para o ano que vem, sendo lançamentos para Nintendo Switch 2.",
-          "runs": [
-            {
-              "text": "O vídeo não dá detalhes do que vem por aí. Apenas mostra os personagens principais atuais reunidos e alguns Pokémon já conhecidos pelo público — nenhum sendo da futura 10ª geração. O animê retorna agora apenas em "
-            },
-            {
-              "text": "outubro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": ", algo feito provavelmente feito para coincidir com o lançamento de "
-            },
-            {
-              "text": "Pokémon Ventos ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "e"
-            },
-            {
-              "text": " Ondas",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": ", que estão previstos para o ano que vem, sendo lançamentos para "
-            },
-            {
-              "text": "Nintendo Switch 2",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Pokémon Horizontes estreou no Japão em abril de 2023, sendo a série que sucedeu a longa saga de Ash Ketchum (1997 — 2022). Ganhou exibição internacional pela Netflix a partir de março do ano seguinte. Quando começou, o animê acompanhou o lançamento da nova geração dos jogos de Pokémon, com a dupla Scarlet & Violet — que trouxe mais elementos de mundo aberto, sem um caminho “certo” para o jogador seguir pelos ginásios, sendo possível montar sua própria jornada. O lançamento dos jogos ocorreu em 18 de novembro de 2022, apenas para Nintendo Switch.",
-          "runs": [
-            {
-              "text": "Pokémon Horizontes",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " estreou no Japão em abril de 2023, sendo a série que sucedeu a longa saga de Ash Ketchum (1997 — 2022). Ganhou exibição internacional pela Netflix a partir de março do ano seguinte. Quando começou, o animê acompanhou o lançamento da nova geração dos jogos de "
-            },
-            {
-              "text": "Pokémon",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ", com a dupla "
-            },
-            {
-              "text": "Scarlet & Violet",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " — que trouxe mais elementos de mundo aberto, sem um caminho “certo” para o jogador seguir pelos ginásios, sendo possível montar sua própria jornada. O lançamento dos jogos ocorreu em 18 de novembro de 2022, apenas para "
-            },
-            {
-              "text": "Nintendo Switch",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A história de Horizontes é centrada principalmente na dupla Liko e Rain (Roy na versão original). Eles começam a se aventurar pelo mundo junto aos Trovonautas, um grupo de aventureiros que acabam se deparando com a ameaça dos Desbravadores que, por algum motivo, têm interesse no pingente que Liko ganhou de sua avó.",
-          "runs": [
-            {
-              "text": "A história de "
-            },
-            {
-              "text": "Horizontes",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " é centrada principalmente na dupla Liko e Rain (Roy na versão original). Eles começam a se aventurar pelo mundo junto aos Trovonautas, um grupo de aventureiros que acabam se deparando com a ameaça dos Desbravadores que, por algum motivo, têm interesse no pingente que Liko ganhou de sua avó."
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "A Netflix lança a série dividida em temporadas. O lançamento mais recente na plataforma foi a parte 4 da 3ª temporada, chamada por aqui de Altas Esperanças. A 4ª temporada na divisão internacional, chamada no Brasil de Maravilhas à Vista, estreia no serviço de streaming no dia 27 de fevereiro de 2027.",
-          "runs": [
-            {
-              "text": "A "
-            },
-            {
-              "text": "Netflix",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " lança a série dividida em temporadas. O lançamento mais recente na plataforma foi a parte 4 da 3ª temporada, chamada por aqui de "
-            },
-            {
-              "text": "Altas Esperanças",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": ". A 4ª temporada na divisão internacional, chamada no Brasil de "
-            },
-            {
-              "text": "Maravilhas à Vista",
-              "marks": [
-                "strong",
-                "em"
-              ]
-            },
-            {
-              "text": ", estreia no serviço de streaming no dia "
-            },
-            {
-              "text": "27 de fevereiro de 2027",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": "."
-            }
-          ]
-        },
-        {
-          "type": "video",
-          "provider": "youtube",
-          "url": "https://www.youtube.com/watch?v=upjK7lOq3Y4",
-          "embedUrl": "https://www.youtube-nocookie.com/embed/upjK7lOq3Y4"
-        },
-        {
-          "type": "divider"
-        },
-        {
-          "type": "paragraph",
-          "text": "Fonte: The Pokémon Company (X/Twitter)",
-          "runs": [
-            {
-              "text": "Fonte:",
-              "marks": [
-                "strong"
-              ]
-            },
-            {
-              "text": " "
-            },
-            {
-              "text": "The Pokémon Company (X/Twitter)",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://x.com/Pokemon_cojp/status/2133871168788508805"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
-          "runs": [
-            {
-              "text": "Siga e acompanhe as notícias do JBox também pelo",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": " ",
-              "marks": [
-                "em",
-                "strong"
-              ]
-            },
-            {
-              "text": "Google News",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
-            },
-            {
-              "text": " e em nosso ",
-              "marks": [
-                "em"
-              ]
-            },
-            {
-              "text": "grupo no Telegram",
-              "marks": [
-                "em",
-                "strong"
-              ],
-              "href": "https://l.jbox.com.br/telegram"
-            },
-            {
-              "text": ".",
-              "marks": [
-                "em"
-              ]
-            }
-          ]
-        }
-      ],
-      "contentMode": "full",
-      "publishedAt": "2026-12-18T18:44:39.000Z",
-      "updatedAt": "2026-12-18T18:47:38.000Z",
-      "expiresAt": "2026-12-25T18:44:39.000Z",
-      "category": "Trailers",
-      "eventType": "TRAILER",
-      "facts": [],
-      "contentSections": [],
-      "sources": [
-        {
-          "name": "JBox",
-          "url": "https://www.jbox.com.br/2026/12/18/pokemon-continuacao-de-horizontes-tem-trailer-divulgado",
-          "publishedAt": "2026-12-18T18:44:39.000Z",
-          "author": "Teke"
-        }
-      ],
-      "sourceCount": 1,
-      "readingMinutes": 2,
-      "wordCount": 340,
-      "qualityScore": 0.922,
-      "contentVersion": 2,
-      "coverage": {
-        "facts": 0,
-        "sections": 0,
-        "blocks": 11,
-        "sourceCount": 1,
-        "ingestMode": "wp-rest",
-        "contentMode": "full",
-        "mediaCount": 0,
-        "embedCount": 1,
         "sourcePagesRead": 0
       }
     }
