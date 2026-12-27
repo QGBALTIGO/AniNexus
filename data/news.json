@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:28:08.765Z",
+  "generatedAt": "2026-12-27T01:49:18.504Z",
   "retentionDays": 7,
   "staleGraceDays": 14,
   "language": "pt-BR",
@@ -19,7 +19,7 @@
       "name": "JBox",
       "ok": true,
       "enabled": true,
-      "count": 34,
+      "count": 35,
       "mode": "wp-rest",
       "errors": []
     },
@@ -54,20 +54,1054 @@
     }
   ],
   "stats": {
-    "collected": 44,
-    "grouped": 24,
-    "published": 24,
-    "newStories": 24,
-    "fullArticles": 24,
+    "collected": 45,
+    "grouped": 25,
+    "published": 25,
+    "newStories": 25,
+    "fullArticles": 25,
     "previewArticles": 0,
-    "avgWords": 305,
-    "withHeroImage": 21,
-    "withOrderedMedia": 23,
+    "avgWords": 321,
+    "withHeroImage": 22,
+    "withOrderedMedia": 24,
     "skippedTranslation": 0,
     "skippedQuality": 18,
-    "durationMs": 6283
+    "durationMs": 6734
   },
   "items": [
+    {
+      "id": "jbox-6c039b79",
+      "slug": "brasil-volta-a-ser-medalhista-no-premio-internacional-de-manga-com-adeus-adeus-de-lucas-paixao-jbox-6c039b79",
+      "source": "JBox",
+      "sourceType": "JBOX",
+      "sourceLanguage": "pt-BR",
+      "language": "pt-BR",
+      "title": "Brasil volta a ser medalhista no Prêmio Internacional de Mangá com ‘adeus adeus’, de Lucas Paixão",
+      "originalTitle": "Brasil volta a ser medalhista no Prêmio Internacional de Mangá com ‘adeus adeus’, de Lucas Paixão",
+      "summary": "Figura carimbada desde a 1ª edição do Japan International Manga Award (Prêmio Internacional de Mangá do Japão), o Brasil cravou uma das medalhas de bronze na premiação deste ano. A obra em questão se chama adeus adeus, de autoria de Lucas Paixão, publicada pela 1ª vez no ano passado pela editora taiwanesa Dala Publishing — e, infelizmente, ainda inédita no nosso país.",
+      "author": "Rafael Jiback",
+      "tags": [
+        "Mangá",
+        "Mangá Nacional",
+        "Premiação",
+        "20th Japan International Manga Award",
+        "adeus adeus",
+        "Japan International Manga Award",
+        "lucas paixão",
+        "mangá brasileiro premiado",
+        "vencedores do Japan International Manga Award"
+      ],
+      "url": "https://www.jbox.com.br/2026/12/26/brasil-volta-a-ser-medalhista-no-premio-internacional-de-manga-com-adeus-adeus-de-lucas-paixao",
+      "sourceUrl": "https://www.jbox.com.br/2026/12/26/brasil-volta-a-ser-medalhista-no-premio-internacional-de-manga-com-adeus-adeus-de-lucas-paixao",
+      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/adeusadeus-destacada.jpg",
+      "mediaQuery": "Brasil volta a ser medalhista no Prêmio Internacional de Mangá com ‘adeus adeus’, de Lucas Paixão",
+      "mediaType": "manga",
+      "mediaGallery": [
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/adeusadeus-mangaward.jpg",
+          "alt": "imagem: ilustração de adeus adeus com selo de obra vitoriosa do Japan international manga award",
+          "caption": ""
+        }
+      ],
+      "mediaEmbeds": [],
+      "sourceContent": [
+        {
+          "type": "paragraph",
+          "text": "Figura carimbada desde a 1ª edição do Japan International Manga Award (Prêmio Internacional de Mangá do Japão), o Brasil cravou uma das medalhas de bronze na premiação deste ano. A obra em questão se chama adeus adeus, de autoria de Lucas Paixão, publicada pela 1ª vez no ano passado pela editora taiwanesa Dala Publishing — e, infelizmente, ainda inédita no nosso país.",
+          "runs": [
+            {
+              "text": "Figura carimbada desde a 1ª edição do "
+            },
+            {
+              "text": "Japan International Manga Award",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "(Prêmio Internacional de Mangá do Japão), o Brasil cravou uma das medalhas de bronze na premiação deste ano. A obra em questão se chama"
+            },
+            {
+              "text": " adeus adeus",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", de autoria de"
+            },
+            {
+              "text": " Lucas Paixão",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", publicada pela 1ª vez no ano passado pela editora taiwanesa Dala Publishing — e, infelizmente, ainda inédita no nosso país."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ao todo, 838 obras de 117 países e regiões foram inscritas este ano, um recorde da história da premiação. 11 obras, incluindo adeus adeus, receberam a medalha de bronze, outras 3 a medalha de prata e 1 a medalha de ouro.",
+          "runs": [
+            {
+              "text": "Ao todo, "
+            },
+            {
+              "text": "838 obras",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " de 117 países e regiões foram inscritas este ano, um"
+            },
+            {
+              "text": " recorde da história da premiação",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". 11 obras, incluindo"
+            },
+            {
+              "text": " adeus adeus",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", receberam a medalha de bronze, outras 3 a medalha de prata e 1 a medalha de ouro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A lista completa dos premiados deste ano é esta:",
+          "runs": [
+            {
+              "text": "A lista completa dos premiados deste ano é esta:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ouro",
+          "runs": [
+            {
+              "text": "Ouro",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "Portraits of Parsley, por Saïd Sassine (Líbano) e Jean-Christophe Deveney (França)",
+              "runs": [
+                {
+                  "text": "Portraits of Parsley",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Saïd Sassine (Líbano) e Jean-Christophe Deveney (França)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prata",
+          "runs": [
+            {
+              "text": "Prata",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "El Tenebre: Return of the Dark Avenger, por Korkut Öztekin (Turquia)",
+              "runs": [
+                {
+                  "text": "El Tenebre: Return of the Dark Avenger",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Korkut Öztekin (Turquia)"
+                }
+              ]
+            },
+            {
+              "text": "Midnight Serenade, por Toni Caballero (Espanha)",
+              "runs": [
+                {
+                  "text": "Midnight Serenade",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Toni Caballero (Espanha)"
+                }
+              ]
+            },
+            {
+              "text": "Moment of Reunion, por D2 (Taiwan)",
+              "runs": [
+                {
+                  "text": "Moment of Reunion",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por D2 (Taiwan)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bronze",
+          "runs": [
+            {
+              "text": "Bronze",
+              "marks": [
+                "strong"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "My Mother’s Afterimages, por Nona (Estados Unidos)",
+              "runs": [
+                {
+                  "text": "My Mother’s Afterimages",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Nona (Estados Unidos)"
+                }
+              ]
+            },
+            {
+              "text": "adeus adeus, por Lucas Paixão (Brasil)",
+              "runs": [
+                {
+                  "text": "adeus adeus",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por "
+                },
+                {
+                  "text": "Lucas Paixão (Brasil)",
+                  "marks": [
+                    "strong"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "EMPTINESS, por little aquarius (Rússia)",
+              "runs": [
+                {
+                  "text": "EMPTINESS",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por little aquarius (Rússia)"
+                }
+              ]
+            },
+            {
+              "text": "-SSSS- Spiritual Association of SIAM, por Prang Thongchai (Tailândia)",
+              "runs": [
+                {
+                  "text": "-SSSS- Spiritual Association of SIAM",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Prang Thongchai (Tailândia)"
+                }
+              ]
+            },
+            {
+              "text": "No Devil, por Senchiro (França)",
+              "runs": [
+                {
+                  "text": "No Devil",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Senchiro (França)"
+                }
+              ]
+            },
+            {
+              "text": "Mini Bullet Story, por Sinak (Irã)",
+              "runs": [
+                {
+                  "text": "Mini Bullet Story",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Sinak (Irã)"
+                }
+              ]
+            },
+            {
+              "text": "Origami, por Negupito (Espanha) e Nisandre (Espanha)",
+              "runs": [
+                {
+                  "text": "Origami",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Negupito (Espanha) e Nisandre (Espanha)"
+                }
+              ]
+            },
+            {
+              "text": "The Unseen Train, por Sen (Taiwan) e Seal Hsieh (Taiwan)",
+              "runs": [
+                {
+                  "text": "The Unseen Train",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Sen (Taiwan) e Seal Hsieh (Taiwan)"
+                }
+              ]
+            },
+            {
+              "text": "The Spirit Isle of Formosa vol.1, por Kiya Chang (Taiwan)",
+              "runs": [
+                {
+                  "text": "The Spirit Isle of Formosa vol.1",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Kiya Chang (Taiwan)"
+                }
+              ]
+            },
+            {
+              "text": "《Alice: Anatomized》, por 黑鳥 (Hong Kong)",
+              "runs": [
+                {
+                  "text": "《Alice: Anatomized》",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por 黑鳥 (Hong Kong)"
+                }
+              ]
+            },
+            {
+              "text": "Between the Tides, por Yorki Lee (Hong Kong)",
+              "runs": [
+                {
+                  "text": "Between the Tides",
+                  "marks": [
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", por Yorki Lee (Hong Kong)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "url": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/adeusadeus-mangaward.jpg",
+          "alt": "imagem: ilustração de adeus adeus com selo de obra vitoriosa do Japan international manga award"
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagem: Reprodução/MOFA",
+          "runs": [
+            {
+              "text": "Imagem: Reprodução/MOFA"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Natural de Salvador, Bahia, Lucas Paixão se mudou para Taiwan em 2014, quando foi aceito para o mestrado na Universidade Nacional de Artes de Taipei. Enquanto ainda estava no Brasil, formou-se em design gráfico pela UNIFACS, trabalhando na área até conseguir materializar seu sonho de se tornar quadrinista no outro lado do mundo.",
+          "runs": [
+            {
+              "text": "Natural de "
+            },
+            {
+              "text": "Salvador, Bahia",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ", Lucas Paixão se mudou para Taiwan em 2014, quando foi aceito para o mestrado na Universidade Nacional de Artes de Taipei. Enquanto ainda estava no Brasil, formou-se em design gráfico pela UNIFACS, trabalhando na área até conseguir materializar seu sonho de se tornar quadrinista no outro lado do mundo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "adeus adeus foi reconhecido também em Taiwan em 22 de outubro deste ano, quando aconteceu a 17ª edição do Golden Comic Award. A obra foi eleita o Quadrinho do Ano, mesma categoria vencida por Lucas em 2024, com Sexland Adventures.",
+          "runs": [
+            {
+              "text": "adeus adeus",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " foi reconhecido também em Taiwan em 22 de outubro deste ano, quando aconteceu a 17ª edição do"
+            },
+            {
+              "text": " Golden Comic Award",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ". A obra foi eleita o "
+            },
+            {
+              "text": "Quadrinho do Ano",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", mesma categoria vencida por Lucas em 2024, com "
+            },
+            {
+              "text": "Sexland Adventures",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "O vídeo dessa vitória foi compartilhado no Instagram de Lucas:",
+          "runs": [
+            {
+              "text": "O vídeo dessa vitória foi compartilhado no Instagram de Lucas:"
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "View this post on Instagram",
+          "runs": [
+            {
+              "text": " View this post on Instagram ",
+              "href": "https://www.instagram.com/reel/De1SgjrqqGz/?utm_source=ig_embed&utm_campaign=loading"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lucas também compartilhou em seu Instagram algumas palavras sobre a vitória na premiação japonesa:",
+          "runs": [
+            {
+              "text": "Lucas também compartilhou em seu Instagram algumas palavras sobre a vitória na premiação japonesa:"
+            }
+          ]
+        },
+        {
+          "type": "blockquote",
+          "text": "Meu quadrinho “Adeus adeus” foi um dos ganhadores do 20th Japan International Manga Award – categoria bronze! Tô muito muito feliz com esse reconhecimento na terra dos mangás que sempre me inspiraram!",
+          "runs": [
+            {
+              "text": "Meu quadrinho “Adeus adeus” foi um dos ganhadores do 20th Japan International Manga Award – categoria bronze! Tô muito muito feliz com esse reconhecimento na terra dos mangás que sempre me inspiraram!"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A história de adeus adeus, na verdade, são três — todas baseadas em músicas da banda taiwanesa Bestards. Lucas utiliza as canções para dar a sua interpretação, em tramas que lidam com diferentes tipos de despedidas, de entes queridos ou amorosas, em relações homoafetivas ou hetero. Uma amostra em japonês está disponível no site do Manga Award.",
+          "runs": [
+            {
+              "text": "A história de "
+            },
+            {
+              "text": "adeus adeus",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": ", na verdade, são três — todas baseadas em músicas da banda taiwanesa "
+            },
+            {
+              "text": "Bestards",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": ". Lucas utiliza as canções para dar a sua interpretação, em tramas que lidam com diferentes tipos de despedidas, de entes queridos ou amorosas, em relações homoafetivas ou hetero. Uma amostra em japonês está disponível no "
+            },
+            {
+              "text": "site do ",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://www.manga-award.mofa.go.jp/pdf/award20th/adeus_adeus.pdf"
+            },
+            {
+              "text": "Manga Award",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.manga-award.mofa.go.jp/pdf/award20th/adeus_adeus.pdf"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Embora este quadrinho não esteja disponível no Brasil, recentemente, a NewPOP Editora publicou A Garota da Noz, primeira obra de Lucas Paixão a fazer a “imigração reversa” de Taiwan para o Brasil.",
+          "runs": [
+            {
+              "text": "Embora este quadrinho não esteja disponível no Brasil, recentemente, a"
+            },
+            {
+              "text": " NewPOP Editora",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": " publicou "
+            },
+            {
+              "text": "A Garota da Noz",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://link.amazon/B0bQgUPct"
+            },
+            {
+              "text": ", primeira obra de Lucas Paixão a fazer a “imigração reversa” de Taiwan para o Brasil."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "O Brasil do Manga Award",
+          "runs": [
+            {
+              "text": "O Brasil do Manga Award",
+              "marks": [
+                "strong"
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph",
+          "text": "Realizado pelo Ministério dos Negócios Estrangeiros do Japão, o Japan International Manga Award começou em 2007, sendo realizado anualmente desde então. O Brasil pegou um dos bronzes já na 1ª edição com Holy Avenger, de Érica Awano e Marcelo Cassaro.",
+          "runs": [
+            {
+              "text": "Realizado pelo Ministério dos Negócios Estrangeiros do Japão, o "
+            },
+            {
+              "text": "Japan International Manga Award",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " começou em 2007, sendo realizado anualmente desde então. O Brasil pegou um dos bronzes já na 1ª edição com "
+            },
+            {
+              "text": "Holy Avenger",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": ", de Érica Awano e Marcelo Cassaro."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Até então, foram dois ouros, o primeiro em 2024 para A Sereia da Floresta (de Hiro Kawahara, publicado aqui pela JBC) e o segundo já no ano seguinte com a webtoon Winged (de Laica Chrose). Confira abaixo a lista completa de brasileiros medalhistas:",
+          "runs": [
+            {
+              "text": "Até então, foram dois ouros, o primeiro em 2024 para "
+            },
+            {
+              "text": "A Sereia da Floresta",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " (de Hiro Kawahara, "
+            },
+            {
+              "text": "publicado aqui pela JBC",
+              "marks": [
+                "strong"
+              ],
+              "href": "https://link.amazon/B01VoNl01"
+            },
+            {
+              "text": ") e o segundo já no ano seguinte com a webtoon "
+            },
+            {
+              "text": "Winged",
+              "marks": [
+                "strong",
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "(de Laica Chrose). Confira abaixo a lista completa de brasileiros medalhistas:"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            {
+              "text": "2007: Bronze para Holy Avenger, de Érica Awano e Marcelo Cassaro",
+              "runs": [
+                {
+                  "text": "2007:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Bronze para "
+                },
+                {
+                  "text": "Holy Avenger",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Érica Awano e Marcelo Cassaro"
+                }
+              ]
+            },
+            {
+              "text": "2009: Bronze para Pequena Loja dos Horrores, de Rafaella Ryon",
+              "runs": [
+                {
+                  "text": "2009:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Bronze para "
+                },
+                {
+                  "text": "Pequena Loja dos Horrores",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Rafaella Ryon"
+                }
+              ]
+            },
+            {
+              "text": "2018: Bronze para Romaria, de Alexandre Carvalho e Jun Sugiyama",
+              "runs": [
+                {
+                  "text": "2018:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Bronze para "
+                },
+                {
+                  "text": "Romaria",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Alexandre Carvalho e Jun Sugiyama"
+                }
+              ]
+            },
+            {
+              "text": "2019: Prata para YE, de Guilherme Petreca; Bronze para Ritos de Passagem, de Lucas Marques",
+              "runs": [
+                {
+                  "text": "2019:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Prata para "
+                },
+                {
+                  "text": "YE",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Guilherme Petreca; Bronze para "
+                },
+                {
+                  "text": "Ritos de Passagem",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Lucas Marques"
+                }
+              ]
+            },
+            {
+              "text": "2020: Bronze para Fujie and Mikito, de Marcelo Costa e Yuri Andrey e para Nina no Mundo Subterrâneo: O Rato é o Gato do Rato, de Pedro Sotto",
+              "runs": [
+                {
+                  "text": "2020:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Bronze para "
+                },
+                {
+                  "text": "Fujie and Mikito",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Marcelo Costa e Yuri Andrey e para "
+                },
+                {
+                  "text": "Nina no Mundo Subterrâneo: O Rato é o Gato do Rato",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Pedro Sotto"
+                }
+              ]
+            },
+            {
+              "text": "2022: Bronze para Amarelo Seletivo, de TalessaK e Ricardo Tayra e para Reward, de Kenji Okagawa",
+              "runs": [
+                {
+                  "text": "2022:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Bronze para "
+                },
+                {
+                  "text": "Amarelo Seletivo",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de TalessaK e Ricardo Tayra e para "
+                },
+                {
+                  "text": "Reward",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Kenji Okagawa"
+                }
+              ]
+            },
+            {
+              "text": "2024: Ouro para A Sereia da Floresta, de Hiro Kawahara; Bronze para Última Chamada para Deixar a Terra, de Cassio Ribeiro",
+              "runs": [
+                {
+                  "text": "2024:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Ouro para "
+                },
+                {
+                  "text": "A Sereia da Floresta",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Hiro Kawahara; Bronze para "
+                },
+                {
+                  "text": "Última Chamada para Deixar a Terra",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Cassio Ribeiro"
+                }
+              ]
+            },
+            {
+              "text": "2025: Ouro para Winged, de Laica Chrose",
+              "runs": [
+                {
+                  "text": "2025:",
+                  "marks": [
+                    "strong"
+                  ]
+                },
+                {
+                  "text": " Ouro para "
+                },
+                {
+                  "text": "Winged",
+                  "marks": [
+                    "strong",
+                    "em"
+                  ]
+                },
+                {
+                  "text": ", de Laica Chrose"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "divider"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fontes: MOFA, Manga-Award, @lucasmanhua (Instagram)",
+          "runs": [
+            {
+              "text": "Fontes: ",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "text": "MOFA",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.mofa.go.jp/press/release/pressite_000001_02977.html?utm_source=chatgpt.com"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "Manga-Award",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.manga-award.mofa.go.jp/en/prize/20th/index.html"
+            },
+            {
+              "text": ", "
+            },
+            {
+              "text": "@lucasmanhua (Instagram)",
+              "marks": [
+                "strong",
+                "em"
+              ],
+              "href": "https://www.instagram.com/p/DhTCiGkBrZ6/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Siga e acompanhe as notícias do JBox também pelo Google News e em nosso grupo no Telegram.",
+          "runs": [
+            {
+              "text": "Siga e acompanhe as notícias do JBox também pelo",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": " ",
+              "marks": [
+                "em",
+                "strong"
+              ]
+            },
+            {
+              "text": "Google News",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://news.google.com/publications/CAAqBwgKMNi2oQsw8MC5Aw?ceid=BR:pt-419&oc=3"
+            },
+            {
+              "text": " e em nosso ",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "text": "grupo no Telegram",
+              "marks": [
+                "em",
+                "strong"
+              ],
+              "href": "https://l.jbox.com.br/telegram"
+            },
+            {
+              "text": ".",
+              "marks": [
+                "em"
+              ]
+            }
+          ]
+        }
+      ],
+      "contentMode": "full",
+      "publishedAt": "2026-12-26T23:26:51.000Z",
+      "updatedAt": "2026-12-26T23:35:33.000Z",
+      "expiresAt": "2027-01-02T23:26:51.000Z",
+      "category": "Mangás & novels",
+      "eventType": "MANGA",
+      "facts": [],
+      "contentSections": [],
+      "sources": [
+        {
+          "name": "JBox",
+          "url": "https://www.jbox.com.br/2026/12/26/brasil-volta-a-ser-medalhista-no-premio-internacional-de-manga-com-adeus-adeus-de-lucas-paixao",
+          "publishedAt": "2026-12-26T23:26:51.000Z",
+          "author": "Rafael Jiback"
+        }
+      ],
+      "sourceCount": 1,
+      "readingMinutes": 4,
+      "wordCount": 701,
+      "qualityScore": 1,
+      "contentVersion": 2,
+      "coverage": {
+        "facts": 0,
+        "sections": 0,
+        "blocks": 26,
+        "sourceCount": 1,
+        "ingestMode": "wp-rest",
+        "contentMode": "full",
+        "mediaCount": 1,
+        "embedCount": 0,
+        "sourcePagesRead": 0
+      }
+    },
     {
       "id": "animenew-c646f948",
       "slug": "a-certain-scientific-railgun-f-ganha-titulo-oficial-da-4-temporada-animenew-c646f948",
